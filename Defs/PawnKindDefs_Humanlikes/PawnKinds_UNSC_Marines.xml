@@ -105,6 +105,42 @@
     </techHediffsRequired>
   </PawnKindDef>
 
+  <PawnKindDef ParentName="HALO_UNSC_MarineGunnerBase" Name="HALO_UNSC_MarineFireteamLeaderBase" Abstract="True">
+    <label>UNSC fireteam leader</label>
+    <labelPlural>UNSC fireteam leaders</labelPlural>
+    <combatPower>100</combatPower>
+    <weaponTags Inherit="False">
+      <li>HALO_UNSC_BR</li>
+    </weaponTags>
+    <!-- Added to Violent from the base, so no backstory or trait can block their social skill. -->
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+    <skills Inherit="False">
+      <li>
+        <skill>Shooting</skill>
+        <range>8~16</range>
+      </li>
+      <li>
+        <skill>Social</skill>
+        <range>6~14</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineFireteamLeaderBase">
+    <defName>HALO_UNSC_MarineFireteamLeader</defName>
+    <initialResistanceRange>6~10</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineFireteamLeaderBase">
+    <defName>HALO_UNSC_MarineFireteamLeader_Acidifier</defName>
+    <techHediffsRequired>
+      <li>DeathAcidifier</li>
+    </techHediffsRequired>
+    <initialResistanceRange>10~16</initialResistanceRange>
+  </PawnKindDef>
+
   <PawnKindDef Abstract="True" Name="HALO_UNSC_EliteMarineBase" ParentName="HALO_UNSC_PawnBase">
     <combatPower>130</combatPower>
     <maxGenerationAge>45</maxGenerationAge>

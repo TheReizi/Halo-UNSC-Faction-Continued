@@ -88,6 +88,8 @@
                     <HALO_UNSC_MarineHeavy_Acidifier>10</HALO_UNSC_MarineHeavy_Acidifier>
                     <HALO_UNSC_MarineElite>10</HALO_UNSC_MarineElite>
                     <HALO_UNSC_MarineElite_Acidifier>10</HALO_UNSC_MarineElite_Acidifier>
+                    <HALO_UNSC_MarineFireteamLeader>10</HALO_UNSC_MarineFireteamLeader>
+                    <HALO_UNSC_MarineFireteamLeader_Acidifier>10</HALO_UNSC_MarineFireteamLeader_Acidifier>
                     <HALO_UNSC_ODSTGunner>10</HALO_UNSC_ODSTGunner>
                     <HALO_UNSC_ODSTGunner_Acidifier>10</HALO_UNSC_ODSTGunner_Acidifier>
                     <HALO_UNSC_ODSTHeavy>5</HALO_UNSC_ODSTHeavy>
@@ -108,6 +110,8 @@
                     <HALO_UNSC_MarineHeavy_Acidifier>10</HALO_UNSC_MarineHeavy_Acidifier>
                     <HALO_UNSC_MarineElite>10</HALO_UNSC_MarineElite>
                     <HALO_UNSC_MarineElite_Acidifier>10</HALO_UNSC_MarineElite_Acidifier>
+                    <HALO_UNSC_MarineFireteamLeader>10</HALO_UNSC_MarineFireteamLeader>
+                    <HALO_UNSC_MarineFireteamLeader_Acidifier>10</HALO_UNSC_MarineFireteamLeader_Acidifier>
                     <HALO_UNSC_ODSTGunner>10</HALO_UNSC_ODSTGunner>
                     <HALO_UNSC_ODSTGunner_Acidifier>10</HALO_UNSC_ODSTGunner_Acidifier>
                     <HALO_UNSC_ODSTHeavy>5</HALO_UNSC_ODSTHeavy>
@@ -136,6 +140,8 @@
                     <HALO_UNSC_MarineHeavy_Acidifier>10</HALO_UNSC_MarineHeavy_Acidifier>
                     <HALO_UNSC_MarineElite>10</HALO_UNSC_MarineElite>
                     <HALO_UNSC_MarineElite_Acidifier>10</HALO_UNSC_MarineElite_Acidifier>
+                    <HALO_UNSC_MarineFireteamLeader>10</HALO_UNSC_MarineFireteamLeader>
+                    <HALO_UNSC_MarineFireteamLeader_Acidifier>10</HALO_UNSC_MarineFireteamLeader_Acidifier>
                 </guards>
             </li>
         </pawnGroupMakers>

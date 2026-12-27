@@ -693,6 +693,7 @@
     </tools>
     <weaponTags>
       <li>HALO_UNSC_AR</li>
+      <li>HALO_UNSC_BR</li>
     </weaponTags>
   </ThingDef>
 
