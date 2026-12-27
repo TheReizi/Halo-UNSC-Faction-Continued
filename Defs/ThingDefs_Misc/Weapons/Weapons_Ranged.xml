@@ -336,6 +336,7 @@
     </tools>
     <weaponTags>
       <li>HALO_UNSC_SMG</li>
+      <li>HALO_UNSC_SMG_Suppressed</li>
     </weaponTags>
     <modExtensions>
       <li Class="VEF.Things.ThingDefExtension">
