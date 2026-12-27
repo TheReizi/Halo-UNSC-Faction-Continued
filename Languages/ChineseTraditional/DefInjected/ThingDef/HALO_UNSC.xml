@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Assembler.description>用於組裝UNSC的機械、武器、彈藥及其他物品和零件的工作台。</HALO_UNSC_Assembler.description>
+  <HALO_UNSC_Assembler.label>UNSC組裝台</HALO_UNSC_Assembler.label>
+  <HALO_UNSC_BR55_BR.description>米斯拉兵工廠的戰鬥步槍。配備2倍瞄準鏡和36發彈匣，以三發點射方式發射9.5×40公釐槍彈。結構緊湊，遠距離威力強勁。星盟戰爭初期服役後很快取代了UNSC多數軍種的精確射手步槍。</HALO_UNSC_BR55_BR.description>
+  <HALO_UNSC_BR55_BR.label>BR55戰鬥步槍</HALO_UNSC_BR55_BR.label>
+  <HALO_UNSC_BiofoamCanister.description>UNSC部隊隨身攜帶的急救泡沫罐。注入傷口後，泡沫會膨脹、凝固，幾乎完全止血，還能緩解疼痛並促進組織再生。\n\n泡沫約兩小時後分解，重傷仍需醫生治療。</HALO_UNSC_BiofoamCanister.description>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>注射{0}</HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>正在注射{0}。</HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>
+  <HALO_UNSC_BiofoamCanister.label>生物泡沫罐</HALO_UNSC_BiofoamCanister.label>
+  <HALO_UNSC_Bullet_AIE486H.label>AIE-486H彈丸</HALO_UNSC_Bullet_AIE486H.label>
+  <HALO_UNSC_Bullet_BR55_BR.label>BR55彈丸</HALO_UNSC_Bullet_BR55_BR.label>
+  <HALO_UNSC_Bullet_M319_GL.label>M319爆炸</HALO_UNSC_Bullet_M319_GL.label>
+  <HALO_UNSC_Bullet_M392_DMR.label>M392彈丸</HALO_UNSC_Bullet_M392_DMR.label>
+  <HALO_UNSC_Bullet_M41_RL.label>M41 SPNKR爆炸</HALO_UNSC_Bullet_M41_RL.label>
+  <HALO_UNSC_Bullet_M46Vulcan.label>M46 Vulcan彈丸</HALO_UNSC_Bullet_M46Vulcan.label>
+  <HALO_UNSC_Bullet_M6G_Pistol.label>M6G彈丸</HALO_UNSC_Bullet_M6G_Pistol.label>
+  <HALO_UNSC_Bullet_M739_LMG.label>M739 SAW彈丸</HALO_UNSC_Bullet_M739_LMG.label>
+  <HALO_UNSC_Bullet_M7_SMG.label>M7彈丸</HALO_UNSC_Bullet_M7_SMG.label>
+  <HALO_UNSC_Bullet_M90_Shotgun.label>M90 CAWS爆炸</HALO_UNSC_Bullet_M90_Shotgun.label>
+  <HALO_UNSC_Bullet_MA37_AR.label>MA37彈丸</HALO_UNSC_Bullet_MA37_AR.label>
+  <HALO_UNSC_Bullet_MA5B_AR.label>MA5B彈丸</HALO_UNSC_Bullet_MA5B_AR.label>
+  <HALO_UNSC_Bullet_MK50_Pistol.label>MK50 Sidekick彈丸</HALO_UNSC_Bullet_MK50_Pistol.label>
+  <HALO_UNSC_Bullet_SRS99_AM.label>SRS99彈丸</HALO_UNSC_Bullet_SRS99_AM.label>
+  <HALO_UNSC_Bullet_VK78_DMR.label>VK78 Commando彈丸</HALO_UNSC_Bullet_VK78_DMR.label>
+  <HALO_UNSC_M319_GL.description>米斯拉兵工廠的單發折開式40公釐榴彈發射器，陸軍步兵已使用數十年。相容所有制式40公釐榴彈。星盟戰爭中最常用的是高爆彈和電磁脈衝彈，後者能癱瘓載具並擊破能量護盾。</HALO_UNSC_M319_GL.description>
+  <HALO_UNSC_M319_GL.label>M319榴彈發射器</HALO_UNSC_M319_GL.label>
+  <HALO_UNSC_M392_DMR.description>UNSC陸軍使用了五十多年的制式精確射手步槍。米斯拉兵工廠製造的無託半自動步槍，配有3倍智慧瞄準鏡和15發彈匣，發射7.62×51公釐穿甲彈。其他軍種多已改用BR55，但陸軍在叛亂和星盟戰爭期間幾乎沒有改動它。</HALO_UNSC_M392_DMR.description>
+  <HALO_UNSC_M392_DMR.label>M392精確射手步槍</HALO_UNSC_M392_DMR.label>
+  <HALO_UNSC_M41_RL.description>米斯拉兵工廠的SPNKr雙管肩射火箭筒，是UNSC最常見的火箭筒。每次裝填可發射兩枚102公釐火箭彈，足以摧毀裝甲載具或驅散步兵。</HALO_UNSC_M41_RL.description>
+  <HALO_UNSC_M41_RL.label>M41 SPNKR火箭筒</HALO_UNSC_M41_RL.label>
+  <HALO_UNSC_M6G_Pistol.description>米斯拉兵工廠M6系列半自動馬格南手槍，UNSC的制式配槍。使用8發彈匣，口徑12.7×40公釐，配有2倍智慧聯動瞄準鏡。星盟戰爭期間，陸軍使用M6G，陸戰隊則使用幾乎相同的M6G2。</HALO_UNSC_M6G_Pistol.description>
+  <HALO_UNSC_M6G_Pistol.label>M6G手槍</HALO_UNSC_M6G_Pistol.label>
+  <HALO_UNSC_M739_LMG.description>米斯拉兵工廠為UNSC步兵班製造的輕機槍。72發彈鼓使用與突擊步槍相同的7.62×51公釐槍彈，可持續射擊以壓制敵人。</HALO_UNSC_M739_LMG.description>
+  <HALO_UNSC_M739_LMG.label>M739 SAW輕機槍</HALO_UNSC_M739_LMG.label>
+  <HALO_UNSC_M7S_SMG.description>M7的特種作戰型，配有消音器、下掛式手電筒和雷射指示器。智慧瞄準鏡可在頭盔顯示器上標出瞄準點。使用60發5×23公釐無殼彈匣。</HALO_UNSC_M7S_SMG.description>
+  <HALO_UNSC_M7S_SMG.label>M7S衝鋒槍</HALO_UNSC_M7S_SMG.label>
+  <HALO_UNSC_M7_SMG.description>米斯拉兵工廠生產的緊湊型全自動衝鋒槍，使用60發5×23公釐無殼彈匣。起初供載具乘員應急，後在叛亂期間因適合登艦戰和巷戰而受到雙方青睞。星盟戰爭期間是UNSC的主力衝鋒槍，戰後被M20取代。</HALO_UNSC_M7_SMG.description>
+  <HALO_UNSC_M7_SMG.label>M7衝鋒槍</HALO_UNSC_M7_SMG.label>
+  <HALO_UNSC_M90_Shotgun.description>武器系統技術公司製造的泵動式霰彈槍，使用8號馬格南霰彈。彈倉可裝12發，是多數UNSC霰彈槍的兩倍。數十年來一直是陸戰隊登艦作戰的首選。</HALO_UNSC_M90_Shotgun.description>
+  <HALO_UNSC_M90_Shotgun.label>M90 CAWS霰彈槍</HALO_UNSC_M90_Shotgun.label>
+  <HALO_UNSC_M9Frag.description>UNSC各軍種均使用的M9高爆手榴彈。爆炸時，金屬外殼碎裂成能穿透大多數步兵護甲的彈片。</HALO_UNSC_M9Frag.description>
+  <HALO_UNSC_M9Frag.label>M9破片手榴彈</HALO_UNSC_M9Frag.label>
+  <HALO_UNSC_MA37_AR.description>米斯拉兵工廠為UNSC陸軍制造的制式突擊步槍，使用32發彈匣，全自動發射7.62×51公釐穿甲彈。星盟戰爭期間，陸戰隊改用MA5，陸軍則保留MA37，並將其作為致遠星保衛戰的主力步槍。</HALO_UNSC_MA37_AR.description>
+  <HALO_UNSC_MA37_AR.label>MA37突擊步槍</HALO_UNSC_MA37_AR.label>
+  <HALO_UNSC_MA5B_AR.description>米斯拉兵工廠MA5突擊步槍的早期緊湊型號，使用60發彈匣，全自動發射7.62×51公釐穿甲彈。精度不及後來的型號，但體積小、載彈量大，在叛亂與星盟戰爭期間是艦船防禦和登艦戰的主力。</HALO_UNSC_MA5B_AR.description>
+  <HALO_UNSC_MA5B_AR.label>MA5B突擊步槍</HALO_UNSC_MA5B_AR.label>
+  <HALO_UNSC_MK50_Pistol.description>由艾默生戰術系統公司製造的緊湊型半自動手槍，使用12發彈匣，口徑10公釐。威力不及M6馬格南，但近距離射擊快速準確。星盟戰爭結束後成為斯巴達戰士和特種部隊的常用配槍。</HALO_UNSC_MK50_Pistol.description>
+  <HALO_UNSC_MK50_Pistol.label>MK50 Sidekick手槍</HALO_UNSC_MK50_Pistol.label>
+  <HALO_UNSC_MarineArmor.description>UNSC海軍陸戰隊戰鬥服，軀幹、肩膀和小腿處裝有防彈板。能有效抵擋普通子彈，但很快就會被電漿武器燒穿。</HALO_UNSC_MarineArmor.description>
+  <HALO_UNSC_MarineArmor.label>陸戰隊護甲</HALO_UNSC_MarineArmor.label>
+  <HALO_UNSC_MarineHelmet_Advanced.description>各型陸戰隊作戰服均搭配與護甲同色的制式CH252頭盔。可加裝全息戰術目鏡、攝錄器、懸臂麥克風、偏光護目鏡、手電筒或夜視儀。陸戰隊員在寒冷或溫和地區都可能佩戴頭套，危險環境則使用S90等防毒面具。</HALO_UNSC_MarineHelmet_Advanced.description>
+  <HALO_UNSC_MarineHelmet_Advanced.label>UNSC陸戰隊改良型頭盔</HALO_UNSC_MarineHelmet_Advanced.label>
+  <HALO_UNSC_MarineHelmet_Marksman.description>各型陸戰隊作戰服均搭配與護甲同色的制式CH252頭盔。可加裝全息戰術目鏡、攝錄器、懸臂麥克風、偏光護目鏡、手電筒或夜視儀。陸戰隊員在寒冷或溫和地區都可能佩戴頭套，危險環境則使用S90等防毒面具。</HALO_UNSC_MarineHelmet_Marksman.description>
+  <HALO_UNSC_MarineHelmet_Marksman.label>UNSC陸戰隊精準射手頭盔</HALO_UNSC_MarineHelmet_Marksman.label>
+  <HALO_UNSC_MarineHelmet_Regular.description>UNSC海軍陸戰隊的制式戰鬥頭盔，塗裝與護甲一致。可加裝戰術目鏡、攝像機、無線電麥克風、手電筒或夜視儀。</HALO_UNSC_MarineHelmet_Regular.description>
+  <HALO_UNSC_MarineHelmet_Regular.label>UNSC陸戰隊頭盔</HALO_UNSC_MarineHelmet_Regular.label>
+  <HALO_UNSC_MarineHelmet_Reinforced.description>各型陸戰隊作戰服均搭配與護甲同色的制式CH252頭盔。可加裝全息戰術目鏡、攝錄器、懸臂麥克風、偏光護目鏡、手電筒或夜視儀。陸戰隊員在寒冷或溫和地區都可能佩戴頭套，危險環境則使用S90等防毒面具。</HALO_UNSC_MarineHelmet_Reinforced.description>
+  <HALO_UNSC_MarineHelmet_Reinforced.label>UNSC陸戰隊強化頭盔</HALO_UNSC_MarineHelmet_Reinforced.label>
+  <HALO_UNSC_MjolnirArmor.description>海軍情報局材料部門為斯巴達二期計劃研製的雷神鎚動力突擊裝甲。緊湊型聚變反應堆為重達半噸的複合裝甲提供動力，只有經過強化的斯巴達戰士才能安全穿戴。密封裝甲可抵禦真空、毒物和輻射。動力內襯讓戰士能舉起兩噸重物，反應也遠快於普通士兵。後期型號還配有基於繳獲的星盟技術開發的能量護盾。</HALO_UNSC_MjolnirArmor.description>
+  <HALO_UNSC_MjolnirArmor.label>雷神鎚動力裝甲</HALO_UNSC_MjolnirArmor.label>
+  <HALO_UNSC_MjolnirHelmet.description>雷神鎚動力突擊裝甲的密封頭盔，可抵禦真空、毒氣和輻射，並將穿戴者接入裝甲計算機和UNSC作戰網路。</HALO_UNSC_MjolnirHelmet.description>
+  <HALO_UNSC_MjolnirHelmet.label>雷神鎚頭盔</HALO_UNSC_MjolnirHelmet.label>
+  <HALO_UNSC_ODSTArmor.description>專為軌道空降設計的ODST護甲。密封結構可短時間抵禦真空，維持安全體溫，抵擋子彈、大氣層再入高溫和星盟能量武器。</HALO_UNSC_ODSTArmor.description>
+  <HALO_UNSC_ODSTArmor.label>ODST護甲</HALO_UNSC_ODSTArmor.label>
+  <HALO_UNSC_ODSTHelmet.description>ODST的密封頭盔。鈦制外殼帶有隔熱塗層和緩衝內襯，儲氣量可維持15分鐘。偏光面罩可隱藏面部。</HALO_UNSC_ODSTHelmet.description>
+  <HALO_UNSC_ODSTHelmet.label>ODST頭盔</HALO_UNSC_ODSTHelmet.label>
+  <HALO_UNSC_Proj_M9Frag.label>M9破片手榴彈</HALO_UNSC_Proj_M9Frag.label>
+  <HALO_UNSC_ResearchTerminal.description>連線至附近的研究臺後，可提升研究速度，解鎖高階專案與UNSC科技。</HALO_UNSC_ResearchTerminal.description>
+  <HALO_UNSC_ResearchTerminal.label>UNSC研究終端</HALO_UNSC_ResearchTerminal.label>
+  <HALO_UNSC_SRS99_AM.description>米斯拉兵工廠製造的半自動反器材步槍，自2521年起成為UNSC制式狙擊步槍。使用4發14.5×114公釐穿甲彈匣，配備最高10倍變焦的Oracle瞄準鏡。一槍即可穿透能量護盾和重甲，還能從極遠處癱瘓載具。</HALO_UNSC_SRS99_AM.description>
+  <HALO_UNSC_SRS99_AM.label>SRS99狙擊步槍</HALO_UNSC_SRS99_AM.label>
+  <HALO_UNSC_TurretGun_AIE486H.description>架在三腳架上的三管重機槍，使用彈鏈供彈，口徑為7.62×51公釐。陸戰隊員既看重它的殺傷力，也喜歡用震耳欲聾的槍聲震懾敵人。</HALO_UNSC_TurretGun_AIE486H.description>
+  <HALO_UNSC_TurretGun_AIE486H.label>AIE-486H機槍</HALO_UNSC_TurretGun_AIE486H.label>
+  <HALO_UNSC_TurretGun_M46Vulcan.description>“火神”是一種電動多管輕型高射機槍，以彈鏈供給12.7×99公釐彈藥。原為邊境哨所設計，後因搭載於疣豬號而聞名。M46是UNSC最常用的型號。</HALO_UNSC_TurretGun_M46Vulcan.description>
+  <HALO_UNSC_TurretGun_M46Vulcan.label>M46 Vulcan機槍</HALO_UNSC_TurretGun_M46Vulcan.label>
+  <HALO_UNSC_Turret_AIE486H.description>架在三腳架上的三管重機槍，使用彈鏈供彈，口徑為7.62×51公釐。陸戰隊員既看重它的殺傷力，也喜歡用震耳欲聾的槍聲震懾敵人。</HALO_UNSC_Turret_AIE486H.description>
+  <HALO_UNSC_Turret_AIE486H.label>AIE486H</HALO_UNSC_Turret_AIE486H.label>
+  <HALO_UNSC_Turret_M46Vulcan.description>“火神”是一種電動多管輕型高射機槍，以彈鏈供給12.7×99公釐彈藥。原為邊境哨所設計，後因搭載於疣豬號而聞名。M46是UNSC最常用的型號。</HALO_UNSC_Turret_M46Vulcan.description>
+  <HALO_UNSC_Turret_M46Vulcan.label>M46 Vulcan</HALO_UNSC_Turret_M46Vulcan.label>
+  <HALO_UNSC_VK78_DMR.description>瓦卡拉公司製造的自動步槍，長期作為邊境殖民部隊的主力武器。使用20發6.5×48公釐彈匣和2倍瞄準鏡。陸戰隊的新型號在開鏡時會切換為單發。與多數UNSC步槍不同，它採用傳統佈局。</HALO_UNSC_VK78_DMR.description>
+  <HALO_UNSC_VK78_DMR.label>VK78 Commando步槍</HALO_UNSC_VK78_DMR.label>
+</LanguageData>

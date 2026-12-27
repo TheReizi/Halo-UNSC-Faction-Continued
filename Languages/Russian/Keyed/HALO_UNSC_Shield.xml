@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HALO_UNSC_MjolnirShield>Время полной зарядки щита «Мьёльнир» (требуется перезапуск)</HALO_UNSC_MjolnirShield>
+  <HALO_UNSC_MjolnirShield_Tip>Щит заряжается даже под огнём. После пробития он отключается примерно на 53 секунды независимо от этой настройки.</HALO_UNSC_MjolnirShield_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge2s>2 секунды (исходное)</HALO_UNSC_MjolnirShield_Recharge2s>
+  <HALO_UNSC_MjolnirShield_Recharge2s_Tip>Восстанавливает 50 % заряда в секунду.</HALO_UNSC_MjolnirShield_Recharge2s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge10s>10 секунд</HALO_UNSC_MjolnirShield_Recharge10s>
+  <HALO_UNSC_MjolnirShield_Recharge10s_Tip>Восстанавливает 10 % заряда в секунду.</HALO_UNSC_MjolnirShield_Recharge10s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge20s>20 секунд (по умолчанию)</HALO_UNSC_MjolnirShield_Recharge20s>
+  <HALO_UNSC_MjolnirShield_Recharge20s_Tip>Восстанавливает 5 % заряда в секунду.</HALO_UNSC_MjolnirShield_Recharge20s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge40s>40 секунд</HALO_UNSC_MjolnirShield_Recharge40s>
+  <HALO_UNSC_MjolnirShield_Recharge40s_Tip>Восстанавливает 2,5 % заряда в секунду.</HALO_UNSC_MjolnirShield_Recharge40s_Tip>
+</LanguageData>

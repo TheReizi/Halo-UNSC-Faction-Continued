@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_Research_UNSC_AdvancedFirearms.description>解锁UNSC先进枪械的制造技术。</HALO_Research_UNSC_AdvancedFirearms.description>
+  <HALO_Research_UNSC_AdvancedFirearms.label>UNSC先进枪械</HALO_Research_UNSC_AdvancedFirearms.label>
+  <HALO_Research_UNSC_BasicFirearms.description>解锁UNSC基础枪械的制造技术。</HALO_Research_UNSC_BasicFirearms.description>
+  <HALO_Research_UNSC_BasicFirearms.label>UNSC基础枪械</HALO_Research_UNSC_BasicFirearms.label>
+  <HALO_Research_UNSC_Emplacements.description>解锁UNSC有人操纵的基础固定火力点。</HALO_Research_UNSC_Emplacements.description>
+  <HALO_Research_UNSC_Emplacements.label>UNSC固定火力点</HALO_Research_UNSC_Emplacements.label>
+  <HALO_Research_UNSC_HeavyFirearms.description>解锁UNSC的大口径武器、重型武器和爆炸武器。</HALO_Research_UNSC_HeavyFirearms.description>
+  <HALO_Research_UNSC_HeavyFirearms.label>UNSC重型武器</HALO_Research_UNSC_HeavyFirearms.label>
+  <HALO_Research_UNSC_MarineArmor.description>学习制造UNSC海军陆战队护甲。这是UNSC部队的基础防护装备。</HALO_Research_UNSC_MarineArmor.description>
+  <HALO_Research_UNSC_MarineArmor.label>UNSC陆战队护甲</HALO_Research_UNSC_MarineArmor.label>
+  <HALO_Research_UNSC_MjolnirArmor.description>学习制造雷神锤动力突击装甲。这是UNSC为斯巴达超级战士打造的最坚固的装甲。</HALO_Research_UNSC_MjolnirArmor.description>
+  <HALO_Research_UNSC_MjolnirArmor.label>UNSC雷神锤动力装甲</HALO_Research_UNSC_MjolnirArmor.label>
+  <HALO_Research_UNSC_ODSTArmor.description>学习制造地狱伞兵护甲。这种密封护甲专为UNSC轨道空降突击队设计。</HALO_Research_UNSC_ODSTArmor.description>
+  <HALO_Research_UNSC_ODSTArmor.label>UNSC 地狱伞兵护甲</HALO_Research_UNSC_ODSTArmor.label>
+  <HALO_Research_UNSC_PrecisionFirearms.description>解锁UNSC精确射击武器的制造技术。</HALO_Research_UNSC_PrecisionFirearms.description>
+  <HALO_Research_UNSC_PrecisionFirearms.label>UNSC精确射击武器</HALO_Research_UNSC_PrecisionFirearms.label>
+  <HALO_Research_UNSC_UNSCContact.description>研究回收的UNSC科技，解锁UNSC研究终端、UNSC装配台和生物泡沫罐。开始研究前，需先从UNSC供应商处或在UNSC定居点购买第一台UNSC研究终端。</HALO_Research_UNSC_UNSCContact.description>
+  <HALO_Research_UNSC_UNSCContact.label>联系UNSC</HALO_Research_UNSC_UNSCContact.label>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Faction.description>联合国太空司令部负责地球联合政府的军事、探索与科研工作，曾率领人类对抗星盟。</HALO_UNSC_Faction.description>
+  <HALO_UNSC_Faction.label>联合国太空司令部</HALO_UNSC_Faction.label>
+  <HALO_UNSC_Faction.leaderTitle>参谋长</HALO_UNSC_Faction.leaderTitle>
+  <HALO_UNSC_Faction.pawnSingular>陆战队员</HALO_UNSC_Faction.pawnSingular>
+  <HALO_UNSC_Faction.pawnsPlural>陆战队员</HALO_UNSC_Faction.pawnsPlural>
+  <HALO_UNSC_Insurgents_Faction.description>为使殖民地摆脱地球联合政府及其军事机构UNSC的控制而战的反叛军。早在星盟出现之前，他们就用一切能买到、偷到或自制的武器作战。</HALO_UNSC_Insurgents_Faction.description>
+  <HALO_UNSC_Insurgents_Faction.label>叛军</HALO_UNSC_Insurgents_Faction.label>
+  <HALO_UNSC_Insurgents_Faction.leaderTitle>叛军首领</HALO_UNSC_Insurgents_Faction.leaderTitle>
+  <HALO_UNSC_Insurgents_Faction.pawnSingular>叛军成员</HALO_UNSC_Insurgents_Faction.pawnSingular>
+  <HALO_UNSC_Insurgents_Faction.pawnsPlural>叛军</HALO_UNSC_Insurgents_Faction.pawnsPlural>
+  <HALO_UNSC_PlayerColony.description>几名空降后与大部队失散的UNSC地狱伞兵。如今他们只能靠自己生存。</HALO_UNSC_PlayerColony.description>
+  <HALO_UNSC_PlayerColony.label>地狱伞兵小队</HALO_UNSC_PlayerColony.label>
+  <HALO_UNSC_PlayerColony.pawnSingular>殖民者</HALO_UNSC_PlayerColony.pawnSingular>
+  <HALO_UNSC_PlayerColony.pawnsPlural>殖民者</HALO_UNSC_PlayerColony.pawnsPlural>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AmmoSet_10mmUNSC.label>10 мм ККОН</AmmoSet_10mmUNSC.label>
+  <HALO_UNSC_AmmoSet_127x40mm.label>12,7×40 мм ККОН</HALO_UNSC_AmmoSet_127x40mm.label>
+  <AmmoSet_127x99mmUNSC.label>12,7×99 мм ККОН</AmmoSet_127x99mmUNSC.label>
+  <AmmoSet_145x114mmUNSC.label>14,5×114 мм ККОН</AmmoSet_145x114mmUNSC.label>
+  <AmmoSet_40x46mmGrenadeUNSC.label>Граната 40×46 мм ККОН</AmmoSet_40x46mmGrenadeUNSC.label>
+  <AmmoSet_5x23mmCaselessUNSC.label>5×23 мм безгильзовый ККОН</AmmoSet_5x23mmCaselessUNSC.label>
+  <AmmoSet_65x48mmUNSC.label>6,5×48 мм ККОН</AmmoSet_65x48mmUNSC.label>
+  <HALO_UNSC_AmmoSet_762x51mm.label>7,62×51 мм ККОН</HALO_UNSC_AmmoSet_762x51mm.label>
+  <HALO_UNSC_AmmoSet_8Gauge.label>8-й калибр ККОН</HALO_UNSC_AmmoSet_8Gauge.label>
+  <HALO_UNSC_AmmoSet_95x40mm.label>9,5×40 мм ККОН</HALO_UNSC_AmmoSet_95x40mm.label>
+  <AmmoSet_M41RocketUNSC.label>Ракета M41</AmmoSet_M41RocketUNSC.label>
+</LanguageData>

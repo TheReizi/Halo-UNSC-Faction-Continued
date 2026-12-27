@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HALO_UNSC_MjolnirShield>ミョルニルのシールドが満充電になるまでの時間（要再起動）</HALO_UNSC_MjolnirShield>
+  <HALO_UNSC_MjolnirShield_Tip>被弾中も充電を続けます。破壊されたシールドは設定にかかわらず約53秒間停止します。</HALO_UNSC_MjolnirShield_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge2s>2秒（オリジナル）</HALO_UNSC_MjolnirShield_Recharge2s>
+  <HALO_UNSC_MjolnirShield_Recharge2s_Tip>毎秒シールドの50%を回復します。</HALO_UNSC_MjolnirShield_Recharge2s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge10s>10秒</HALO_UNSC_MjolnirShield_Recharge10s>
+  <HALO_UNSC_MjolnirShield_Recharge10s_Tip>毎秒シールドの10%を回復します。</HALO_UNSC_MjolnirShield_Recharge10s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge20s>20秒（デフォルト）</HALO_UNSC_MjolnirShield_Recharge20s>
+  <HALO_UNSC_MjolnirShield_Recharge20s_Tip>毎秒シールドの5%を回復します。</HALO_UNSC_MjolnirShield_Recharge20s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge40s>40秒</HALO_UNSC_MjolnirShield_Recharge40s>
+  <HALO_UNSC_MjolnirShield_Recharge40s_Tip>毎秒シールドの2.5%を回復します。</HALO_UNSC_MjolnirShield_Recharge40s_Tip>
+</LanguageData>

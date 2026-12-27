@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Bullet_M247H_Warcasket.label>warcasket M247H弹丸</HALO_UNSC_Bullet_M247H_Warcasket.label>
+  <HALO_UNSC_M247H_Warcasket.description>使用弹链的重机枪，发射12.7×99毫米高速高爆弹。曾是殖民地重武器小组的核心装备，如今广泛用于UNSC陆军，常安装在载具上。本型号专为战棺设计。</HALO_UNSC_M247H_Warcasket.description>
+  <HALO_UNSC_M247H_Warcasket.label>战棺用M247H机枪</HALO_UNSC_M247H_Warcasket.label>
+  <HALO_UNSC_M247H_Warcasket.tools.0.label>枪托</HALO_UNSC_M247H_Warcasket.tools.0.label>
+  <HALO_UNSC_M247H_Warcasket.tools.1.label>枪管</HALO_UNSC_M247H_Warcasket.tools.1.label>
+  <HALO_UNSC_M247H_Warcasket_OnFloor.description>使用弹链的重机枪，发射12.7×99毫米高速高爆弹。曾是殖民地重武器小组的核心装备，如今广泛用于UNSC陆军，常安装在载具上。本型号专为战棺设计。</HALO_UNSC_M247H_Warcasket_OnFloor.description>
+  <HALO_UNSC_M247H_Warcasket_OnFloor.label>战棺用M247H机枪</HALO_UNSC_M247H_Warcasket_OnFloor.label>
+</LanguageData>

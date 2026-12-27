@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_Research_UNSC_AdvancedFirearms.description>Позволяет изготавливать продвинутое стрелковое оружие ККОН.</HALO_Research_UNSC_AdvancedFirearms.description>
+  <HALO_Research_UNSC_AdvancedFirearms.label>Продвинутое оружие ККОН</HALO_Research_UNSC_AdvancedFirearms.label>
+  <HALO_Research_UNSC_BasicFirearms.description>Позволяет изготавливать базовое стрелковое оружие ККОН.</HALO_Research_UNSC_BasicFirearms.description>
+  <HALO_Research_UNSC_BasicFirearms.label>Базовое оружие ККОН</HALO_Research_UNSC_BasicFirearms.label>
+  <HALO_Research_UNSC_Emplacements.description>Позволяет строить огневые точки ККОН с ручным управлением.</HALO_Research_UNSC_Emplacements.description>
+  <HALO_Research_UNSC_Emplacements.label>Огневые точки ККОН</HALO_Research_UNSC_Emplacements.label>
+  <HALO_Research_UNSC_HeavyFirearms.description>Позволяет изготавливать тяжёлое, крупнокалиберное и взрывное оружие ККОН.</HALO_Research_UNSC_HeavyFirearms.description>
+  <HALO_Research_UNSC_HeavyFirearms.label>Тяжёлое оружие ККОН</HALO_Research_UNSC_HeavyFirearms.label>
+  <HALO_Research_UNSC_MarineArmor.description>Освойте изготовление брони морской пехоты — стандартной защиты вооружённых сил ККОН.</HALO_Research_UNSC_MarineArmor.description>
+  <HALO_Research_UNSC_MarineArmor.label>Броня морпехов ККОН</HALO_Research_UNSC_MarineArmor.label>
+  <HALO_Research_UNSC_MjolnirArmor.description>Освойте изготовление силовой штурмовой брони «Мьёльнир» — самой прочной брони ККОН, созданной для суперсолдат программы «Спартанец».</HALO_Research_UNSC_MjolnirArmor.description>
+  <HALO_Research_UNSC_MjolnirArmor.label>Броня «Мьёльнир» ККОН</HALO_Research_UNSC_MjolnirArmor.label>
+  <HALO_Research_UNSC_ODSTArmor.description>Освойте изготовление герметичной брони УВОД, предназначенной для орбитального десанта ККОН.</HALO_Research_UNSC_ODSTArmor.description>
+  <HALO_Research_UNSC_ODSTArmor.label>Броня УВОД ККОН</HALO_Research_UNSC_ODSTArmor.label>
+  <HALO_Research_UNSC_PrecisionFirearms.description>Позволяет изготавливать высокоточное стрелковое оружие ККОН.</HALO_Research_UNSC_PrecisionFirearms.description>
+  <HALO_Research_UNSC_PrecisionFirearms.label>Высокоточное оружие ККОН</HALO_Research_UNSC_PrecisionFirearms.label>
+  <HALO_Research_UNSC_UNSCContact.description>Изучите найденные технологии ККОН, чтобы строить исследовательские терминалы и сборочные станки ККОН, а также изготавливать баллоны с биопеной. Для начала исследования купите первый исследовательский терминал у поставщика ККОН или в поселении ККОН.</HALO_Research_UNSC_UNSCContact.description>
+  <HALO_Research_UNSC_UNSCContact.label>Связь с ККОН</HALO_Research_UNSC_UNSCContact.label>
+</LanguageData>

@@ -1,0 +1,1224 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+  <!-- ====== MK50_Pistol ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_MK50_Pistol</defName>
+    <label>MK50 Sidekick bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <speed>57</speed>
+      <armorPenetrationBase>0.15</armorPenetrationBase>
+      <stoppingPower>0</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_MK50_Pistol</defName>
+    <label>MK50 Sidekick Pistol</label>
+    <description>A compact semi-automatic pistol made by Emerson Tactical Systems rather than Misriah Armory. It fires 10mm rounds from a 12-round magazine. It hits less hard than the M6 magnum but is quick and accurate at short range, and became a common sidearm of Spartans and special forces after the Covenant War.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_MK50_Pistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>HALO_UNSC_Interact_MK50_Pistol</soundInteract>
+    <statBases>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>1.2</Mass>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_MK50_Pistol</defaultProjectile>
+        <warmupTime>0.3</warmupTime>
+        <range>26</range>
+        <soundCast>HALO_UNSC_Shot_MK50_Pistol</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_BasicFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>15</Steel>
+      <Plasteel>15</Plasteel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_Pistol</li>
+    </weaponTags>
+    <modExtensions>
+      <li Class="VEF.Things.ThingDefExtension">
+        <usableWithShields>true</usableWithShields>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ====== M6G_Pistol ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_M6G_Pistol</defName>
+    <label>M6G bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <speed>60</speed>
+      <armorPenetrationBase>0.35</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_M6G_Pistol</defName>
+    <label>M6G Pistol</label>
+    <description>A semi-automatic magnum from Misriah Armory's M6 series, the standard sidearm of the UNSC. It fires 12.7x40mm rounds from an 8-round magazine and carries a 2x smart-linked sight. During the Covenant War the Army used the M6G and the Marine Corps the near-identical M6G2.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M6G_Pistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>HALO_UNSC_Interact_M6G_Pistol</soundInteract>
+    <statBases>
+      <WorkToMake>5500</WorkToMake>
+      <Mass>1.2</Mass>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.40</AccuracyMedium>
+      <AccuracyLong>0.30</AccuracyLong>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_M6G_Pistol</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>24</range>
+        <ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>HALO_UNSC_Shot_M6G_Pistol</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_HeavyFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>15</Steel>
+      <Plasteel>15</Plasteel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_Pistol</li>
+    </weaponTags>
+    <modExtensions>
+      <li Class="VEF.Things.ThingDefExtension">
+        <usableWithShields>true</usableWithShields>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ====== M7_SMG ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_M7_SMG</defName>
+    <label>M7 bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <speed>65</speed>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <stoppingPower>0</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_M7_SMG</defName>
+    <label>M7 SMG</label>
+    <description>A compact submachine gun from Misriah Armory, firing 5x23mm caseless rounds on full automatic from a 60-round magazine. First issued to vehicle crews as an emergency weapon, it became a favourite for boarding actions and street fighting during the Insurrection, with UNSC special forces and rebels alike. It was the UNSC's main SMG through the Covenant War and was replaced by the M20 afterwards.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M7_SMG</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>HALO_UNSC_Interact_M7_SMG</soundInteract>
+    <statBases>
+      <WorkToMake>24000</WorkToMake>
+      <Mass>2.88</Mass>
+      <AccuracyTouch>0.88</AccuracyTouch>
+      <AccuracyShort>0.68</AccuracyShort>
+      <AccuracyMedium>0.38</AccuracyMedium>
+      <AccuracyLong>0.23</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_M7_SMG</defaultProjectile>
+        <warmupTime>0.7</warmupTime>
+        <range>20</range>
+        <burstShotCount>5</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>HALO_UNSC_Shot_M7_SMG</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_BasicFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>20</Steel>
+      <Plasteel>22</Plasteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_SMG</li>
+    </weaponTags>
+    <modExtensions>
+      <li Class="VEF.Things.ThingDefExtension">
+        <usableWithShields>true</usableWithShields>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ====== M7S_SMG ====== -->
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_M7S_SMG</defName>
+    <label>M7S SMG</label>
+    <description>A special-operations version of the M7 with a sound suppressor, an underslung flashlight and laser, and a smart-linked sight that shows the aim point on the user's helmet display. It fires the same 5x23mm caseless rounds from a 60-round magazine.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M7S_SMG</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>HALO_UNSC_Interact_M7S_SMG</soundInteract>
+    <statBases>
+      <WorkToMake>24500</WorkToMake>
+      <Mass>2.88</Mass>
+      <AccuracyTouch>0.88</AccuracyTouch>
+      <AccuracyShort>0.68</AccuracyShort>
+      <AccuracyMedium>0.38</AccuracyMedium>
+      <AccuracyLong>0.23</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_M7_SMG</defaultProjectile>
+        <warmupTime>0.7</warmupTime>
+        <range>20</range>
+        <burstShotCount>5</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>HALO_UNSC_Shot_M7S_SMG</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_AdvancedFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>20</Steel>
+      <Plasteel>22</Plasteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_SMG</li>
+    </weaponTags>
+    <modExtensions>
+      <li Class="VEF.Things.ThingDefExtension">
+        <usableWithShields>true</usableWithShields>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ====== M90_Shotgun ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_M90_Shotgun</defName>
+    <label>M90 CAWS blast</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Shotgun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20</damageAmountBase>
+      <speed>65</speed>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <stoppingPower>4</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_M90_Shotgun</defName>
+    <label>M90 CAWS Shotgun</label>
+    <description>A pump-action shotgun firing 8-gauge magnum shells, made by Weapon System Technology. Its 12-shell magazine, twice that of most UNSC shotguns, has made it a Marine Corps favourite for boarding actions for decades.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M90_Shotgun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_M90_Shotgun</soundInteract>
+    <statBases>
+      <WorkToMake>20500</WorkToMake>
+      <Mass>3.8</Mass>
+      <AccuracyTouch>0.83</AccuracyTouch>
+      <AccuracyShort>0.90</AccuracyShort>
+      <AccuracyMedium>0.80</AccuracyMedium>
+      <AccuracyLong>0.67</AccuracyLong>
+      <RangedWeapon_Cooldown>1.30</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_M90_Shotgun</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>18</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>HALO_UNSC_Shot_M90_Shotgun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_BasicFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_Shotgun</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== MA5B_AR ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_MA5B_AR</defName>
+    <label>MA5B bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <speed>75</speed>
+      <armorPenetrationBase>0.15</armorPenetrationBase>
+      <stoppingPower>0</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_MA5B_AR</defName>
+    <label>MA5B Assault Rifle</label>
+    <description>An older, compact model of Misriah Armory's MA5 assault rifle, firing 7.62x51mm armor-piercing rounds on full automatic from a 60-round magazine. It is less accurate than later MA5 models, but its size and large magazine made it a mainstay of ship defence and boarding actions in the Insurrection and the Covenant War.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_MA5B_AR</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_MA5B_AR</soundInteract>
+    <statBases>
+      <WorkToMake>43000</WorkToMake>
+      <Mass>4.1</Mass>
+      <AccuracyTouch>0.63</AccuracyTouch>
+      <AccuracyShort>0.73</AccuracyShort>
+      <AccuracyMedium>0.68</AccuracyMedium>
+      <AccuracyLong>0.58</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_MA5B_AR</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>31</range>
+        <burstShotCount>5</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>HALO_UNSC_Shot_MA5B_AR</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_BasicFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_AR</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== MA37_AR ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_MA37_AR</defName>
+    <label>MA37 bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <speed>72</speed>
+      <armorPenetrationBase>0.15</armorPenetrationBase>
+      <stoppingPower>0</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_MA37_AR</defName>
+    <label>MA37 Assault Rifle</label>
+    <description>The UNSC Army's standard assault rifle, built by Misriah Armory. It fires 7.62x51mm armor-piercing rounds on full automatic from a 32-round magazine. The Marine Corps moved to the MA5 during the Covenant War, but the Army kept the MA37, and it was the main rifle of the defence of Reach.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_MA37_AR</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_MA37_AR</soundInteract>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.64</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>2.30</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_MA37_AR</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>27</range>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <burstShotCount>5</burstShotCount>
+        <soundCast>HALO_UNSC_Shot_MA37_AR</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_AdvancedFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_AR</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== BR55_BR ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_BR55_BR</defName>
+    <label>BR55 bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <speed>70</speed>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_BR55_BR</defName>
+    <label>BR55 Battle Rifle</label>
+    <description>A Misriah Armory battle rifle firing 9.5x40mm rounds in three-round bursts from a 36-round magazine, with a 2x scope. Compact and hard-hitting at long range, it entered service at the start of the Covenant War and soon replaced the marksman rifle in most UNSC branches.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_BR55_BR</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_BR55_BR</soundInteract>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>4.2</Mass>
+      <AccuracyTouch>0.64</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_PrecisionFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_BR55_BR</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>37</range>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>HALO_UNSC_Shot_BR55_BR</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_AR</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== VK78_DMR ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_VK78_DMR</defName>
+    <label>VK78 Commando bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <speed>75</speed>
+      <armorPenetrationBase>0.2</armorPenetrationBase>
+      <stoppingPower>1.5</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_VK78_DMR</defName>
+    <label>VK78 Commando Rifle</label>
+    <description>An automatic rifle from Vakara GmbH, long the main weapon of colonial forces on the frontier. It fires 6.5x48mm rounds from a 20-round magazine through a 2x sight, and newer Marine Corps versions switch to single shots when aiming through it. Unlike most UNSC rifles, it is not a bullpup.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_VK78_DMR</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_VK78_DMR</soundInteract>
+    <statBases>
+      <WorkToMake>39000</WorkToMake>
+      <Mass>3.8</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.64</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_VK78_DMR</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>33</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>HALO_UNSC_Shot_VK78_DMR</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_AdvancedFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_AR</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== M392_DMR ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_M392_DMR</defName>
+    <label>M392 bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <armorPenetrationBase>0.3</armorPenetrationBase>
+      <speed>75</speed>
+      <stoppingPower>1.5</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_M392_DMR</defName>
+    <label>M392 DMR</label>
+    <description>The UNSC Army's standard marksman rifle for over fifty years: a semi-automatic bullpup from Misriah Armory firing 7.62x51mm armor-piercing rounds from a 15-round magazine, with a 3x smart-linked sight. Other branches mostly replaced it with the BR55, but it served almost unchanged through the Insurrection and the Covenant War.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M392_DMR</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_M392_DMR</soundInteract>
+    <statBases>
+      <WorkToMake>40000</WorkToMake>
+      <Mass>3.8</Mass>
+      <AccuracyTouch>0.68</AccuracyTouch>
+      <AccuracyShort>0.83</AccuracyShort>
+      <AccuracyMedium>0.87</AccuracyMedium>
+      <AccuracyLong>0.77</AccuracyLong>
+      <RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_M392_DMR</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>HALO_UNSC_Shot_M392_DMR</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_PrecisionFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_AR</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== M739_LMG ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_M739_LMG</defName>
+    <label>M739 SAW bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <speed>75</speed>
+      <armorPenetrationBase>0.15</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_M739_LMG</defName>
+    <label>M739 SAW</label>
+    <description>The squad automatic weapon of the UNSC: a light machine gun from Misriah Armory that fires the same 7.62x51mm rounds as the assault rifles, from a 72-round drum. It is used where a squad needs steady fire to pin the enemy down.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M739_LMG</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_M739_LMG</soundInteract>
+    <statBases>
+      <WorkToMake>56000</WorkToMake>
+      <Mass>9.5</Mass>
+      <AccuracyTouch>0.43</AccuracyTouch>
+      <AccuracyShort>0.51</AccuracyShort>
+      <AccuracyMedium>0.40</AccuracyMedium>
+      <AccuracyLong>0.30</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_M739_LMG</defaultProjectile>
+        <warmupTime>2</warmupTime>
+        <range>28</range>
+        <burstShotCount>7</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>HALO_UNSC_Shot_M739_LMG</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_HeavyFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>37</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_LMG</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== SRS99_AM ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_SRS99_AM</defName>
+    <label>SRS99 bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>32</damageAmountBase>
+      <speed>100</speed>
+      <stoppingPower>3</stoppingPower>
+      <armorPenetrationBase>1.00</armorPenetrationBase>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_SRS99_AM</defName>
+    <label>SRS99 Sniper Rifle</label>
+    <description>Misriah Armory's semi-automatic anti-materiel rifle, the standard UNSC sniper rifle since 2521. It fires 14.5x114mm armor-piercing rounds from a 4-round magazine through an Oracle scope with up to 10x zoom. One hit can punch through both an energy shield and heavy armor, and it can disable vehicles from very long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_SRS99_AM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.34</drawSize>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_SRS99_AM</soundInteract>
+    <statBases>
+      <WorkToMake>51000</WorkToMake>
+      <Mass>5.4</Mass>
+      <AccuracyTouch>0.25</AccuracyTouch>
+      <AccuracyShort>0.56</AccuracyShort>
+      <AccuracyMedium>0.68</AccuracyMedium>
+      <AccuracyLong>0.94</AccuracyLong>
+      <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_SRS99_AM</defaultProjectile>
+        <warmupTime>4.5</warmupTime>
+        <range>45</range>
+        <soundCast>HALO_UNSC_Shot_SRS99_AM</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>11</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_PrecisionFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>80</Plasteel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_Sniper</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== M41_RL ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_M41_RL</defName>
+    <label>M41 SPNKR rocket blast</label>
+    <graphicData>
+      <texPath>Things/Projectile/Rocket_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <!-- Use default damage from explosion def -->
+      <explosionRadius>3.2</explosionRadius>
+      <speed>66</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_M41_RL</defName>
+    <label>M41 SPNKR Rocket Launcher</label>
+    <description>The SPNKr: a twin-tube, shoulder-fired rocket launcher from Misriah Armory and the most widespread rocket launcher in the UNSC. It fires two 102mm rockets before reloading, enough to wreck armored vehicles or scatter a group of infantry.</description>
+    <soundInteract>HALO_UNSC_Interact_M41_RL</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M41_RL</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <statBases>
+      <WorkToMake>59000</WorkToMake>
+      <Mass>29</Mass>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.60</AccuracyShort>
+      <AccuracyMedium>0.72</AccuracyMedium>
+      <AccuracyLong>0.62</AccuracyLong>
+      <RangedWeapon_Cooldown>3.8</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_M41_RL</defaultProjectile>
+        <forcedMissRadius>3.6</forcedMissRadius>
+        <warmupTime>3.2</warmupTime>
+        <ai_AvoidFriendlyFireRadius>5</ai_AvoidFriendlyFireRadius>
+        <range>27</range>
+        <ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+        <burstShotCount>2</burstShotCount>
+        <soundCast>HALO_UNSC_Shot_M41_RL</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <muzzleFlashScale>14</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_HeavyFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>80</Plasteel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>11.7</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_RL</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- ====== M319_GL ====== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>HALO_UNSC_Bullet_M319_GL</defName>
+    <label>M319 grenade blast</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <speed>40</speed>
+      <damageDef>Bomb</damageDef>
+      <!-- Use default damage from explosion def -->
+      <explosionRadius>1.9</explosionRadius>
+      <preExplosionSpawnThingDef>Filth_RubbleRock</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.3</preExplosionSpawnChance>
+      <ai_IsIncendiary>false</ai_IsIncendiary>
+      <arcHeightFactor>0.55</arcHeightFactor>
+      <shadowSize>0.6</shadowSize>
+      <explosionDelay>30</explosionDelay>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="HALO_UNSC_BaseHumanMakeableGun">
+    <defName>HALO_UNSC_M319_GL</defName>
+    <label>M319 Grenade Launcher</label>
+    <description>A single-shot, break-action 40mm grenade launcher from Misriah Armory, a staple of Army infantry for decades. It fires all standard 40mm grenades; in the Covenant War its explosive and EMP rounds saw the most use, the EMP rounds disabling vehicles and stripping energy shields.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M319_GL</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>HALO_UNSC_Interact_M319_GL</soundInteract>
+    <statBases>
+      <WorkToMake>38000</WorkToMake>
+      <Mass>2.1</Mass>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.50</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HALO_UNSC_Bullet_M319_GL</defaultProjectile>
+        <forcedMissRadius>1.9</forcedMissRadius>
+        <warmupTime>3</warmupTime>
+        <range>21</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>HALO_UNSC_Shot_M319_GL</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>14</muzzleFlashScale>
+      </li>
+    </verbs>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_HeavyFirearms</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>25</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_GL</li>
+    </weaponTags>
+    <modExtensions>
+      <li Class="VEF.Things.ThingDefExtension">
+        <usableWithShields>true</usableWithShields>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

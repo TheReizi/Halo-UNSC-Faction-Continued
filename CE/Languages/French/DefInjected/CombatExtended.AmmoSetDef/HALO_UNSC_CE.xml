@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AmmoSet_10mmUNSC.label>10 mm UNSC</AmmoSet_10mmUNSC.label>
+  <HALO_UNSC_AmmoSet_127x40mm.label>12.7×40 mm UNSC</HALO_UNSC_AmmoSet_127x40mm.label>
+  <AmmoSet_127x99mmUNSC.label>12.7×99 mm UNSC</AmmoSet_127x99mmUNSC.label>
+  <AmmoSet_145x114mmUNSC.label>14.5×114 mm UNSC</AmmoSet_145x114mmUNSC.label>
+  <AmmoSet_40x46mmGrenadeUNSC.label>Grenade 40×46 mm UNSC</AmmoSet_40x46mmGrenadeUNSC.label>
+  <AmmoSet_5x23mmCaselessUNSC.label>5×23 mm sans étui UNSC</AmmoSet_5x23mmCaselessUNSC.label>
+  <AmmoSet_65x48mmUNSC.label>6.5×48 mm UNSC</AmmoSet_65x48mmUNSC.label>
+  <HALO_UNSC_AmmoSet_762x51mm.label>7.62×51 mm UNSC</HALO_UNSC_AmmoSet_762x51mm.label>
+  <HALO_UNSC_AmmoSet_8Gauge.label>calibre 8 UNSC</HALO_UNSC_AmmoSet_8Gauge.label>
+  <HALO_UNSC_AmmoSet_95x40mm.label>9.5×40 mm UNSC</HALO_UNSC_AmmoSet_95x40mm.label>
+  <AmmoSet_M41RocketUNSC.label>Roquette M41</AmmoSet_M41RocketUNSC.label>
+</LanguageData>

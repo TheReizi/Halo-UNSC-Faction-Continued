@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Recipe_M9Grenade.description>M9破片手榴弾を10個製造します。</HALO_UNSC_Recipe_M9Grenade.description>
+  <HALO_UNSC_Recipe_M9Grenade.jobString>M9破片手榴弾を製造中。</HALO_UNSC_Recipe_M9Grenade.jobString>
+  <HALO_UNSC_Recipe_M9Grenade.label>M9破片手榴弾 ×10を製造</HALO_UNSC_Recipe_M9Grenade.label>
+  <MakeAmmo_10mmUNSC_AP.description>10mm UNSC 弾薬 (徹甲)を500個製造します。</MakeAmmo_10mmUNSC_AP.description>
+  <MakeAmmo_10mmUNSC_AP.jobString>10mm UNSC 弾薬 (徹甲)を製造中。</MakeAmmo_10mmUNSC_AP.jobString>
+  <MakeAmmo_10mmUNSC_AP.label>10mm UNSC 弾薬 (徹甲) ×500を製造</MakeAmmo_10mmUNSC_AP.label>
+  <MakeAmmo_10mmUNSC_FMJ.description>10mm UNSC 弾薬 (FMJ)を500個製造します。</MakeAmmo_10mmUNSC_FMJ.description>
+  <MakeAmmo_10mmUNSC_FMJ.jobString>10mm UNSC 弾薬 (FMJ)を製造中。</MakeAmmo_10mmUNSC_FMJ.jobString>
+  <MakeAmmo_10mmUNSC_FMJ.label>10mm UNSC 弾薬 (FMJ) ×500を製造</MakeAmmo_10mmUNSC_FMJ.label>
+  <MakeAmmo_10mmUNSC_HP.description>10mm UNSC 弾薬 (ホローポイント)を500個製造します。</MakeAmmo_10mmUNSC_HP.description>
+  <MakeAmmo_10mmUNSC_HP.jobString>10mm UNSC 弾薬 (ホローポイント)を製造中。</MakeAmmo_10mmUNSC_HP.jobString>
+  <MakeAmmo_10mmUNSC_HP.label>10mm UNSC 弾薬 (ホローポイント) ×500を製造</MakeAmmo_10mmUNSC_HP.label>
+  <MakeAmmo_127x40mmUNSC_AP.description>12.7×40mm UNSC 弾薬 (徹甲)を500個製造します。</MakeAmmo_127x40mmUNSC_AP.description>
+  <MakeAmmo_127x40mmUNSC_AP.jobString>12.7×40mm UNSC 弾薬 (徹甲)を製造中。</MakeAmmo_127x40mmUNSC_AP.jobString>
+  <MakeAmmo_127x40mmUNSC_AP.label>12.7×40mm UNSC 弾薬 (徹甲) ×500を製造</MakeAmmo_127x40mmUNSC_AP.label>
+  <MakeAmmo_127x40mmUNSC_FMJ.description>12.7×40mm UNSC 弾薬 (FMJ)を500個製造します。</MakeAmmo_127x40mmUNSC_FMJ.description>
+  <MakeAmmo_127x40mmUNSC_FMJ.jobString>12.7×40mm UNSC 弾薬 (FMJ)を製造中。</MakeAmmo_127x40mmUNSC_FMJ.jobString>
+  <MakeAmmo_127x40mmUNSC_FMJ.label>12.7×40mm UNSC 弾薬 (FMJ) ×500を製造</MakeAmmo_127x40mmUNSC_FMJ.label>
+  <MakeAmmo_127x40mmUNSC_HP.description>12.7×40mm UNSC 弾薬 (ホローポイント)を500個製造します。</MakeAmmo_127x40mmUNSC_HP.description>
+  <MakeAmmo_127x40mmUNSC_HP.jobString>12.7×40mm UNSC 弾薬 (ホローポイント)を製造中。</MakeAmmo_127x40mmUNSC_HP.jobString>
+  <MakeAmmo_127x40mmUNSC_HP.label>12.7×40mm UNSC 弾薬 (ホローポイント) ×500を製造</MakeAmmo_127x40mmUNSC_HP.label>
+  <MakeAmmo_127x99mmUNSC_FMJ.description>12.7×99mm UNSC 弾薬 (FMJ)を200個製造します。</MakeAmmo_127x99mmUNSC_FMJ.description>
+  <MakeAmmo_127x99mmUNSC_FMJ.jobString>12.7×99mm UNSC 弾薬 (FMJ)を製造中。</MakeAmmo_127x99mmUNSC_FMJ.jobString>
+  <MakeAmmo_127x99mmUNSC_FMJ.label>12.7×99mm UNSC 弾薬 (FMJ) ×200を製造</MakeAmmo_127x99mmUNSC_FMJ.label>
+  <MakeAmmo_127x99mmUNSC_HE.description>12.7×99mm UNSC 弾薬 (榴弾)を200個製造します。</MakeAmmo_127x99mmUNSC_HE.description>
+  <MakeAmmo_127x99mmUNSC_HE.jobString>12.7×99mm UNSC 弾薬 (榴弾)を製造中。</MakeAmmo_127x99mmUNSC_HE.jobString>
+  <MakeAmmo_127x99mmUNSC_HE.label>12.7×99mm UNSC 弾薬 (徹甲榴弾) ×200を製造</MakeAmmo_127x99mmUNSC_HE.label>
+  <MakeAmmo_127x99mmUNSC_Incendiary.description>12.7×99mm UNSC 弾薬 (徹甲焼夷)を200個製造します。</MakeAmmo_127x99mmUNSC_Incendiary.description>
+  <MakeAmmo_127x99mmUNSC_Incendiary.jobString>12.7×99mm UNSC 弾薬 (徹甲焼夷)を製造中。</MakeAmmo_127x99mmUNSC_Incendiary.jobString>
+  <MakeAmmo_127x99mmUNSC_Incendiary.label>12.7×99mm UNSC 弾薬 (徹甲焼夷) ×200を製造</MakeAmmo_127x99mmUNSC_Incendiary.label>
+  <MakeAmmo_127x99mmUNSC_Sabot.description>12.7×99mm UNSC 弾薬 (装弾筒付徹甲)を200個製造します。</MakeAmmo_127x99mmUNSC_Sabot.description>
+  <MakeAmmo_127x99mmUNSC_Sabot.jobString>12.7×99mm UNSC 弾薬 (装弾筒付徹甲)を製造中。</MakeAmmo_127x99mmUNSC_Sabot.jobString>
+  <MakeAmmo_127x99mmUNSC_Sabot.label>12.7×99mm UNSC 弾薬 (装弾筒付徹甲) ×200を製造</MakeAmmo_127x99mmUNSC_Sabot.label>
+  <MakeAmmo_145x114mmUNSC_FMJ.description>14.5×114mm UNSC 弾薬 (FMJ)を200個製造します。</MakeAmmo_145x114mmUNSC_FMJ.description>
+  <MakeAmmo_145x114mmUNSC_FMJ.jobString>14.5×114mm UNSC 弾薬 (FMJ)を製造中。</MakeAmmo_145x114mmUNSC_FMJ.jobString>
+  <MakeAmmo_145x114mmUNSC_FMJ.label>14.5×114mm UNSC 弾薬 (FMJ) ×200を製造</MakeAmmo_145x114mmUNSC_FMJ.label>
+  <MakeAmmo_145x114mmUNSC_HE.description>14.5×114mm UNSC 弾薬 (榴弾)を200個製造します。</MakeAmmo_145x114mmUNSC_HE.description>
+  <MakeAmmo_145x114mmUNSC_HE.jobString>14.5×114mm UNSC 弾薬 (榴弾)を製造中。</MakeAmmo_145x114mmUNSC_HE.jobString>
+  <MakeAmmo_145x114mmUNSC_HE.label>14.5×114mm UNSC 弾薬 (榴弾) ×200を製造</MakeAmmo_145x114mmUNSC_HE.label>
+  <MakeAmmo_145x114mmUNSC_Incendiary.description>14.5×114mm UNSC 弾薬 (徹甲焼夷)を200個製造します。</MakeAmmo_145x114mmUNSC_Incendiary.description>
+  <MakeAmmo_145x114mmUNSC_Incendiary.jobString>14.5×114mm UNSC 弾薬 (徹甲焼夷)を製造中。</MakeAmmo_145x114mmUNSC_Incendiary.jobString>
+  <MakeAmmo_145x114mmUNSC_Incendiary.label>14.5×114mm UNSC 弾薬 (徹甲焼夷) ×200を製造</MakeAmmo_145x114mmUNSC_Incendiary.label>
+  <MakeAmmo_145x114mmUNSC_Sabot.description>14.5×114mm UNSC 弾薬 (装弾筒付徹甲)を200個製造します。</MakeAmmo_145x114mmUNSC_Sabot.description>
+  <MakeAmmo_145x114mmUNSC_Sabot.jobString>14.5×114mm UNSC 弾薬 (装弾筒付徹甲)を製造中。</MakeAmmo_145x114mmUNSC_Sabot.jobString>
+  <MakeAmmo_145x114mmUNSC_Sabot.label>14.5×114mm UNSC 弾薬 (装弾筒付徹甲) ×200を製造</MakeAmmo_145x114mmUNSC_Sabot.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.description>40×46mm UNSC 擲弾 (EMP)を100個製造します。</MakeAmmo_40x46mmGrenadeUNSC_EMP.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.jobString>40×46mm UNSC 擲弾 (EMP)を製造中。</MakeAmmo_40x46mmGrenadeUNSC_EMP.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.label>40×46mm UNSC 擲弾 (EMP) ×100を製造</MakeAmmo_40x46mmGrenadeUNSC_EMP.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.description>40×46mm UNSC 擲弾 (榴弾)を100個製造します。</MakeAmmo_40x46mmGrenadeUNSC_HE.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.jobString>40×46mm UNSC 擲弾 (榴弾)を製造中。</MakeAmmo_40x46mmGrenadeUNSC_HE.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.label>40×46mm UNSC 擲弾 (榴弾) ×100を製造</MakeAmmo_40x46mmGrenadeUNSC_HE.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.description>40×46mm UNSC 擲弾 (多目的榴弾)を100個製造します。</MakeAmmo_40x46mmGrenadeUNSC_HEDP.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.jobString>40×46mm UNSC 擲弾 (多目的榴弾)を製造中。</MakeAmmo_40x46mmGrenadeUNSC_HEDP.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.label>40×46mm UNSC 擲弾 (多目的榴弾) ×100を製造</MakeAmmo_40x46mmGrenadeUNSC_HEDP.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.description>40×46mm UNSC 擲弾 (煙幕)を100個製造します。</MakeAmmo_40x46mmGrenadeUNSC_Smoke.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.jobString>40×46mm UNSC 擲弾 (煙幕)を製造中。</MakeAmmo_40x46mmGrenadeUNSC_Smoke.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.label>40×46mm UNSC 擲弾 (煙幕) ×100を製造</MakeAmmo_40x46mmGrenadeUNSC_Smoke.label>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.description>5×23mm ケースレス UNSC 弾薬 (徹甲)を500個製造します。</MakeAmmo_5x23mmCaselessUNSC_AP.description>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.jobString>5×23mm ケースレス UNSC 弾薬 (徹甲)を製造中。</MakeAmmo_5x23mmCaselessUNSC_AP.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.label>5×23mm ケースレス UNSC 弾薬 (徹甲) ×500を製造</MakeAmmo_5x23mmCaselessUNSC_AP.label>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.description>5×23mm ケースレス UNSC 弾薬 (FMJ)を500個製造します。</MakeAmmo_5x23mmCaselessUNSC_FMJ.description>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.jobString>5×23mm ケースレス UNSC 弾薬 (FMJ)を製造中。</MakeAmmo_5x23mmCaselessUNSC_FMJ.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.label>5×23mm ケースレス UNSC 弾薬 (FMJ) ×500を製造</MakeAmmo_5x23mmCaselessUNSC_FMJ.label>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.description>5×23mm ケースレス UNSC 弾薬 (榴弾)を500個製造します。</MakeAmmo_5x23mmCaselessUNSC_HE.description>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.jobString>5×23mm ケースレス UNSC 弾薬 (榴弾)を製造中。</MakeAmmo_5x23mmCaselessUNSC_HE.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.label>5×23mm ケースレス UNSC 弾薬 (榴弾) ×500を製造</MakeAmmo_5x23mmCaselessUNSC_HE.label>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.description>5×23mm ケースレス UNSC 弾薬 (徹甲焼夷)を500個製造します。</MakeAmmo_5x23mmCaselessUNSC_Incendiary.description>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.jobString>5×23mm ケースレス UNSC 弾薬 (徹甲焼夷)を製造中。</MakeAmmo_5x23mmCaselessUNSC_Incendiary.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.label>5×23mm ケースレス UNSC 弾薬 (徹甲焼夷) ×500を製造</MakeAmmo_5x23mmCaselessUNSC_Incendiary.label>
+  <MakeAmmo_65x48mmUNSC_AP.description>6.5×48mm UNSC 弾薬 (徹甲)を500個製造します。</MakeAmmo_65x48mmUNSC_AP.description>
+  <MakeAmmo_65x48mmUNSC_AP.jobString>6.5×48mm UNSC 弾薬 (徹甲)を製造中。</MakeAmmo_65x48mmUNSC_AP.jobString>
+  <MakeAmmo_65x48mmUNSC_AP.label>6.5×48mm UNSC 弾薬 (徹甲) ×500を製造</MakeAmmo_65x48mmUNSC_AP.label>
+  <MakeAmmo_65x48mmUNSC_FMJ.description>6.5×48mm UNSC 弾薬 (FMJ)を500個製造します。</MakeAmmo_65x48mmUNSC_FMJ.description>
+  <MakeAmmo_65x48mmUNSC_FMJ.jobString>6.5×48mm UNSC 弾薬 (FMJ)を製造中。</MakeAmmo_65x48mmUNSC_FMJ.jobString>
+  <MakeAmmo_65x48mmUNSC_FMJ.label>6.5×48mm UNSC 弾薬 (FMJ) ×500を製造</MakeAmmo_65x48mmUNSC_FMJ.label>
+  <MakeAmmo_65x48mmUNSC_HE.description>6.5×48mm UNSC 弾薬 (榴弾)を500個製造します。</MakeAmmo_65x48mmUNSC_HE.description>
+  <MakeAmmo_65x48mmUNSC_HE.jobString>6.5×48mm UNSC 弾薬 (榴弾)を製造中。</MakeAmmo_65x48mmUNSC_HE.jobString>
+  <MakeAmmo_65x48mmUNSC_HE.label>6.5×48mm UNSC 弾薬 (榴弾) ×500を製造</MakeAmmo_65x48mmUNSC_HE.label>
+  <MakeAmmo_65x48mmUNSC_Incendiary.description>6.5×48mm UNSC 弾薬 (徹甲焼夷)を500個製造します。</MakeAmmo_65x48mmUNSC_Incendiary.description>
+  <MakeAmmo_65x48mmUNSC_Incendiary.jobString>6.5×48mm UNSC 弾薬 (徹甲焼夷)を製造中。</MakeAmmo_65x48mmUNSC_Incendiary.jobString>
+  <MakeAmmo_65x48mmUNSC_Incendiary.label>6.5×48mm UNSC 弾薬 (徹甲焼夷) ×500を製造</MakeAmmo_65x48mmUNSC_Incendiary.label>
+  <MakeAmmo_65x48mmUNSC_Sabot.description>6.5×48mm UNSC 弾薬 (装弾筒付徹甲)を500個製造します。</MakeAmmo_65x48mmUNSC_Sabot.description>
+  <MakeAmmo_65x48mmUNSC_Sabot.jobString>6.5×48mm UNSC 弾薬 (装弾筒付徹甲)を製造中。</MakeAmmo_65x48mmUNSC_Sabot.jobString>
+  <MakeAmmo_65x48mmUNSC_Sabot.label>6.5×48mm UNSC 弾薬 (装弾筒付徹甲) ×500を製造</MakeAmmo_65x48mmUNSC_Sabot.label>
+  <MakeAmmo_762x51mmUNSC_AP.description>7.62×51mm UNSC 弾薬 (徹甲)を500個製造します。</MakeAmmo_762x51mmUNSC_AP.description>
+  <MakeAmmo_762x51mmUNSC_AP.jobString>7.62×51mm UNSC 弾薬 (徹甲)を製造中。</MakeAmmo_762x51mmUNSC_AP.jobString>
+  <MakeAmmo_762x51mmUNSC_AP.label>7.62×51mm UNSC 弾薬 (徹甲) ×500を製造</MakeAmmo_762x51mmUNSC_AP.label>
+  <MakeAmmo_762x51mmUNSC_FMJ.description>7.62×51mm UNSC 弾薬 (FMJ)を500個製造します。</MakeAmmo_762x51mmUNSC_FMJ.description>
+  <MakeAmmo_762x51mmUNSC_FMJ.jobString>7.62×51mm UNSC 弾薬 (FMJ)を製造中。</MakeAmmo_762x51mmUNSC_FMJ.jobString>
+  <MakeAmmo_762x51mmUNSC_FMJ.label>7.62×51mm UNSC 弾薬 (FMJ) ×500を製造</MakeAmmo_762x51mmUNSC_FMJ.label>
+  <MakeAmmo_762x51mmUNSC_HE.description>7.62×51mm UNSC 弾薬 (榴弾)を500個製造します。</MakeAmmo_762x51mmUNSC_HE.description>
+  <MakeAmmo_762x51mmUNSC_HE.jobString>7.62×51mm UNSC 弾薬 (榴弾)を製造中。</MakeAmmo_762x51mmUNSC_HE.jobString>
+  <MakeAmmo_762x51mmUNSC_HE.label>7.62×51mm UNSC 弾薬 (榴弾) ×500を製造</MakeAmmo_762x51mmUNSC_HE.label>
+  <MakeAmmo_762x51mmUNSC_Incendiary.description>7.62×51mm UNSC 弾薬 (徹甲焼夷)を500個製造します。</MakeAmmo_762x51mmUNSC_Incendiary.description>
+  <MakeAmmo_762x51mmUNSC_Incendiary.jobString>7.62×51mm UNSC 弾薬 (徹甲焼夷)を製造中。</MakeAmmo_762x51mmUNSC_Incendiary.jobString>
+  <MakeAmmo_762x51mmUNSC_Incendiary.label>7.62×51mm UNSC 弾薬 (徹甲焼夷) ×500を製造</MakeAmmo_762x51mmUNSC_Incendiary.label>
+  <MakeAmmo_762x51mmUNSC_Sabot.description>7.62×51mm UNSC 弾薬 (装弾筒付徹甲)を500個製造します。</MakeAmmo_762x51mmUNSC_Sabot.description>
+  <MakeAmmo_762x51mmUNSC_Sabot.jobString>7.62×51mm UNSC 弾薬 (装弾筒付徹甲)を製造中。</MakeAmmo_762x51mmUNSC_Sabot.jobString>
+  <MakeAmmo_762x51mmUNSC_Sabot.label>7.62×51mm UNSC 弾薬 (装弾筒付徹甲) ×500を製造</MakeAmmo_762x51mmUNSC_Sabot.label>
+  <MakeAmmo_8GaugeUNSC_Buck.description>8 gauge UNSC 散弾 (バックショット)を200個製造します。</MakeAmmo_8GaugeUNSC_Buck.description>
+  <MakeAmmo_8GaugeUNSC_Buck.jobString>gauge UNSC 散弾 (バックショット)を製造中。</MakeAmmo_8GaugeUNSC_Buck.jobString>
+  <MakeAmmo_8GaugeUNSC_Buck.label>gauge UNSC 散弾 (バックショット) ×200を製造</MakeAmmo_8GaugeUNSC_Buck.label>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.description>8 gauge UNSC 散弾 (EMP)を200個製造します。</MakeAmmo_8GaugeUNSC_ElectroSlug.description>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.jobString>gauge UNSC 散弾 (EMP)を製造中。</MakeAmmo_8GaugeUNSC_ElectroSlug.jobString>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.label>gauge UNSC 散弾 (EMP) ×200を製造</MakeAmmo_8GaugeUNSC_ElectroSlug.label>
+  <MakeAmmo_8GaugeUNSC_Flechette.description>8 gauge UNSC 散弾 (フレシェット)を200個製造します。</MakeAmmo_8GaugeUNSC_Flechette.description>
+  <MakeAmmo_8GaugeUNSC_Flechette.jobString>gauge UNSC 散弾 (フレシェット)を製造中。</MakeAmmo_8GaugeUNSC_Flechette.jobString>
+  <MakeAmmo_8GaugeUNSC_Flechette.label>gauge UNSC 散弾 (フレシェット) ×200を製造</MakeAmmo_8GaugeUNSC_Flechette.label>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.description>8 gauge UNSC 散弾 (プロメチウム)を200個製造します。</MakeAmmo_8GaugeUNSC_PrometheumBuck.description>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.jobString>gauge UNSC 散弾 (プロメチウム)を製造中。</MakeAmmo_8GaugeUNSC_PrometheumBuck.jobString>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.label>gauge UNSC 散弾 (プロメチウム) ×200を製造</MakeAmmo_8GaugeUNSC_PrometheumBuck.label>
+  <MakeAmmo_8GaugeUNSC_Slug.description>8 gauge UNSC 散弾 (スラッグ)を200個製造します。</MakeAmmo_8GaugeUNSC_Slug.description>
+  <MakeAmmo_8GaugeUNSC_Slug.jobString>gauge UNSC 散弾 (スラッグ)を製造中。</MakeAmmo_8GaugeUNSC_Slug.jobString>
+  <MakeAmmo_8GaugeUNSC_Slug.label>gauge UNSC 散弾 (スラッグ) ×200を製造</MakeAmmo_8GaugeUNSC_Slug.label>
+  <MakeAmmo_95x40mmUNSC_AP.description>9.5×40mm UNSC 弾薬 (徹甲)を500個製造します。</MakeAmmo_95x40mmUNSC_AP.description>
+  <MakeAmmo_95x40mmUNSC_AP.jobString>9.5×40mm UNSC 弾薬 (徹甲)を製造中。</MakeAmmo_95x40mmUNSC_AP.jobString>
+  <MakeAmmo_95x40mmUNSC_AP.label>9.5×40mm UNSC 弾薬 (徹甲) ×500を製造</MakeAmmo_95x40mmUNSC_AP.label>
+  <MakeAmmo_95x40mmUNSC_FMJ.description>9.5×40mm UNSC 弾薬 (FMJ)を500個製造します。</MakeAmmo_95x40mmUNSC_FMJ.description>
+  <MakeAmmo_95x40mmUNSC_FMJ.jobString>9.5×40mm UNSC 弾薬 (FMJ)を製造中。</MakeAmmo_95x40mmUNSC_FMJ.jobString>
+  <MakeAmmo_95x40mmUNSC_FMJ.label>9.5×40mm UNSC 弾薬 (FMJ) ×500を製造</MakeAmmo_95x40mmUNSC_FMJ.label>
+  <MakeAmmo_95x40mmUNSC_Incendiary.description>9.5×40mm UNSC 弾薬 (徹甲焼夷)を500個製造します。</MakeAmmo_95x40mmUNSC_Incendiary.description>
+  <MakeAmmo_95x40mmUNSC_Incendiary.jobString>9.5×40mm UNSC 弾薬 (徹甲焼夷)を製造中。</MakeAmmo_95x40mmUNSC_Incendiary.jobString>
+  <MakeAmmo_95x40mmUNSC_Incendiary.label>9.5×40mm UNSC 弾薬 (徹甲焼夷) ×500を製造</MakeAmmo_95x40mmUNSC_Incendiary.label>
+  <MakeAmmo_95x40mmUNSC_Sabot.description>9.5×40mm UNSC 弾薬 (装弾筒付徹甲)を500個製造します。</MakeAmmo_95x40mmUNSC_Sabot.description>
+  <MakeAmmo_95x40mmUNSC_Sabot.jobString>9.5×40mm UNSC 弾薬 (装弾筒付徹甲)を製造中。</MakeAmmo_95x40mmUNSC_Sabot.jobString>
+  <MakeAmmo_95x40mmUNSC_Sabot.label>9.5×40mm UNSC 弾薬 (装弾筒付徹甲) ×500を製造</MakeAmmo_95x40mmUNSC_Sabot.label>
+  <MakeAmmo_M41RocketUNSC_HE.description>M41 UNSC ロケット弾 (榴弾)を5個製造します。</MakeAmmo_M41RocketUNSC_HE.description>
+  <MakeAmmo_M41RocketUNSC_HE.jobString>M41 UNSC ロケット弾 (榴弾)を製造中。</MakeAmmo_M41RocketUNSC_HE.jobString>
+  <MakeAmmo_M41RocketUNSC_HE.label>M41 UNSC ロケット弾 (榴弾) ×5を製造</MakeAmmo_M41RocketUNSC_HE.label>
+  <MakeAmmo_M41RocketUNSC_HEAT.description>M41 UNSC ロケット弾 (対戦車榴弾)を5個製造します。</MakeAmmo_M41RocketUNSC_HEAT.description>
+  <MakeAmmo_M41RocketUNSC_HEAT.jobString>M41 UNSC ロケット弾 (対戦車榴弾)を製造中。</MakeAmmo_M41RocketUNSC_HEAT.jobString>
+  <MakeAmmo_M41RocketUNSC_HEAT.label>M41 UNSC ロケット弾 (対戦車榴弾) ×5を製造</MakeAmmo_M41RocketUNSC_HEAT.label>
+</LanguageData>

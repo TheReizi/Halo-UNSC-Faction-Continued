@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_Research_UNSC_AdvancedFirearms.description>UNSC 고급 화기를 제작할 수 있게 됩니다.</HALO_Research_UNSC_AdvancedFirearms.description>
+  <HALO_Research_UNSC_AdvancedFirearms.label>UNSC 고급 화기</HALO_Research_UNSC_AdvancedFirearms.label>
+  <HALO_Research_UNSC_BasicFirearms.description>UNSC 기본 화기를 제작할 수 있게 됩니다.</HALO_Research_UNSC_BasicFirearms.description>
+  <HALO_Research_UNSC_BasicFirearms.label>UNSC 기본 화기</HALO_Research_UNSC_BasicFirearms.label>
+  <HALO_Research_UNSC_Emplacements.description>UNSC의 기본 유인 고정 화기를 건설할 수 있게 됩니다.</HALO_Research_UNSC_Emplacements.description>
+  <HALO_Research_UNSC_Emplacements.label>UNSC 고정 화기</HALO_Research_UNSC_Emplacements.label>
+  <HALO_Research_UNSC_HeavyFirearms.description>UNSC의 대구경 화기, 중화기, 폭발성 무기를 제작할 수 있게 됩니다.</HALO_Research_UNSC_HeavyFirearms.description>
+  <HALO_Research_UNSC_HeavyFirearms.label>UNSC 중화기</HALO_Research_UNSC_HeavyFirearms.label>
+  <HALO_Research_UNSC_MarineArmor.description>UNSC의 기본 방어구인 해병대 방어구의 제작법을 익힙니다.</HALO_Research_UNSC_MarineArmor.description>
+  <HALO_Research_UNSC_MarineArmor.label>UNSC 해병대 방어구</HALO_Research_UNSC_MarineArmor.label>
+  <HALO_Research_UNSC_MjolnirArmor.description>스파르탄 슈퍼 솔저를 위해 개발한 UNSC 최강의 동력 돌격 장갑인 묠니르 전투복의 제작법을 익힙니다.</HALO_Research_UNSC_MjolnirArmor.description>
+  <HALO_Research_UNSC_MjolnirArmor.label>UNSC 묠니르 전투복</HALO_Research_UNSC_MjolnirArmor.label>
+  <HALO_Research_UNSC_ODSTArmor.description>UNSC 궤도 강하 충격대가 사용하는 밀폐형 ODST 방어구의 제작법을 익힙니다.</HALO_Research_UNSC_ODSTArmor.description>
+  <HALO_Research_UNSC_ODSTArmor.label>UNSC ODST 방어구</HALO_Research_UNSC_ODSTArmor.label>
+  <HALO_Research_UNSC_PrecisionFirearms.description>UNSC 정밀 화기를 제작할 수 있게 됩니다.</HALO_Research_UNSC_PrecisionFirearms.description>
+  <HALO_Research_UNSC_PrecisionFirearms.label>UNSC 정밀 화기</HALO_Research_UNSC_PrecisionFirearms.label>
+  <HALO_Research_UNSC_UNSCContact.description>회수한 UNSC 기술을 연구하면 UNSC 연구 단말기와 UNSC 조립 작업대를 건설하고 바이오폼 용기를 제작할 수 있습니다. 연구를 시작하려면 먼저 UNSC 보급상에게서 또는 UNSC 정착지에서 첫 번째 UNSC 연구 단말기를 구매하세요.</HALO_Research_UNSC_UNSCContact.description>
+  <HALO_Research_UNSC_UNSCContact.label>UNSC와의 접촉</HALO_Research_UNSC_UNSCContact.label>
+</LanguageData>

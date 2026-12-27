@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_SpartanLaser.description>Нелинейная винтовка M6 «Гринделл/Галилея» получила прозвище «Спартанец» в честь прославивших её бойцов. Твердотельный лазер стреляет с плеча. За миллионную долю секунды его импульс прожигает броню техники и закалённую сталь. Трёхкратный прицел позволяет вести точный огонь на больших дистанциях.</HALO_UNSC_SpartanLaser.description>
+  <HALO_UNSC_SpartanLaser.label>Лазер M6 «Спартанец»</HALO_UNSC_SpartanLaser.label>
+  <HALO_UNSC_SpartanLaser.tools.0.label>ствол</HALO_UNSC_SpartanLaser.tools.0.label>
+</LanguageData>

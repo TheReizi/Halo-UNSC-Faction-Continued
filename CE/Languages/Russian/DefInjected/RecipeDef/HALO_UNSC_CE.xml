@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Recipe_M9Grenade.description>Изготовить 10 шт. — осколочная граната M9.</HALO_UNSC_Recipe_M9Grenade.description>
+  <HALO_UNSC_Recipe_M9Grenade.jobString>Изготовление: осколочная граната M9.</HALO_UNSC_Recipe_M9Grenade.jobString>
+  <HALO_UNSC_Recipe_M9Grenade.label>Изготовить: осколочная граната M9 ×10</HALO_UNSC_Recipe_M9Grenade.label>
+  <MakeAmmo_10mmUNSC_AP.description>Изготовить 500 шт. — патрон 10 мм ККОН (бронебойный).</MakeAmmo_10mmUNSC_AP.description>
+  <MakeAmmo_10mmUNSC_AP.jobString>Изготовление: патрон 10 мм ККОН (бронебойный).</MakeAmmo_10mmUNSC_AP.jobString>
+  <MakeAmmo_10mmUNSC_AP.label>Изготовить: патрон 10 мм ККОН (бронебойный) ×500</MakeAmmo_10mmUNSC_AP.label>
+  <MakeAmmo_10mmUNSC_FMJ.description>Изготовить 500 шт. — патрон 10 мм ККОН (FMJ).</MakeAmmo_10mmUNSC_FMJ.description>
+  <MakeAmmo_10mmUNSC_FMJ.jobString>Изготовление: патрон 10 мм ККОН (FMJ).</MakeAmmo_10mmUNSC_FMJ.jobString>
+  <MakeAmmo_10mmUNSC_FMJ.label>Изготовить: патрон 10 мм ККОН (FMJ) ×500</MakeAmmo_10mmUNSC_FMJ.label>
+  <MakeAmmo_10mmUNSC_HP.description>Изготовить 500 шт. — патрон 10 мм ККОН (экспансивный).</MakeAmmo_10mmUNSC_HP.description>
+  <MakeAmmo_10mmUNSC_HP.jobString>Изготовление: патрон 10 мм ККОН (экспансивный).</MakeAmmo_10mmUNSC_HP.jobString>
+  <MakeAmmo_10mmUNSC_HP.label>Изготовить: патрон 10 мм ККОН (экспансивный) ×500</MakeAmmo_10mmUNSC_HP.label>
+  <MakeAmmo_127x40mmUNSC_AP.description>Изготовить 500 шт. — патрон 12,7×40 мм ККОН (бронебойный).</MakeAmmo_127x40mmUNSC_AP.description>
+  <MakeAmmo_127x40mmUNSC_AP.jobString>Изготовление: патрон 12,7×40 мм ККОН (бронебойный).</MakeAmmo_127x40mmUNSC_AP.jobString>
+  <MakeAmmo_127x40mmUNSC_AP.label>Изготовить: патрон 12,7×40 мм ККОН (бронебойный) ×500</MakeAmmo_127x40mmUNSC_AP.label>
+  <MakeAmmo_127x40mmUNSC_FMJ.description>Изготовить 500 шт. — патрон 12,7×40 мм ККОН (FMJ).</MakeAmmo_127x40mmUNSC_FMJ.description>
+  <MakeAmmo_127x40mmUNSC_FMJ.jobString>Изготовление: патрон 12,7×40 мм ККОН (FMJ).</MakeAmmo_127x40mmUNSC_FMJ.jobString>
+  <MakeAmmo_127x40mmUNSC_FMJ.label>Изготовить: патрон 12,7×40 мм ККОН (FMJ) ×500</MakeAmmo_127x40mmUNSC_FMJ.label>
+  <MakeAmmo_127x40mmUNSC_HP.description>Изготовить 500 шт. — патрон 12,7×40 мм ККОН (экспансивный).</MakeAmmo_127x40mmUNSC_HP.description>
+  <MakeAmmo_127x40mmUNSC_HP.jobString>Изготовление: патрон 12,7×40 мм ККОН (экспансивный).</MakeAmmo_127x40mmUNSC_HP.jobString>
+  <MakeAmmo_127x40mmUNSC_HP.label>Изготовить: патрон 12,7×40 мм ККОН (экспансивный) ×500</MakeAmmo_127x40mmUNSC_HP.label>
+  <MakeAmmo_127x99mmUNSC_FMJ.description>Изготовить 200 шт. — патрон 12,7×99 мм ККОН (FMJ).</MakeAmmo_127x99mmUNSC_FMJ.description>
+  <MakeAmmo_127x99mmUNSC_FMJ.jobString>Изготовление: патрон 12,7×99 мм ККОН (FMJ).</MakeAmmo_127x99mmUNSC_FMJ.jobString>
+  <MakeAmmo_127x99mmUNSC_FMJ.label>Изготовить: патрон 12,7×99 мм ККОН (FMJ) ×200</MakeAmmo_127x99mmUNSC_FMJ.label>
+  <MakeAmmo_127x99mmUNSC_HE.description>Изготовить 200 шт. — патрон 12,7×99 мм ККОН (фугасный).</MakeAmmo_127x99mmUNSC_HE.description>
+  <MakeAmmo_127x99mmUNSC_HE.jobString>Изготовление: патрон 12,7×99 мм ККОН (фугасный).</MakeAmmo_127x99mmUNSC_HE.jobString>
+  <MakeAmmo_127x99mmUNSC_HE.label>Изготовить: патрон 12,7×99 мм ККОН (бронебойно-фугасный) ×200</MakeAmmo_127x99mmUNSC_HE.label>
+  <MakeAmmo_127x99mmUNSC_Incendiary.description>Изготовить 200 шт. — патрон 12,7×99 мм ККОН (бронебойно-зажигательный).</MakeAmmo_127x99mmUNSC_Incendiary.description>
+  <MakeAmmo_127x99mmUNSC_Incendiary.jobString>Изготовление: патрон 12,7×99 мм ККОН (бронебойно-зажигательный).</MakeAmmo_127x99mmUNSC_Incendiary.jobString>
+  <MakeAmmo_127x99mmUNSC_Incendiary.label>Изготовить: патрон 12,7×99 мм ККОН (бронебойно-зажигательный) ×200</MakeAmmo_127x99mmUNSC_Incendiary.label>
+  <MakeAmmo_127x99mmUNSC_Sabot.description>Изготовить 200 шт. — патрон 12,7×99 мм ККОН (подкалиберный).</MakeAmmo_127x99mmUNSC_Sabot.description>
+  <MakeAmmo_127x99mmUNSC_Sabot.jobString>Изготовление: патрон 12,7×99 мм ККОН (подкалиберный).</MakeAmmo_127x99mmUNSC_Sabot.jobString>
+  <MakeAmmo_127x99mmUNSC_Sabot.label>Изготовить: патрон 12,7×99 мм ККОН (подкалиберный) ×200</MakeAmmo_127x99mmUNSC_Sabot.label>
+  <MakeAmmo_145x114mmUNSC_FMJ.description>Изготовить 200 шт. — патрон 14,5×114 мм ККОН (FMJ).</MakeAmmo_145x114mmUNSC_FMJ.description>
+  <MakeAmmo_145x114mmUNSC_FMJ.jobString>Изготовление: патрон 14,5×114 мм ККОН (FMJ).</MakeAmmo_145x114mmUNSC_FMJ.jobString>
+  <MakeAmmo_145x114mmUNSC_FMJ.label>Изготовить: патрон 14,5×114 мм ККОН (FMJ) ×200</MakeAmmo_145x114mmUNSC_FMJ.label>
+  <MakeAmmo_145x114mmUNSC_HE.description>Изготовить 200 шт. — патрон 14,5×114 мм ККОН (фугасный).</MakeAmmo_145x114mmUNSC_HE.description>
+  <MakeAmmo_145x114mmUNSC_HE.jobString>Изготовление: патрон 14,5×114 мм ККОН (фугасный).</MakeAmmo_145x114mmUNSC_HE.jobString>
+  <MakeAmmo_145x114mmUNSC_HE.label>Изготовить: патрон 14,5×114 мм ККОН (фугасный) ×200</MakeAmmo_145x114mmUNSC_HE.label>
+  <MakeAmmo_145x114mmUNSC_Incendiary.description>Изготовить 200 шт. — патрон 14,5×114 мм ККОН (бронебойно-зажигательный).</MakeAmmo_145x114mmUNSC_Incendiary.description>
+  <MakeAmmo_145x114mmUNSC_Incendiary.jobString>Изготовление: патрон 14,5×114 мм ККОН (бронебойно-зажигательный).</MakeAmmo_145x114mmUNSC_Incendiary.jobString>
+  <MakeAmmo_145x114mmUNSC_Incendiary.label>Изготовить: патрон 14,5×114 мм ККОН (бронебойно-зажигательный) ×200</MakeAmmo_145x114mmUNSC_Incendiary.label>
+  <MakeAmmo_145x114mmUNSC_Sabot.description>Изготовить 200 шт. — патрон 14,5×114 мм ККОН (подкалиберный).</MakeAmmo_145x114mmUNSC_Sabot.description>
+  <MakeAmmo_145x114mmUNSC_Sabot.jobString>Изготовление: патрон 14,5×114 мм ККОН (подкалиберный).</MakeAmmo_145x114mmUNSC_Sabot.jobString>
+  <MakeAmmo_145x114mmUNSC_Sabot.label>Изготовить: патрон 14,5×114 мм ККОН (подкалиберный) ×200</MakeAmmo_145x114mmUNSC_Sabot.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.description>Изготовить 100 шт. — граната 40×46 мм ККОН (ЭМИ).</MakeAmmo_40x46mmGrenadeUNSC_EMP.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.jobString>Изготовление: граната 40×46 мм ККОН (ЭМИ).</MakeAmmo_40x46mmGrenadeUNSC_EMP.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.label>Изготовить: граната 40×46 мм ККОН (ЭМИ) ×100</MakeAmmo_40x46mmGrenadeUNSC_EMP.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.description>Изготовить 100 шт. — граната 40×46 мм ККОН (фугасный).</MakeAmmo_40x46mmGrenadeUNSC_HE.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.jobString>Изготовление: граната 40×46 мм ККОН (фугасный).</MakeAmmo_40x46mmGrenadeUNSC_HE.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.label>Изготовить: граната 40×46 мм ККОН (фугасный) ×100</MakeAmmo_40x46mmGrenadeUNSC_HE.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.description>Изготовить 100 шт. — граната 40×46 мм ККОН (кумулятивно-осколочный).</MakeAmmo_40x46mmGrenadeUNSC_HEDP.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.jobString>Изготовление: граната 40×46 мм ККОН (кумулятивно-осколочный).</MakeAmmo_40x46mmGrenadeUNSC_HEDP.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.label>Изготовить: граната 40×46 мм ККОН (кумулятивно-осколочный) ×100</MakeAmmo_40x46mmGrenadeUNSC_HEDP.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.description>Изготовить 100 шт. — граната 40×46 мм ККОН (дымовой).</MakeAmmo_40x46mmGrenadeUNSC_Smoke.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.jobString>Изготовление: граната 40×46 мм ККОН (дымовой).</MakeAmmo_40x46mmGrenadeUNSC_Smoke.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.label>Изготовить: граната 40×46 мм ККОН (дымовой) ×100</MakeAmmo_40x46mmGrenadeUNSC_Smoke.label>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.description>Изготовить 500 шт. — патрон 5×23 мм безгильзовый ККОН (бронебойный).</MakeAmmo_5x23mmCaselessUNSC_AP.description>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.jobString>Изготовление: патрон 5×23 мм безгильзовый ККОН (бронебойный).</MakeAmmo_5x23mmCaselessUNSC_AP.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.label>Изготовить: патрон 5×23 мм безгильзовый ККОН (бронебойный) ×500</MakeAmmo_5x23mmCaselessUNSC_AP.label>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.description>Изготовить 500 шт. — патрон 5×23 мм безгильзовый ККОН (FMJ).</MakeAmmo_5x23mmCaselessUNSC_FMJ.description>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.jobString>Изготовление: патрон 5×23 мм безгильзовый ККОН (FMJ).</MakeAmmo_5x23mmCaselessUNSC_FMJ.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.label>Изготовить: патрон 5×23 мм безгильзовый ККОН (FMJ) ×500</MakeAmmo_5x23mmCaselessUNSC_FMJ.label>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.description>Изготовить 500 шт. — патрон 5×23 мм безгильзовый ККОН (фугасный).</MakeAmmo_5x23mmCaselessUNSC_HE.description>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.jobString>Изготовление: патрон 5×23 мм безгильзовый ККОН (фугасный).</MakeAmmo_5x23mmCaselessUNSC_HE.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.label>Изготовить: патрон 5×23 мм безгильзовый ККОН (фугасный) ×500</MakeAmmo_5x23mmCaselessUNSC_HE.label>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.description>Изготовить 500 шт. — патрон 5×23 мм безгильзовый ККОН (бронебойно-зажигательный).</MakeAmmo_5x23mmCaselessUNSC_Incendiary.description>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.jobString>Изготовление: патрон 5×23 мм безгильзовый ККОН (бронебойно-зажигательный).</MakeAmmo_5x23mmCaselessUNSC_Incendiary.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.label>Изготовить: патрон 5×23 мм безгильзовый ККОН (бронебойно-зажигательный) ×500</MakeAmmo_5x23mmCaselessUNSC_Incendiary.label>
+  <MakeAmmo_65x48mmUNSC_AP.description>Изготовить 500 шт. — патрон 6,5×48 мм ККОН (бронебойный).</MakeAmmo_65x48mmUNSC_AP.description>
+  <MakeAmmo_65x48mmUNSC_AP.jobString>Изготовление: патрон 6,5×48 мм ККОН (бронебойный).</MakeAmmo_65x48mmUNSC_AP.jobString>
+  <MakeAmmo_65x48mmUNSC_AP.label>Изготовить: патрон 6,5×48 мм ККОН (бронебойный) ×500</MakeAmmo_65x48mmUNSC_AP.label>
+  <MakeAmmo_65x48mmUNSC_FMJ.description>Изготовить 500 шт. — патрон 6,5×48 мм ККОН (FMJ).</MakeAmmo_65x48mmUNSC_FMJ.description>
+  <MakeAmmo_65x48mmUNSC_FMJ.jobString>Изготовление: патрон 6,5×48 мм ККОН (FMJ).</MakeAmmo_65x48mmUNSC_FMJ.jobString>
+  <MakeAmmo_65x48mmUNSC_FMJ.label>Изготовить: патрон 6,5×48 мм ККОН (FMJ) ×500</MakeAmmo_65x48mmUNSC_FMJ.label>
+  <MakeAmmo_65x48mmUNSC_HE.description>Изготовить 500 шт. — патрон 6,5×48 мм ККОН (фугасный).</MakeAmmo_65x48mmUNSC_HE.description>
+  <MakeAmmo_65x48mmUNSC_HE.jobString>Изготовление: патрон 6,5×48 мм ККОН (фугасный).</MakeAmmo_65x48mmUNSC_HE.jobString>
+  <MakeAmmo_65x48mmUNSC_HE.label>Изготовить: патрон 6,5×48 мм ККОН (фугасный) ×500</MakeAmmo_65x48mmUNSC_HE.label>
+  <MakeAmmo_65x48mmUNSC_Incendiary.description>Изготовить 500 шт. — патрон 6,5×48 мм ККОН (бронебойно-зажигательный).</MakeAmmo_65x48mmUNSC_Incendiary.description>
+  <MakeAmmo_65x48mmUNSC_Incendiary.jobString>Изготовление: патрон 6,5×48 мм ККОН (бронебойно-зажигательный).</MakeAmmo_65x48mmUNSC_Incendiary.jobString>
+  <MakeAmmo_65x48mmUNSC_Incendiary.label>Изготовить: патрон 6,5×48 мм ККОН (бронебойно-зажигательный) ×500</MakeAmmo_65x48mmUNSC_Incendiary.label>
+  <MakeAmmo_65x48mmUNSC_Sabot.description>Изготовить 500 шт. — патрон 6,5×48 мм ККОН (подкалиберный).</MakeAmmo_65x48mmUNSC_Sabot.description>
+  <MakeAmmo_65x48mmUNSC_Sabot.jobString>Изготовление: патрон 6,5×48 мм ККОН (подкалиберный).</MakeAmmo_65x48mmUNSC_Sabot.jobString>
+  <MakeAmmo_65x48mmUNSC_Sabot.label>Изготовить: патрон 6,5×48 мм ККОН (подкалиберный) ×500</MakeAmmo_65x48mmUNSC_Sabot.label>
+  <MakeAmmo_762x51mmUNSC_AP.description>Изготовить 500 шт. — патрон 7,62×51 мм ККОН (бронебойный).</MakeAmmo_762x51mmUNSC_AP.description>
+  <MakeAmmo_762x51mmUNSC_AP.jobString>Изготовление: патрон 7,62×51 мм ККОН (бронебойный).</MakeAmmo_762x51mmUNSC_AP.jobString>
+  <MakeAmmo_762x51mmUNSC_AP.label>Изготовить: патрон 7,62×51 мм ККОН (бронебойный) ×500</MakeAmmo_762x51mmUNSC_AP.label>
+  <MakeAmmo_762x51mmUNSC_FMJ.description>Изготовить 500 шт. — патрон 7,62×51 мм ККОН (FMJ).</MakeAmmo_762x51mmUNSC_FMJ.description>
+  <MakeAmmo_762x51mmUNSC_FMJ.jobString>Изготовление: патрон 7,62×51 мм ККОН (FMJ).</MakeAmmo_762x51mmUNSC_FMJ.jobString>
+  <MakeAmmo_762x51mmUNSC_FMJ.label>Изготовить: патрон 7,62×51 мм ККОН (FMJ) ×500</MakeAmmo_762x51mmUNSC_FMJ.label>
+  <MakeAmmo_762x51mmUNSC_HE.description>Изготовить 500 шт. — патрон 7,62×51 мм ККОН (фугасный).</MakeAmmo_762x51mmUNSC_HE.description>
+  <MakeAmmo_762x51mmUNSC_HE.jobString>Изготовление: патрон 7,62×51 мм ККОН (фугасный).</MakeAmmo_762x51mmUNSC_HE.jobString>
+  <MakeAmmo_762x51mmUNSC_HE.label>Изготовить: патрон 7,62×51 мм ККОН (фугасный) ×500</MakeAmmo_762x51mmUNSC_HE.label>
+  <MakeAmmo_762x51mmUNSC_Incendiary.description>Изготовить 500 шт. — патрон 7,62×51 мм ККОН (бронебойно-зажигательный).</MakeAmmo_762x51mmUNSC_Incendiary.description>
+  <MakeAmmo_762x51mmUNSC_Incendiary.jobString>Изготовление: патрон 7,62×51 мм ККОН (бронебойно-зажигательный).</MakeAmmo_762x51mmUNSC_Incendiary.jobString>
+  <MakeAmmo_762x51mmUNSC_Incendiary.label>Изготовить: патрон 7,62×51 мм ККОН (бронебойно-зажигательный) ×500</MakeAmmo_762x51mmUNSC_Incendiary.label>
+  <MakeAmmo_762x51mmUNSC_Sabot.description>Изготовить 500 шт. — патрон 7,62×51 мм ККОН (подкалиберный).</MakeAmmo_762x51mmUNSC_Sabot.description>
+  <MakeAmmo_762x51mmUNSC_Sabot.jobString>Изготовление: патрон 7,62×51 мм ККОН (подкалиберный).</MakeAmmo_762x51mmUNSC_Sabot.jobString>
+  <MakeAmmo_762x51mmUNSC_Sabot.label>Изготовить: патрон 7,62×51 мм ККОН (подкалиберный) ×500</MakeAmmo_762x51mmUNSC_Sabot.label>
+  <MakeAmmo_8GaugeUNSC_Buck.description>Изготовить 200 шт. — патрон 8 gauge ККОН (картечь).</MakeAmmo_8GaugeUNSC_Buck.description>
+  <MakeAmmo_8GaugeUNSC_Buck.jobString>Изготовление: патрон gauge ККОН (картечь).</MakeAmmo_8GaugeUNSC_Buck.jobString>
+  <MakeAmmo_8GaugeUNSC_Buck.label>Изготовить: патрон gauge ККОН (картечь) ×200</MakeAmmo_8GaugeUNSC_Buck.label>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.description>Изготовить 200 шт. — патрон 8 gauge ККОН (ЭМИ).</MakeAmmo_8GaugeUNSC_ElectroSlug.description>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.jobString>Изготовление: патрон gauge ККОН (ЭМИ).</MakeAmmo_8GaugeUNSC_ElectroSlug.jobString>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.label>Изготовить: патрон gauge ККОН (ЭМИ) ×200</MakeAmmo_8GaugeUNSC_ElectroSlug.label>
+  <MakeAmmo_8GaugeUNSC_Flechette.description>Изготовить 200 шт. — патрон 8 gauge ККОН (флешетты).</MakeAmmo_8GaugeUNSC_Flechette.description>
+  <MakeAmmo_8GaugeUNSC_Flechette.jobString>Изготовление: патрон gauge ККОН (флешетты).</MakeAmmo_8GaugeUNSC_Flechette.jobString>
+  <MakeAmmo_8GaugeUNSC_Flechette.label>Изготовить: патрон gauge ККОН (флешетты) ×200</MakeAmmo_8GaugeUNSC_Flechette.label>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.description>Изготовить 200 шт. — патрон 8 gauge ККОН (Прометий).</MakeAmmo_8GaugeUNSC_PrometheumBuck.description>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.jobString>Изготовление: патрон gauge ККОН (Прометий).</MakeAmmo_8GaugeUNSC_PrometheumBuck.jobString>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.label>Изготовить: патрон gauge ККОН (Прометий) ×200</MakeAmmo_8GaugeUNSC_PrometheumBuck.label>
+  <MakeAmmo_8GaugeUNSC_Slug.description>Изготовить 200 шт. — патрон 8 gauge ККОН (пуля).</MakeAmmo_8GaugeUNSC_Slug.description>
+  <MakeAmmo_8GaugeUNSC_Slug.jobString>Изготовление: патрон gauge ККОН (пуля).</MakeAmmo_8GaugeUNSC_Slug.jobString>
+  <MakeAmmo_8GaugeUNSC_Slug.label>Изготовить: патрон gauge ККОН (пуля) ×200</MakeAmmo_8GaugeUNSC_Slug.label>
+  <MakeAmmo_95x40mmUNSC_AP.description>Изготовить 500 шт. — патрон 9,5×40 мм ККОН (бронебойный).</MakeAmmo_95x40mmUNSC_AP.description>
+  <MakeAmmo_95x40mmUNSC_AP.jobString>Изготовление: патрон 9,5×40 мм ККОН (бронебойный).</MakeAmmo_95x40mmUNSC_AP.jobString>
+  <MakeAmmo_95x40mmUNSC_AP.label>Изготовить: патрон 9,5×40 мм ККОН (бронебойный) ×500</MakeAmmo_95x40mmUNSC_AP.label>
+  <MakeAmmo_95x40mmUNSC_FMJ.description>Изготовить 500 шт. — патрон 9,5×40 мм ККОН (FMJ).</MakeAmmo_95x40mmUNSC_FMJ.description>
+  <MakeAmmo_95x40mmUNSC_FMJ.jobString>Изготовление: патрон 9,5×40 мм ККОН (FMJ).</MakeAmmo_95x40mmUNSC_FMJ.jobString>
+  <MakeAmmo_95x40mmUNSC_FMJ.label>Изготовить: патрон 9,5×40 мм ККОН (FMJ) ×500</MakeAmmo_95x40mmUNSC_FMJ.label>
+  <MakeAmmo_95x40mmUNSC_Incendiary.description>Изготовить 500 шт. — патрон 9,5×40 мм ККОН (бронебойно-зажигательный).</MakeAmmo_95x40mmUNSC_Incendiary.description>
+  <MakeAmmo_95x40mmUNSC_Incendiary.jobString>Изготовление: патрон 9,5×40 мм ККОН (бронебойно-зажигательный).</MakeAmmo_95x40mmUNSC_Incendiary.jobString>
+  <MakeAmmo_95x40mmUNSC_Incendiary.label>Изготовить: патрон 9,5×40 мм ККОН (бронебойно-зажигательный) ×500</MakeAmmo_95x40mmUNSC_Incendiary.label>
+  <MakeAmmo_95x40mmUNSC_Sabot.description>Изготовить 500 шт. — патрон 9,5×40 мм ККОН (подкалиберный).</MakeAmmo_95x40mmUNSC_Sabot.description>
+  <MakeAmmo_95x40mmUNSC_Sabot.jobString>Изготовление: патрон 9,5×40 мм ККОН (подкалиберный).</MakeAmmo_95x40mmUNSC_Sabot.jobString>
+  <MakeAmmo_95x40mmUNSC_Sabot.label>Изготовить: патрон 9,5×40 мм ККОН (подкалиберный) ×500</MakeAmmo_95x40mmUNSC_Sabot.label>
+  <MakeAmmo_M41RocketUNSC_HE.description>Изготовить 5 шт. — ракета M41 ККОН (фугасный).</MakeAmmo_M41RocketUNSC_HE.description>
+  <MakeAmmo_M41RocketUNSC_HE.jobString>Изготовление: ракета M41 ККОН (фугасный).</MakeAmmo_M41RocketUNSC_HE.jobString>
+  <MakeAmmo_M41RocketUNSC_HE.label>Изготовить: ракета M41 ККОН (фугасный) ×5</MakeAmmo_M41RocketUNSC_HE.label>
+  <MakeAmmo_M41RocketUNSC_HEAT.description>Изготовить 5 шт. — ракета M41 ККОН (кумулятивный).</MakeAmmo_M41RocketUNSC_HEAT.description>
+  <MakeAmmo_M41RocketUNSC_HEAT.jobString>Изготовление: ракета M41 ККОН (кумулятивный).</MakeAmmo_M41RocketUNSC_HEAT.jobString>
+  <MakeAmmo_M41RocketUNSC_HEAT.label>Изготовить: ракета M41 ККОН (кумулятивный) ×5</MakeAmmo_M41RocketUNSC_HEAT.label>
+</LanguageData>

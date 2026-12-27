@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Assembler.description>Станок для сборки техники, оружия, боеприпасов и других изделий ККОН.</HALO_UNSC_Assembler.description>
+  <HALO_UNSC_Assembler.label>Сборочный станок ККОН</HALO_UNSC_Assembler.label>
+  <HALO_UNSC_BR55_BR.description>Боевая винтовка Misriah Armory с двукратным прицелом. Стреляет очередями по три патрона 9,5×40 мм из магазина на 36 патронов. Компактная и мощная на дальних дистанциях, в начале войны с Ковенантом она вытеснила марксманские винтовки в большинстве родов войск ККОН.</HALO_UNSC_BR55_BR.description>
+  <HALO_UNSC_BR55_BR.label>Боевая винтовка BR55</HALO_UNSC_BR55_BR.label>
+  <HALO_UNSC_BiofoamCanister.description>Баллон с медицинской пеной из аптечки бойца ККОН. При введении в рану пена расширяется и затвердевает, почти останавливая кровотечение. Она притупляет боль и ускоряет восстановление тканей.\n\nПримерно через два часа пена распадается. При серьёзных ранениях всё равно нужен врач.</HALO_UNSC_BiofoamCanister.description>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>Ввести {0}</HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>Вводит {0}.</HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>
+  <HALO_UNSC_BiofoamCanister.label>Баллон с биопеной</HALO_UNSC_BiofoamCanister.label>
+  <HALO_UNSC_Bullet_AIE486H.label>Пуля AIE-486H</HALO_UNSC_Bullet_AIE486H.label>
+  <HALO_UNSC_Bullet_BR55_BR.label>Пуля BR55</HALO_UNSC_Bullet_BR55_BR.label>
+  <HALO_UNSC_Bullet_M319_GL.label>M319: взрыв</HALO_UNSC_Bullet_M319_GL.label>
+  <HALO_UNSC_Bullet_M392_DMR.label>Пуля M392</HALO_UNSC_Bullet_M392_DMR.label>
+  <HALO_UNSC_Bullet_M41_RL.label>M41 SPNKR: взрыв</HALO_UNSC_Bullet_M41_RL.label>
+  <HALO_UNSC_Bullet_M46Vulcan.label>Пуля M46 Vulcan</HALO_UNSC_Bullet_M46Vulcan.label>
+  <HALO_UNSC_Bullet_M6G_Pistol.label>Пуля M6G</HALO_UNSC_Bullet_M6G_Pistol.label>
+  <HALO_UNSC_Bullet_M739_LMG.label>Пуля M739 SAW</HALO_UNSC_Bullet_M739_LMG.label>
+  <HALO_UNSC_Bullet_M7_SMG.label>Пуля M7</HALO_UNSC_Bullet_M7_SMG.label>
+  <HALO_UNSC_Bullet_M90_Shotgun.label>M90 CAWS: взрыв</HALO_UNSC_Bullet_M90_Shotgun.label>
+  <HALO_UNSC_Bullet_MA37_AR.label>Пуля MA37</HALO_UNSC_Bullet_MA37_AR.label>
+  <HALO_UNSC_Bullet_MA5B_AR.label>Пуля MA5B</HALO_UNSC_Bullet_MA5B_AR.label>
+  <HALO_UNSC_Bullet_MK50_Pistol.label>Пуля MK50 Sidekick</HALO_UNSC_Bullet_MK50_Pistol.label>
+  <HALO_UNSC_Bullet_SRS99_AM.label>Пуля SRS99</HALO_UNSC_Bullet_SRS99_AM.label>
+  <HALO_UNSC_Bullet_VK78_DMR.label>Пуля VK78 Commando</HALO_UNSC_Bullet_VK78_DMR.label>
+  <HALO_UNSC_M319_GL.description>Однозарядный переломный гранатомёт Misriah Armory десятилетиями служит пехоте. Подходит для всех штатных 40-мм гранат. Во время войны с Ковенантом чаще всего применялись фугасные и электромагнитные гранаты. Последние выводят из строя технику и снимают энергощиты.</HALO_UNSC_M319_GL.description>
+  <HALO_UNSC_M319_GL.label>Гранатомёт M319</HALO_UNSC_M319_GL.label>
+  <HALO_UNSC_M392_DMR.description>Более полувека служила штатной марксманской винтовкой армии ККОН. Самозарядная винтовка Misriah Armory компоновки булл-пап с трёхкратным электронным прицелом и магазином на 15 бронебойных патронов 7,62×51 мм. В других войсках её сменила BR55, а в армии она почти не изменилась за годы Восстания и войны с Ковенантом.</HALO_UNSC_M392_DMR.description>
+  <HALO_UNSC_M392_DMR.label>Марксманская винтовка M392</HALO_UNSC_M392_DMR.label>
+  <HALO_UNSC_M41_RL.description>Двухтрубная наплечная ракетница SPNKr фирмы Misriah Armory — самая распространённая в ККОН. До перезарядки выпускает две ракеты калибра 102 мм, способные уничтожить бронетехнику или рассеять группу пехоты.</HALO_UNSC_M41_RL.description>
+  <HALO_UNSC_M41_RL.label>Ракетомёт M41 SPNKR</HALO_UNSC_M41_RL.label>
+  <HALO_UNSC_M6G_Pistol.description>Штатный самозарядный «Магнум» ККОН из серии M6 фирмы Misriah Armory. Оснащён магазином на 8 патронов 12,7×40 мм и двукратным прицелом с подключением к шлему. Во время войны с Ковенантом армия использовала M6G, а морпехи — почти идентичный M6G2.</HALO_UNSC_M6G_Pistol.description>
+  <HALO_UNSC_M6G_Pistol.label>Пистолет M6G</HALO_UNSC_M6G_Pistol.label>
+  <HALO_UNSC_M739_LMG.description>Ручной пулемёт отделения ККОН производства Misriah Armory. Барабан вмещает 72 патрона 7,62×51 мм, таких же, как у штурмовых винтовок. Длительным огнём прижимает противника к земле.</HALO_UNSC_M739_LMG.description>
+  <HALO_UNSC_M739_LMG.label>Ручной пулемёт M739 SAW</HALO_UNSC_M739_LMG.label>
+  <HALO_UNSC_M7S_SMG.description>Вариант M7 для спецопераций с глушителем, подствольным фонарём и лазерным целеуказателем. Прицел выводит точку прицеливания на дисплей шлема. Магазин вмещает 60 безгильзовых патронов 5×23 мм.</HALO_UNSC_M7S_SMG.description>
+  <HALO_UNSC_M7S_SMG.label>Пистолет-пулемёт M7S</HALO_UNSC_M7S_SMG.label>
+  <HALO_UNSC_M7_SMG.description>Компактный автоматический пистолет-пулемёт Misriah Armory с магазином на 60 безгильзовых патронов 5×23 мм. Изначально служил запасным оружием экипажей. Во время Восстания его полюбили спецназ и повстанцы за удобство при абордаже и в городе. После войны с Ковенантом на смену M7 пришёл M20.</HALO_UNSC_M7_SMG.description>
+  <HALO_UNSC_M7_SMG.label>Пистолет-пулемёт M7</HALO_UNSC_M7_SMG.label>
+  <HALO_UNSC_M90_Shotgun.description>Помповый дробовик фирмы Weapon System Technology под патроны «Магнум» 8-го калибра. Магазин на 12 патронов вдвое вместительнее обычного для дробовиков ККОН. Уже несколько десятилетий морпехи выбирают его для абордажа.</HALO_UNSC_M90_Shotgun.description>
+  <HALO_UNSC_M90_Shotgun.label>Дробовик M90 CAWS</HALO_UNSC_M90_Shotgun.label>
+  <HALO_UNSC_M9Frag.description>Осколочно-фугасная граната M9 состоит на вооружении всех родов войск ККОН. При взрыве металлический корпус разлетается на осколки, способные пробить большинство видов пехотной брони.</HALO_UNSC_M9Frag.description>
+  <HALO_UNSC_M9Frag.label>Осколочная граната M9</HALO_UNSC_M9Frag.label>
+  <HALO_UNSC_MA37_AR.description>Штатная штурмовая винтовка армии ККОН производства Misriah Armory. Ведёт автоматический огонь бронебойными патронами 7,62×51 мм из магазина на 32 патрона. Во время войны с Ковенантом морпехи перешли на MA5, а армия сохранила MA37. Именно с ней защищали Предел.</HALO_UNSC_MA37_AR.description>
+  <HALO_UNSC_MA37_AR.label>Штурмовая винтовка MA37</HALO_UNSC_MA37_AR.label>
+  <HALO_UNSC_MA5B_AR.description>Ранняя компактная модель штурмовой винтовки MA5 фирмы Misriah Armory. Ведёт автоматический огонь бронебойными патронами 7,62×51 мм из магазина на 60 патронов. Уступает поздним MA5 в точности, но компактность и ёмкий магазин сделали её незаменимой при обороне и абордаже кораблей во время Восстания и войны с Ковенантом.</HALO_UNSC_MA5B_AR.description>
+  <HALO_UNSC_MA5B_AR.label>Штурмовая винтовка MA5B</HALO_UNSC_MA5B_AR.label>
+  <HALO_UNSC_MK50_Pistol.description>Компактный самозарядный пистолет фирмы Emerson Tactical Systems. Магазин вмещает 12 патронов калибра 10 мм. Уступает «Магнуму» M6 в мощности, зато быстр и точен вблизи. После войны с Ковенантом стал популярен у спартанцев и спецназа.</HALO_UNSC_MK50_Pistol.description>
+  <HALO_UNSC_MK50_Pistol.label>Пистолет MK50 Sidekick</HALO_UNSC_MK50_Pistol.label>
+  <HALO_UNSC_MarineArmor.description>Боевая форма морской пехоты ККОН с бронепластинами на туловище, плечах и голенях. Хорошо держит обычные пули, но плазма быстро прожигает её.</HALO_UNSC_MarineArmor.description>
+  <HALO_UNSC_MarineArmor.label>Броня морпеха</HALO_UNSC_MarineArmor.label>
+  <HALO_UNSC_MarineHelmet_Advanced.description>Штатный шлем CH252 выпускают в нескольких вариантах и окрашивают под броню морпеха. К нему крепятся голографический окуляр, регистратор, выносной микрофон, поляризационные очки, фонарь или прибор ночного видения. Морпехи иногда надевают под шлем балаклаву. Для работы в опасной среде используют противогаз, например S90.</HALO_UNSC_MarineHelmet_Advanced.description>
+  <HALO_UNSC_MarineHelmet_Advanced.label>Улучшенный шлем морпеха ККОН</HALO_UNSC_MarineHelmet_Advanced.label>
+  <HALO_UNSC_MarineHelmet_Marksman.description>Штатный шлем CH252 выпускают в нескольких вариантах и окрашивают под броню морпеха. К нему крепятся голографический окуляр, регистратор, выносной микрофон, поляризационные очки, фонарь или прибор ночного видения. Морпехи иногда надевают под шлем балаклаву. Для работы в опасной среде используют противогаз, например S90.</HALO_UNSC_MarineHelmet_Marksman.description>
+  <HALO_UNSC_MarineHelmet_Marksman.label>Шлем меткого стрелка ККОН</HALO_UNSC_MarineHelmet_Marksman.label>
+  <HALO_UNSC_MarineHelmet_Regular.description>Штатный боевой шлем морской пехоты ККОН в цвет брони. На него можно установить тактический монокуляр, камеру, микрофон радиостанции, фонарь или прибор ночного видения.</HALO_UNSC_MarineHelmet_Regular.description>
+  <HALO_UNSC_MarineHelmet_Regular.label>Шлем морпеха ККОН</HALO_UNSC_MarineHelmet_Regular.label>
+  <HALO_UNSC_MarineHelmet_Reinforced.description>Штатный шлем CH252 выпускают в нескольких вариантах и окрашивают под броню морпеха. К нему крепятся голографический окуляр, регистратор, выносной микрофон, поляризационные очки, фонарь или прибор ночного видения. Морпехи иногда надевают под шлем балаклаву. Для работы в опасной среде используют противогаз, например S90.</HALO_UNSC_MarineHelmet_Reinforced.description>
+  <HALO_UNSC_MarineHelmet_Reinforced.label>Усиленный шлем морпеха ККОН</HALO_UNSC_MarineHelmet_Reinforced.label>
+  <HALO_UNSC_MjolnirArmor.description>Силовая штурмовая броня «Мьёльнир» создана отделом материаловедения Управления военно-морской разведки в рамках программы «Спартанец-II». Полтонны композитной брони приводит в движение компактный термоядерный реактор. Безопасно носить её могут только усиленные спартанцы. Герметичный костюм защищает от вакуума, ядов и радиации. Его приводы позволяют поднимать две тонны и реагировать быстрее обычного солдата. В поздних моделях появился энергощит на основе трофейных технологий Ковенанта.</HALO_UNSC_MjolnirArmor.description>
+  <HALO_UNSC_MjolnirArmor.label>Броня «Мьёльнир»</HALO_UNSC_MjolnirArmor.label>
+  <HALO_UNSC_MjolnirHelmet.description>Герметичный шлем силовой брони «Мьёльнир» защищает от вакуума, ядовитых газов и радиации. Связывает бойца с компьютером костюма и боевой сетью ККОН.</HALO_UNSC_MjolnirHelmet.description>
+  <HALO_UNSC_MjolnirHelmet.label>Шлем «Мьёльнир»</HALO_UNSC_MjolnirHelmet.label>
+  <HALO_UNSC_ODSTArmor.description>Броня УВОД рассчитана на десантирование с орбиты. Герметичная оболочка ненадолго защищает в вакууме, поддерживает безопасную температуру и прикрывает от пуль, жара при входе в атмосферу и энергетического оружия Ковенанта.</HALO_UNSC_ODSTArmor.description>
+  <HALO_UNSC_ODSTArmor.label>Броня УВОД</HALO_UNSC_ODSTArmor.label>
+  <HALO_UNSC_ODSTHelmet.description>Закрытый шлем УВОД с мягкой подкладкой и теплоотводящим покрытием титановой оболочки. Запаса воздуха хватает на 15 минут. Поляризация визора позволяет скрыть лицо.</HALO_UNSC_ODSTHelmet.description>
+  <HALO_UNSC_ODSTHelmet.label>Шлем УВОД</HALO_UNSC_ODSTHelmet.label>
+  <HALO_UNSC_Proj_M9Frag.label>Осколочная граната M9</HALO_UNSC_Proj_M9Frag.label>
+  <HALO_UNSC_ResearchTerminal.description>Терминал позволяет подключённым исследовательским столам изучать передовые проекты. Он ускоряет исследования и открывает доступ к технологиям ККОН.</HALO_UNSC_ResearchTerminal.description>
+  <HALO_UNSC_ResearchTerminal.label>Исследовательский терминал ККОН</HALO_UNSC_ResearchTerminal.label>
+  <HALO_UNSC_SRS99_AM.description>Самозарядная крупнокалиберная винтовка Misriah Armory. Штатное оружие снайперов ККОН с 2521 года. Магазин на 4 бронебойных патрона 14,5×114 мм и прицел Oracle с увеличением до 10 крат. Одним выстрелом пробивает и энергощит, и тяжёлую броню. Поражает технику с огромного расстояния.</HALO_UNSC_SRS99_AM.description>
+  <HALO_UNSC_SRS99_AM.label>Снайперская винтовка SRS99</HALO_UNSC_SRS99_AM.label>
+  <HALO_UNSC_TurretGun_AIE486H.description>Громкий трёхствольный станковый пулемёт на треноге. Использует ленточную подачу патронов калибра 7,62×51 мм. Морпехи ценят его и за убойную силу, и за то, какой страх он внушает врагу.</HALO_UNSC_TurretGun_AIE486H.description>
+  <HALO_UNSC_TurretGun_AIE486H.label>Пулемёт AIE-486H</HALO_UNSC_TurretGun_AIE486H.label>
+  <HALO_UNSC_TurretGun_M46Vulcan.description>«Вулкан» — лёгкое многоствольное зенитное орудие с электроприводом и ленточным питанием под патрон 12,7×99 мм. Изначально его создавали для обороны пограничных застав, но известность ему принесли машины «Бородавочник». M46 — самая распространённая модель в ККОН.</HALO_UNSC_TurretGun_M46Vulcan.description>
+  <HALO_UNSC_TurretGun_M46Vulcan.label>Пулемёт M46 Vulcan</HALO_UNSC_TurretGun_M46Vulcan.label>
+  <HALO_UNSC_Turret_AIE486H.description>Громкий трёхствольный станковый пулемёт на треноге. Использует ленточную подачу патронов калибра 7,62×51 мм. Морпехи ценят его и за убойную силу, и за то, какой страх он внушает врагу.</HALO_UNSC_Turret_AIE486H.description>
+  <HALO_UNSC_Turret_AIE486H.label>Пулемёт AIE-486H</HALO_UNSC_Turret_AIE486H.label>
+  <HALO_UNSC_Turret_M46Vulcan.description>«Вулкан» — лёгкое многоствольное зенитное орудие с электроприводом и ленточным питанием под патрон 12,7×99 мм. Изначально его создавали для обороны пограничных застав, но известность ему принесли машины «Бородавочник». M46 — самая распространённая модель в ККОН.</HALO_UNSC_Turret_M46Vulcan.description>
+  <HALO_UNSC_Turret_M46Vulcan.label>Пулемёт M46 Vulcan</HALO_UNSC_Turret_M46Vulcan.label>
+  <HALO_UNSC_VK78_DMR.description>Автоматическая винтовка Vakara GmbH, долго служившая основным оружием пограничных колоний. Магазин на 20 патронов 6,5×48 мм, двукратный прицел. Новые версии морпехов при прицеливании переходят на одиночный огонь. В отличие от большинства винтовок ККОН, магазин расположен перед рукоятью.</HALO_UNSC_VK78_DMR.description>
+  <HALO_UNSC_VK78_DMR.label>Винтовка VK78 Commando</HALO_UNSC_VK78_DMR.label>
+</LanguageData>

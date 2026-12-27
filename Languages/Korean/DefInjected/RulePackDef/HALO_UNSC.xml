@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Insurgents_NamerFaction.rulePack.rulesStrings>
+    <li>name-&gt;통합 반군 전선</li>
+    <li>name-&gt;자유해방당</li>
+    <li>name-&gt;분리주의 연합</li>
+    <li>name-&gt;신식민지 동맹</li>
+  </HALO_UNSC_Insurgents_NamerFaction.rulePack.rulesStrings>
+  <HALO_UNSC_Insurgents_NamerFactionBases.rulePack.rulesStrings>
+    <li>name-&gt;에리다누스 세쿤두스</li>
+    <li>name-&gt;새 희망 기지</li>
+    <li>name-&gt;러블</li>
+    <li>name-&gt;베네치아</li>
+    <li>name-&gt;[nameB] 반란군 세포</li>
+    <li>nameB-&gt;alfa</li>
+    <li>nameB-&gt;bravo</li>
+    <li>nameB-&gt;charlie</li>
+    <li>nameB-&gt;delta</li>
+    <li>nameB-&gt;echo</li>
+    <li>nameB-&gt;foxtrot</li>
+    <li>nameB-&gt;golf</li>
+    <li>nameB-&gt;hotel</li>
+    <li>nameB-&gt;india</li>
+    <li>nameB-&gt;juliett</li>
+    <li>nameB-&gt;kilo</li>
+    <li>nameB-&gt;lima</li>
+    <li>nameB-&gt;mike</li>
+    <li>nameB-&gt;november</li>
+    <li>nameB-&gt;oscar</li>
+    <li>nameB-&gt;papa</li>
+    <li>nameB-&gt;quebec</li>
+    <li>nameB-&gt;romeo</li>
+    <li>nameB-&gt;sierra</li>
+    <li>nameB-&gt;tango</li>
+    <li>nameB-&gt;uniform</li>
+    <li>nameB-&gt;victor</li>
+    <li>nameB-&gt;whiskey</li>
+    <li>nameB-&gt;xray</li>
+    <li>nameB-&gt;yankee</li>
+    <li>nameB-&gt;zulu</li>
+  </HALO_UNSC_Insurgents_NamerFactionBases.rulePack.rulesStrings>
+  <HALO_UNSC_NamerFaction.rulePack.rulesStrings>
+    <li>name-&gt;UNSC 제1함대</li>
+    <li>name-&gt;UNSC 제2함대</li>
+    <li>name-&gt;UNSC 제3함대</li>
+    <li>name-&gt;UNSC 제4함대</li>
+    <li>name-&gt;UNSC 제5함대</li>
+    <li>name-&gt;UNSC 제6함대</li>
+    <li>name-&gt;UNSC 제7함대</li>
+    <li>name-&gt;UNSC 제8함대</li>
+    <li>name-&gt;UNSC 제9함대</li>
+    <li>name-&gt;UNSC 제10함대</li>
+    <li>name-&gt;UNSC 제11함대</li>
+    <li>name-&gt;UNSC 제12함대</li>
+    <li>name-&gt;UNSC 제13함대</li>
+    <li>name-&gt;UNSC 제14함대</li>
+    <li>name-&gt;UNSC 제15함대</li>
+    <li>name-&gt;UNSC 제16함대</li>
+    <li>name-&gt;UNSC 제17함대</li>
+    <li>name-&gt;UNSC 제18함대</li>
+    <li>name-&gt;UNSC 제19함대</li>
+    <li>name-&gt;UNSC 제20함대</li>
+    <li>name-&gt;UNSC 제21함대</li>
+    <li>name-&gt;UNSC 제22함대</li>
+    <li>name-&gt;UNSC 제23함대</li>
+    <li>name-&gt;UNSC 제24함대</li>
+    <li>name-&gt;UNSC 제25함대</li>
+    <li>name-&gt;UNSC 제26함대</li>
+    <li>name-&gt;UNSC 제27함대</li>
+    <li>name-&gt;UNSC 제28함대</li>
+    <li>name-&gt;UNSC 제29함대</li>
+    <li>name-&gt;UNSC 제30함대</li>
+    <li>name-&gt;UNSC 제31함대</li>
+    <li>name-&gt;UNSC 제32함대</li>
+    <li>name-&gt;UNSC 제33함대</li>
+    <li>name-&gt;UNSC 제34함대</li>
+    <li>name-&gt;UNSC 제35함대</li>
+    <li>name-&gt;UNSC 제36함대</li>
+    <li>name-&gt;UNSC 제37함대</li>
+    <li>name-&gt;UNSC 제38함대</li>
+    <li>name-&gt;UNSC 제39함대</li>
+    <li>name-&gt;UNSC 제40함대</li>
+    <li>name-&gt;UNSC 제41함대</li>
+    <li>name-&gt;UNSC 제42함대</li>
+    <li>name-&gt;UNSC 제43함대</li>
+    <li>name-&gt;UNSC 제44함대</li>
+    <li>name-&gt;UNSC 제45함대</li>
+    <li>name-&gt;UNSC 제46함대</li>
+    <li>name-&gt;UNSC 제47함대</li>
+    <li>name-&gt;UNSC 제48함대</li>
+    <li>name-&gt;UNSC 제49함대</li>
+    <li>name-&gt;UNSC 제50함대</li>
+    <li>name-&gt;UNSC 제51함대</li>
+    <li>name-&gt;UNSC 제52함대</li>
+    <li>name-&gt;UNSC 제53함대</li>
+    <li>name-&gt;UNSC 제54함대</li>
+    <li>name-&gt;UNSC 제55함대</li>
+    <li>name-&gt;UNSC 제56함대</li>
+    <li>name-&gt;UNSC 제1해병 원정군</li>
+    <li>name-&gt;UNSC 제2해병 원정군</li>
+    <li>name-&gt;UNSC 제3해병 원정군</li>
+    <li>name-&gt;UNSC 제4해병 원정군</li>
+    <li>name-&gt;UNSC 제5해병 원정군</li>
+    <li>name-&gt;UNSC 제6해병 원정군</li>
+    <li>name-&gt;UNSC 제7해병 원정군</li>
+    <li>name-&gt;UNSC 제8해병 원정군</li>
+    <li>name-&gt;UNSC 제9해병 원정군</li>
+    <li>name-&gt;UNSC 제10해병 원정군</li>
+    <li>name-&gt;UNSC 제11해병 원정군</li>
+    <li>name-&gt;UNSC 제12해병 원정군</li>
+    <li>name-&gt;UNSC 제13해병 원정군</li>
+    <li>name-&gt;UNSC 제14해병 원정군</li>
+    <li>name-&gt;UNSC 제15해병 원정군</li>
+    <li>name-&gt;UNSC 제16해병 원정군</li>
+    <li>name-&gt;UNSC 제17해병 원정군</li>
+    <li>name-&gt;UNSC 제18해병 원정군</li>
+    <li>name-&gt;UNSC 제19해병 원정군</li>
+    <li>name-&gt;UNSC 제20해병 원정군</li>
+    <li>name-&gt;UNSC 제21해병 원정군</li>
+    <li>name-&gt;UNSC 제22해병 원정군</li>
+    <li>name-&gt;UNSC 제23해병 원정군</li>
+    <li>name-&gt;UNSC 제24해병 원정군</li>
+    <li>name-&gt;UNSC 제25해병 원정군</li>
+    <li>name-&gt;UNSC 제26해병 원정군</li>
+    <li>name-&gt;UNSC 제27해병 원정군</li>
+    <li>name-&gt;UNSC 제28해병 원정군</li>
+    <li>name-&gt;UNSC 제29해병 원정군</li>
+    <li>name-&gt;UNSC 제30해병 원정군</li>
+    <li>name-&gt;UNSC 제31해병 원정군</li>
+    <li>name-&gt;UNSC 제32해병 원정군</li>
+    <li>name-&gt;UNSC 제33해병 원정군</li>
+    <li>name-&gt;UNSC 제34해병 원정군</li>
+    <li>name-&gt;UNSC 제35해병 원정군</li>
+    <li>name-&gt;UNSC 제36해병 원정군</li>
+    <li>name-&gt;UNSC 제37해병 원정군</li>
+    <li>name-&gt;UNSC 제38해병 원정군</li>
+    <li>name-&gt;UNSC 제39해병 원정군</li>
+    <li>name-&gt;UNSC 제40해병 원정군</li>
+    <li>name-&gt;UNSC 제41해병 원정군</li>
+    <li>name-&gt;UNSC 제42해병 원정군</li>
+    <li>name-&gt;UNSC 제43해병 원정군</li>
+    <li>name-&gt;UNSC 제44해병 원정군</li>
+    <li>name-&gt;UNSC 제45해병 원정군</li>
+    <li>name-&gt;UNSC 제46해병 원정군</li>
+    <li>name-&gt;UNSC 제47해병 원정군</li>
+    <li>name-&gt;UNSC 제48해병 원정군</li>
+    <li>name-&gt;UNSC 제49해병 원정군</li>
+    <li>name-&gt;UNSC 제50해병 원정군</li>
+    <li>name-&gt;UNSC 제51해병 원정군</li>
+    <li>name-&gt;UNSC 제52해병 원정군</li>
+    <li>name-&gt;UNSC 제53해병 원정군</li>
+    <li>name-&gt;UNSC 제54해병 원정군</li>
+    <li>name-&gt;UNSC 제55해병 원정군</li>
+    <li>name-&gt;UNSC 제56해병 원정군</li>
+  </HALO_UNSC_NamerFaction.rulePack.rulesStrings>
+  <HALO_UNSC_NamerFactionBases.rulePack.rulesStrings>
+    <li>name-&gt;[nameB] 군사 전초기지</li>
+    <li>nameB-&gt;alfa</li>
+    <li>nameB-&gt;bravo</li>
+    <li>nameB-&gt;charlie</li>
+    <li>nameB-&gt;delta</li>
+    <li>nameB-&gt;echo</li>
+    <li>nameB-&gt;foxtrot</li>
+    <li>nameB-&gt;golf</li>
+    <li>nameB-&gt;hotel</li>
+    <li>nameB-&gt;india</li>
+    <li>nameB-&gt;juliett</li>
+    <li>nameB-&gt;kilo</li>
+    <li>nameB-&gt;lima</li>
+    <li>nameB-&gt;mike</li>
+    <li>nameB-&gt;november</li>
+    <li>nameB-&gt;oscar</li>
+    <li>nameB-&gt;papa</li>
+    <li>nameB-&gt;quebec</li>
+    <li>nameB-&gt;romeo</li>
+    <li>nameB-&gt;sierra</li>
+    <li>nameB-&gt;tango</li>
+    <li>nameB-&gt;uniform</li>
+    <li>nameB-&gt;victor</li>
+    <li>nameB-&gt;whiskey</li>
+    <li>nameB-&gt;xray</li>
+    <li>nameB-&gt;yankee</li>
+    <li>nameB-&gt;zulu</li>
+  </HALO_UNSC_NamerFactionBases.rulePack.rulesStrings>
+</LanguageData>

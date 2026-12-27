@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Ammo_10mmUNSC_AP.description>MK50 사이드킥 권총에 쓰이는 강력한 대구경 탄약입니다.</Ammo_10mmUNSC_AP.description>
+  <Ammo_10mmUNSC_AP.label>10 mm UNSC 탄약 (철갑)</Ammo_10mmUNSC_AP.label>
+  <Ammo_10mmUNSC_FMJ.description>MK50 사이드킥 권총에 쓰이는 강력한 대구경 탄약입니다.</Ammo_10mmUNSC_FMJ.description>
+  <Ammo_10mmUNSC_FMJ.label>10 mm UNSC 탄약 (FMJ)</Ammo_10mmUNSC_FMJ.label>
+  <Ammo_10mmUNSC_HP.description>MK50 사이드킥 권총에 쓰이는 강력한 대구경 탄약입니다.</Ammo_10mmUNSC_HP.description>
+  <Ammo_10mmUNSC_HP.label>10 mm UNSC 탄약 (확장탄)</Ammo_10mmUNSC_HP.label>
+  <Ammo_127x40mmUNSC_AP.description>권총탄 가운데 구경이 가장 큰 편에 속하는 고위력 탄약으로, UNSC 매그넘 권총에 주로 쓰입니다.</Ammo_127x40mmUNSC_AP.description>
+  <Ammo_127x40mmUNSC_AP.label>12.7×40 mm UNSC 탄약 (철갑)</Ammo_127x40mmUNSC_AP.label>
+  <Ammo_127x40mmUNSC_FMJ.description>권총탄 가운데 구경이 가장 큰 편에 속하는 고위력 탄약으로, UNSC 매그넘 권총에 주로 쓰입니다.</Ammo_127x40mmUNSC_FMJ.description>
+  <Ammo_127x40mmUNSC_FMJ.label>12.7×40 mm UNSC 탄약 (FMJ)</Ammo_127x40mmUNSC_FMJ.label>
+  <Ammo_127x40mmUNSC_HP.description>권총탄 가운데 구경이 가장 큰 편에 속하는 고위력 탄약으로, UNSC 매그넘 권총에 주로 쓰입니다.</Ammo_127x40mmUNSC_HP.description>
+  <Ammo_127x40mmUNSC_HP.label>12.7×40 mm UNSC 탄약 (확장탄)</Ammo_127x40mmUNSC_HP.label>
+  <Ammo_127x99mmUNSC_FMJ.description>여러 UNSC 중기관총에 쓰이는 대구경 탄약입니다.</Ammo_127x99mmUNSC_FMJ.description>
+  <Ammo_127x99mmUNSC_FMJ.label>12.7×99 mm UNSC 탄약 (FMJ)</Ammo_127x99mmUNSC_FMJ.label>
+  <Ammo_127x99mmUNSC_HE.description>여러 UNSC 중기관총에 쓰이는 대구경 탄약입니다.</Ammo_127x99mmUNSC_HE.description>
+  <Ammo_127x99mmUNSC_HE.label>12.7×99 mm UNSC 탄약 (철갑고폭)</Ammo_127x99mmUNSC_HE.label>
+  <Ammo_127x99mmUNSC_Incendiary.description>여러 UNSC 중기관총에 쓰이는 대구경 탄약입니다.</Ammo_127x99mmUNSC_Incendiary.description>
+  <Ammo_127x99mmUNSC_Incendiary.label>12.7×99 mm UNSC 탄약 (철갑소이)</Ammo_127x99mmUNSC_Incendiary.label>
+  <Ammo_127x99mmUNSC_Sabot.description>여러 UNSC 중기관총에 쓰이는 대구경 탄약입니다.</Ammo_127x99mmUNSC_Sabot.description>
+  <Ammo_127x99mmUNSC_Sabot.label>12.7×99 mm UNSC 탄약 (분리철갑)</Ammo_127x99mmUNSC_Sabot.label>
+  <Ammo_145x114mmUNSC_FMJ.description>원래 대전차 소총용으로 설계된 구식 탄약으로, 현재 UNSC의 중저격소총에 쓰입니다.</Ammo_145x114mmUNSC_FMJ.description>
+  <Ammo_145x114mmUNSC_FMJ.label>14.5×114 mm UNSC 탄약 (FMJ)</Ammo_145x114mmUNSC_FMJ.label>
+  <Ammo_145x114mmUNSC_HE.description>원래 대전차 소총용으로 설계된 구식 탄약으로, 현재 UNSC의 중저격소총에 쓰입니다.</Ammo_145x114mmUNSC_HE.description>
+  <Ammo_145x114mmUNSC_HE.label>14.5×114 mm UNSC 탄약 (고폭)</Ammo_145x114mmUNSC_HE.label>
+  <Ammo_145x114mmUNSC_Incendiary.description>원래 대전차 소총용으로 설계된 구식 탄약으로, 현재 UNSC의 중저격소총에 쓰입니다.</Ammo_145x114mmUNSC_Incendiary.description>
+  <Ammo_145x114mmUNSC_Incendiary.label>14.5×114 mm UNSC 탄약 (철갑소이)</Ammo_145x114mmUNSC_Incendiary.label>
+  <Ammo_145x114mmUNSC_Sabot.description>원래 대전차 소총용으로 설계된 구식 탄약으로, 현재 UNSC의 중저격소총에 쓰입니다.</Ammo_145x114mmUNSC_Sabot.description>
+  <Ammo_145x114mmUNSC_Sabot.label>14.5×114 mm UNSC 탄약 (분리철갑)</Ammo_145x114mmUNSC_Sabot.label>
+  <Ammo_40x46mmGrenadeUNSC_EMP.description>UNSC 휴대용 유탄발사기에서 사용하는 중속 유탄입니다.</Ammo_40x46mmGrenadeUNSC_EMP.description>
+  <Ammo_40x46mmGrenadeUNSC_EMP.label>40×46 mm 유탄 (EMP)</Ammo_40x46mmGrenadeUNSC_EMP.label>
+  <Ammo_40x46mmGrenadeUNSC_HE.description>UNSC 휴대용 유탄발사기에서 사용하는 중속 유탄입니다.</Ammo_40x46mmGrenadeUNSC_HE.description>
+  <Ammo_40x46mmGrenadeUNSC_HE.label>40×46 mm 유탄 (고폭)</Ammo_40x46mmGrenadeUNSC_HE.label>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.description>UNSC 휴대용 유탄발사기에서 사용하는 중속 유탄입니다.</Ammo_40x46mmGrenadeUNSC_HEDP.description>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.label>40×46 mm 유탄 (이중목적 고폭)</Ammo_40x46mmGrenadeUNSC_HEDP.label>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.description>UNSC 휴대용 유탄발사기에서 사용하는 중속 유탄입니다.</Ammo_40x46mmGrenadeUNSC_Smoke.description>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.label>40×46 mm 유탄 (연막)</Ammo_40x46mmGrenadeUNSC_Smoke.label>
+  <Ammo_5x23mmCaselessUNSC_AP.description>탄두를 고체 추진제로 감싼 무탄피 탄약입니다. UNSC 기관단총에 쓰입니다.</Ammo_5x23mmCaselessUNSC_AP.description>
+  <Ammo_5x23mmCaselessUNSC_AP.label>5×23 mm 무탄피 UNSC 탄약 (철갑)</Ammo_5x23mmCaselessUNSC_AP.label>
+  <Ammo_5x23mmCaselessUNSC_FMJ.description>탄두를 고체 추진제로 감싼 무탄피 탄약입니다. UNSC 기관단총에 쓰입니다.</Ammo_5x23mmCaselessUNSC_FMJ.description>
+  <Ammo_5x23mmCaselessUNSC_FMJ.label>5×23 mm 무탄피 UNSC 탄약 (FMJ)</Ammo_5x23mmCaselessUNSC_FMJ.label>
+  <Ammo_5x23mmCaselessUNSC_HE.description>탄두를 고체 추진제로 감싼 무탄피 탄약입니다. UNSC 기관단총에 쓰입니다.</Ammo_5x23mmCaselessUNSC_HE.description>
+  <Ammo_5x23mmCaselessUNSC_HE.label>5×23 mm 무탄피 UNSC 탄약 (고폭)</Ammo_5x23mmCaselessUNSC_HE.label>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.description>탄두를 고체 추진제로 감싼 무탄피 탄약입니다. UNSC 기관단총에 쓰입니다.</Ammo_5x23mmCaselessUNSC_Incendiary.description>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.label>5×23 mm 무탄피 UNSC 탄약 (철갑소이)</Ammo_5x23mmCaselessUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_AP.description>비교적 드문 소구경 소총탄입니다. 고성능 추진제 덕분에 위력을 유지하면서도 탄피를 크게 줄였습니다. 현재는 UNSC의 VK78 코만도에만 쓰입니다.</Ammo_65x48mmUNSC_AP.description>
+  <Ammo_65x48mmUNSC_AP.label>6.5×48 mm UNSC 탄약 (철갑)</Ammo_65x48mmUNSC_AP.label>
+  <Ammo_65x48mmUNSC_FMJ.description>비교적 드문 소구경 소총탄입니다. 고성능 추진제 덕분에 위력을 유지하면서도 탄피를 크게 줄였습니다. 현재는 UNSC의 VK78 코만도에만 쓰입니다.</Ammo_65x48mmUNSC_FMJ.description>
+  <Ammo_65x48mmUNSC_FMJ.label>6.5×48 mm UNSC 탄약 (FMJ)</Ammo_65x48mmUNSC_FMJ.label>
+  <Ammo_65x48mmUNSC_HE.description>비교적 드문 소구경 소총탄입니다. 고성능 추진제 덕분에 위력을 유지하면서도 탄피를 크게 줄였습니다. 현재는 UNSC의 VK78 코만도에만 쓰입니다.</Ammo_65x48mmUNSC_HE.description>
+  <Ammo_65x48mmUNSC_HE.label>6.5×48 mm UNSC 탄약 (고폭)</Ammo_65x48mmUNSC_HE.label>
+  <Ammo_65x48mmUNSC_Incendiary.description>비교적 드문 소구경 소총탄입니다. 고성능 추진제 덕분에 위력을 유지하면서도 탄피를 크게 줄였습니다. 현재는 UNSC의 VK78 코만도에만 쓰입니다.</Ammo_65x48mmUNSC_Incendiary.description>
+  <Ammo_65x48mmUNSC_Incendiary.label>6.5×48 mm UNSC 탄약 (철갑소이)</Ammo_65x48mmUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_Sabot.description>비교적 드문 소구경 소총탄입니다. 고성능 추진제 덕분에 위력을 유지하면서도 탄피를 크게 줄였습니다. 현재는 UNSC의 VK78 코만도에만 쓰입니다.</Ammo_65x48mmUNSC_Sabot.description>
+  <Ammo_65x48mmUNSC_Sabot.label>6.5×48 mm UNSC 탄약 (분리철갑)</Ammo_65x48mmUNSC_Sabot.label>
+  <Ammo_762x51mmUNSC_AP.description>오래된 7.62×51mm 탄약의 개량형입니다. 현대식 방탄복을 뚫기 위해 경화 탄심과 개선된 추진제를 사용합니다. 저지력이 약간 낮아진 대신 관통력이 뛰어나 UNSC의 여러 무기에 쓰입니다.</Ammo_762x51mmUNSC_AP.description>
+  <Ammo_762x51mmUNSC_AP.label>7.62×51 mm UNSC 탄약 (철갑)</Ammo_762x51mmUNSC_AP.label>
+  <Ammo_762x51mmUNSC_FMJ.description>오래된 7.62×51mm 탄약의 개량형입니다. 현대식 방탄복을 뚫기 위해 경화 탄심과 개선된 추진제를 사용합니다. 저지력이 약간 낮아진 대신 관통력이 뛰어나 UNSC의 여러 무기에 쓰입니다.</Ammo_762x51mmUNSC_FMJ.description>
+  <Ammo_762x51mmUNSC_FMJ.label>7.62×51 mm UNSC 탄약 (FMJ)</Ammo_762x51mmUNSC_FMJ.label>
+  <Ammo_762x51mmUNSC_HE.description>오래된 7.62×51mm 탄약의 개량형입니다. 현대식 방탄복을 뚫기 위해 경화 탄심과 개선된 추진제를 사용합니다. 저지력이 약간 낮아진 대신 관통력이 뛰어나 UNSC의 여러 무기에 쓰입니다.</Ammo_762x51mmUNSC_HE.description>
+  <Ammo_762x51mmUNSC_HE.label>7.62×51 mm UNSC 탄약 (고폭)</Ammo_762x51mmUNSC_HE.label>
+  <Ammo_762x51mmUNSC_Incendiary.description>오래된 7.62×51mm 탄약의 개량형입니다. 현대식 방탄복을 뚫기 위해 경화 탄심과 개선된 추진제를 사용합니다. 저지력이 약간 낮아진 대신 관통력이 뛰어나 UNSC의 여러 무기에 쓰입니다.</Ammo_762x51mmUNSC_Incendiary.description>
+  <Ammo_762x51mmUNSC_Incendiary.label>7.62×51 mm UNSC 탄약 (철갑소이)</Ammo_762x51mmUNSC_Incendiary.label>
+  <Ammo_762x51mmUNSC_Sabot.description>오래된 7.62×51mm 탄약의 개량형입니다. 현대식 방탄복을 뚫기 위해 경화 탄심과 개선된 추진제를 사용합니다. 저지력이 약간 낮아진 대신 관통력이 뛰어나 UNSC의 여러 무기에 쓰입니다.</Ammo_762x51mmUNSC_Sabot.description>
+  <Ammo_762x51mmUNSC_Sabot.label>7.62×51 mm UNSC 탄약 (분리철갑)</Ammo_762x51mmUNSC_Sabot.label>
+  <Ammo_8GaugeUNSC_Buck.description>주로 군에서 쓰는 드문 대형 산탄입니다.</Ammo_8GaugeUNSC_Buck.description>
+  <Ammo_8GaugeUNSC_Buck.label>8 gauge UNSC 산탄 (벅샷)</Ammo_8GaugeUNSC_Buck.label>
+  <Ammo_8GaugeUNSC_ElectroSlug.description>주로 군에서 쓰는 드문 대형 산탄입니다.</Ammo_8GaugeUNSC_ElectroSlug.description>
+  <Ammo_8GaugeUNSC_ElectroSlug.label>8 gauge UNSC 산탄 (EMP)</Ammo_8GaugeUNSC_ElectroSlug.label>
+  <Ammo_8GaugeUNSC_Flechette.description>주로 군에서 쓰는 드문 대형 산탄입니다.</Ammo_8GaugeUNSC_Flechette.description>
+  <Ammo_8GaugeUNSC_Flechette.label>8 gauge UNSC 산탄 (플레셰트)</Ammo_8GaugeUNSC_Flechette.label>
+  <Ammo_8GaugeUNSC_PrometheumBuck.description>주로 군에서 쓰는 드문 대형 산탄입니다.</Ammo_8GaugeUNSC_PrometheumBuck.description>
+  <Ammo_8GaugeUNSC_PrometheumBuck.label>8 gauge UNSC 산탄 (프로메튬)</Ammo_8GaugeUNSC_PrometheumBuck.label>
+  <Ammo_8GaugeUNSC_Slug.description>주로 군에서 쓰는 드문 대형 산탄입니다.</Ammo_8GaugeUNSC_Slug.description>
+  <Ammo_8GaugeUNSC_Slug.label>8 gauge UNSC 산탄 (슬러그)</Ammo_8GaugeUNSC_Slug.label>
+  <Ammo_95x40mmUNSC_AP.description>비교적 드문 대구경 소총탄입니다. 고성능 추진제로 위력을 유지하면서 탄피를 줄였습니다. 현재는 UNSC 전투소총에만 쓰입니다.</Ammo_95x40mmUNSC_AP.description>
+  <Ammo_95x40mmUNSC_AP.label>9.5×40 mm UNSC 탄약 (철갑)</Ammo_95x40mmUNSC_AP.label>
+  <Ammo_95x40mmUNSC_FMJ.description>비교적 드문 대구경 소총탄입니다. 고성능 추진제로 위력을 유지하면서 탄피를 줄였습니다. 현재는 UNSC 전투소총에만 쓰입니다.</Ammo_95x40mmUNSC_FMJ.description>
+  <Ammo_95x40mmUNSC_FMJ.label>9.5×40 mm UNSC 탄약 (FMJ)</Ammo_95x40mmUNSC_FMJ.label>
+  <Ammo_95x40mmUNSC_Incendiary.description>비교적 드문 대구경 소총탄입니다. 고성능 추진제로 위력을 유지하면서 탄피를 줄였습니다. 현재는 UNSC 전투소총에만 쓰입니다.</Ammo_95x40mmUNSC_Incendiary.description>
+  <Ammo_95x40mmUNSC_Incendiary.label>9.5×40 mm UNSC 탄약 (철갑소이)</Ammo_95x40mmUNSC_Incendiary.label>
+  <Ammo_95x40mmUNSC_Sabot.description>비교적 드문 대구경 소총탄입니다. 고성능 추진제로 위력을 유지하면서 탄피를 줄였습니다. 현재는 UNSC 전투소총에만 쓰입니다.</Ammo_95x40mmUNSC_Sabot.description>
+  <Ammo_95x40mmUNSC_Sabot.label>9.5×40 mm UNSC 탄약 (분리철갑)</Ammo_95x40mmUNSC_Sabot.label>
+  <Ammo_M41RocketUNSC_HE.description>M41 발사기 전용 로켓탄입니다. 발사 후 로켓 모터가 작동해 탄체를 더 멀리 날려 보냅니다.</Ammo_M41RocketUNSC_HE.description>
+  <Ammo_M41RocketUNSC_HE.label>M41 로켓탄 (대인)</Ammo_M41RocketUNSC_HE.label>
+  <Ammo_M41RocketUNSC_HEAT.description>M41 발사기 전용 로켓탄입니다. 발사 후 로켓 모터가 작동해 탄체를 더 멀리 날려 보냅니다.</Ammo_M41RocketUNSC_HEAT.description>
+  <Ammo_M41RocketUNSC_HEAT.label>M41 로켓탄 (대전차고폭)</Ammo_M41RocketUNSC_HEAT.label>
+  <Bullet_10mmUNSC_AP.label>10 mm UNSC 탄두 (철갑)</Bullet_10mmUNSC_AP.label>
+  <Bullet_10mmUNSC_FMJ.label>10 mm UNSC 탄두 (FMJ)</Bullet_10mmUNSC_FMJ.label>
+  <Bullet_10mmUNSC_HP.label>10 mm UNSC 탄두 (확장탄)</Bullet_10mmUNSC_HP.label>
+  <Bullet_127x40mmUNSC_AP.label>12.7×40 mm UNSC 탄두 (철갑)</Bullet_127x40mmUNSC_AP.label>
+  <Bullet_127x40mmUNSC_FMJ.label>12.7×40 mm UNSC 탄두 (FMJ)</Bullet_127x40mmUNSC_FMJ.label>
+  <Bullet_127x40mmUNSC_HP.label>12.7×40 mm UNSC 탄두 (확장탄)</Bullet_127x40mmUNSC_HP.label>
+  <Bullet_127x99mmUNSC_FMJ.label>12.7×99 mm UNSC 탄두 (FMJ)</Bullet_127x99mmUNSC_FMJ.label>
+  <Bullet_127x99mmUNSC_HE.label>12.7×99 mm UNSC 탄두 (철갑고폭)</Bullet_127x99mmUNSC_HE.label>
+  <Bullet_127x99mmUNSC_Incendiary.label>12.7×99 mm UNSC 탄두 (철갑소이)</Bullet_127x99mmUNSC_Incendiary.label>
+  <Bullet_127x99mmUNSC_Sabot.label>12.7×99 mm UNSC 탄두 (분리철갑)</Bullet_127x99mmUNSC_Sabot.label>
+  <Bullet_145x114mmUNSC_FMJ.label>14.5×114 mm UNSC 탄두 (FMJ)</Bullet_145x114mmUNSC_FMJ.label>
+  <Bullet_145x114mmUNSC_HE.label>14.5×114 mm UNSC 탄두 (고폭)</Bullet_145x114mmUNSC_HE.label>
+  <Bullet_145x114mmUNSC_Incendiary.label>14.5×114 mm UNSC 탄두 (철갑소이)</Bullet_145x114mmUNSC_Incendiary.label>
+  <Bullet_145x114mmUNSC_Sabot.label>14.5×114 mm UNSC 탄두 (분리철갑)</Bullet_145x114mmUNSC_Sabot.label>
+  <Bullet_40x46mmGrenadeUNSC_EMP.label>40×46 mm UNSC 유탄 (EMP)</Bullet_40x46mmGrenadeUNSC_EMP.label>
+  <Bullet_40x46mmGrenadeUNSC_HE.label>40×46 mm UNSC 유탄 (고폭)</Bullet_40x46mmGrenadeUNSC_HE.label>
+  <Bullet_40x46mmGrenadeUNSC_HEDP.label>40×46 mm UNSC 유탄 (이중목적 고폭)</Bullet_40x46mmGrenadeUNSC_HEDP.label>
+  <Bullet_40x46mmGrenadeUNSC_Smoke.label>40×46 mm UNSC 유탄 (연막)</Bullet_40x46mmGrenadeUNSC_Smoke.label>
+  <Bullet_5x23mmCaselessUNSC_AP.label>5 mm 무탄피 탄두 (철갑)</Bullet_5x23mmCaselessUNSC_AP.label>
+  <Bullet_5x23mmCaselessUNSC_FMJ.label>5 mm 무탄피 탄두 (FMJ)</Bullet_5x23mmCaselessUNSC_FMJ.label>
+  <Bullet_5x23mmCaselessUNSC_HE.label>5 mm 무탄피 탄두 (고폭)</Bullet_5x23mmCaselessUNSC_HE.label>
+  <Bullet_5x23mmCaselessUNSC_Incendiary.label>5 mm 무탄피 탄두 (철갑소이)</Bullet_5x23mmCaselessUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_AP.label>7.62 mm UNSC 탄두 (철갑)</Bullet_65x48mmUNSC_AP.label>
+  <Bullet_65x48mmUNSC_FMJ.label>7.62 mm UNSC 탄두 (FMJ)</Bullet_65x48mmUNSC_FMJ.label>
+  <Bullet_65x48mmUNSC_HE.label>7.62 mm UNSC 탄두 (고폭)</Bullet_65x48mmUNSC_HE.label>
+  <Bullet_65x48mmUNSC_Incendiary.label>7.62 mm UNSC 탄두 (철갑소이)</Bullet_65x48mmUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_Sabot.label>7.62 mm UNSC 탄두 (분리철갑)</Bullet_65x48mmUNSC_Sabot.label>
+  <Bullet_762x51mmUNSC_AP.label>7.62 mm UNSC 탄두 (철갑)</Bullet_762x51mmUNSC_AP.label>
+  <Bullet_762x51mmUNSC_FMJ.label>7.62 mm UNSC 탄두 (FMJ)</Bullet_762x51mmUNSC_FMJ.label>
+  <Bullet_762x51mmUNSC_HE.label>7.62 mm UNSC 탄두 (고폭)</Bullet_762x51mmUNSC_HE.label>
+  <Bullet_762x51mmUNSC_Incendiary.label>7.62 mm UNSC 탄두 (철갑소이)</Bullet_762x51mmUNSC_Incendiary.label>
+  <Bullet_762x51mmUNSC_Sabot.label>7.62 mm UNSC 탄두 (분리철갑)</Bullet_762x51mmUNSC_Sabot.label>
+  <Bullet_8GaugeUNSC_Buck.label>벅샷 납탄</Bullet_8GaugeUNSC_Buck.label>
+  <Bullet_8GaugeUNSC_ElectroSlug.label>EMP 슬러그</Bullet_8GaugeUNSC_ElectroSlug.label>
+  <Bullet_8GaugeUNSC_Flechette.label>플레셰트</Bullet_8GaugeUNSC_Flechette.label>
+  <Bullet_8GaugeUNSC_PrometheumBuck.label>프로메튬에 적신 산탄</Bullet_8GaugeUNSC_PrometheumBuck.label>
+  <Bullet_8GaugeUNSC_Slug.label>산탄총 슬러그</Bullet_8GaugeUNSC_Slug.label>
+  <Bullet_95x40mmUNSC_AP.label>9.5×40 mm UNSC 탄두 (철갑)</Bullet_95x40mmUNSC_AP.label>
+  <Bullet_95x40mmUNSC_FMJ.label>9.5×40 mm UNSC 탄두 (FMJ)</Bullet_95x40mmUNSC_FMJ.label>
+  <Bullet_95x40mmUNSC_Incendiary.label>9.5×40 mm UNSC 탄두 (철갑소이)</Bullet_95x40mmUNSC_Incendiary.label>
+  <Bullet_95x40mmUNSC_Sabot.label>9.5×40 mm UNSC 탄두 (분리철갑)</Bullet_95x40mmUNSC_Sabot.label>
+  <Bullet_M41RocketUNSC_HE.label>M41 UNSC 로켓탄 (고폭)</Bullet_M41RocketUNSC_HE.label>
+  <Bullet_M41RocketUNSC_HEAT.label>M41 UNSC 로켓탄 (대전차고폭)</Bullet_M41RocketUNSC_HEAT.label>
+  <HALO_UNSC_BR55_BR.tools.0.label>개머리판</HALO_UNSC_BR55_BR.tools.0.label>
+  <HALO_UNSC_BR55_BR.tools.1.label>총열</HALO_UNSC_BR55_BR.tools.1.label>
+  <HALO_UNSC_BR55_BR.tools.2.label>총구</HALO_UNSC_BR55_BR.tools.2.label>
+  <HALO_UNSC_LaserBeam_SpartanLaser.label>UNSC 스파르탄 레이저 광선</HALO_UNSC_LaserBeam_SpartanLaser.label>
+  <HALO_UNSC_M319_GL.tools.0.label>총열</HALO_UNSC_M319_GL.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.0.label>개머리판</HALO_UNSC_M392_DMR.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.1.label>총열</HALO_UNSC_M392_DMR.tools.1.label>
+  <HALO_UNSC_M392_DMR.tools.2.label>총구</HALO_UNSC_M392_DMR.tools.2.label>
+  <HALO_UNSC_M41_RL.tools.0.label>총열</HALO_UNSC_M41_RL.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.0.label>손잡이</HALO_UNSC_M6G_Pistol.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.1.label>총구</HALO_UNSC_M6G_Pistol.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.0.label>개머리판</HALO_UNSC_M739_LMG.tools.0.label>
+  <HALO_UNSC_M739_LMG.tools.1.label>총열</HALO_UNSC_M739_LMG.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.2.label>총구</HALO_UNSC_M739_LMG.tools.2.label>
+  <HALO_UNSC_M7S_SMG.tools.0.label>손잡이</HALO_UNSC_M7S_SMG.tools.0.label>
+  <HALO_UNSC_M7S_SMG.tools.1.label>총구</HALO_UNSC_M7S_SMG.tools.1.label>
+  <HALO_UNSC_M7_SMG.tools.0.label>손잡이</HALO_UNSC_M7_SMG.tools.0.label>
+  <HALO_UNSC_M7_SMG.tools.1.label>총구</HALO_UNSC_M7_SMG.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.0.label>개머리판</HALO_UNSC_M90_Shotgun.tools.0.label>
+  <HALO_UNSC_M90_Shotgun.tools.1.label>총열</HALO_UNSC_M90_Shotgun.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.2.label>총구</HALO_UNSC_M90_Shotgun.tools.2.label>
+  <HALO_UNSC_MA37_AR.tools.0.label>개머리판</HALO_UNSC_MA37_AR.tools.0.label>
+  <HALO_UNSC_MA37_AR.tools.1.label>총열</HALO_UNSC_MA37_AR.tools.1.label>
+  <HALO_UNSC_MA37_AR.tools.2.label>총구</HALO_UNSC_MA37_AR.tools.2.label>
+  <HALO_UNSC_MA5B_AR.tools.0.label>개머리판</HALO_UNSC_MA5B_AR.tools.0.label>
+  <HALO_UNSC_MA5B_AR.tools.1.label>총열</HALO_UNSC_MA5B_AR.tools.1.label>
+  <HALO_UNSC_MA5B_AR.tools.2.label>총구</HALO_UNSC_MA5B_AR.tools.2.label>
+  <HALO_UNSC_MK50_Pistol.tools.0.label>손잡이</HALO_UNSC_MK50_Pistol.tools.0.label>
+  <HALO_UNSC_MK50_Pistol.tools.1.label>총구</HALO_UNSC_MK50_Pistol.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.0.label>개머리판</HALO_UNSC_SRS99_AM.tools.0.label>
+  <HALO_UNSC_SRS99_AM.tools.1.label>총열</HALO_UNSC_SRS99_AM.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.2.label>총구</HALO_UNSC_SRS99_AM.tools.2.label>
+  <HALO_UNSC_VK78_DMR.tools.0.label>개머리판</HALO_UNSC_VK78_DMR.tools.0.label>
+  <HALO_UNSC_VK78_DMR.tools.1.label>총열</HALO_UNSC_VK78_DMR.tools.1.label>
+  <HALO_UNSC_VK78_DMR.tools.2.label>총구</HALO_UNSC_VK78_DMR.tools.2.label>
+</LanguageData>

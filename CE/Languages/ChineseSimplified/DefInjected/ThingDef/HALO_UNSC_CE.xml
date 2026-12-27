@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Ammo_10mmUNSC_AP.description>MK50 Sidekick手枪使用的大威力大口径枪弹。</Ammo_10mmUNSC_AP.description>
+  <Ammo_10mmUNSC_AP.label>10毫米 UNSC枪弹 (穿甲)</Ammo_10mmUNSC_AP.label>
+  <Ammo_10mmUNSC_FMJ.description>MK50 Sidekick手枪使用的大威力大口径枪弹。</Ammo_10mmUNSC_FMJ.description>
+  <Ammo_10mmUNSC_FMJ.label>10毫米 UNSC枪弹 (全金属被甲)</Ammo_10mmUNSC_FMJ.label>
+  <Ammo_10mmUNSC_HP.description>MK50 Sidekick手枪使用的大威力大口径枪弹。</Ammo_10mmUNSC_HP.description>
+  <Ammo_10mmUNSC_HP.label>10毫米 UNSC枪弹 (空尖)</Ammo_10mmUNSC_HP.label>
+  <Ammo_127x40mmUNSC_AP.description>这是一种威力强劲的大口径手枪弹，常用于UNSC的马格南系列手枪。</Ammo_127x40mmUNSC_AP.description>
+  <Ammo_127x40mmUNSC_AP.label>12.7×40毫米 UNSC枪弹 (穿甲)</Ammo_127x40mmUNSC_AP.label>
+  <Ammo_127x40mmUNSC_FMJ.description>这是一种威力强劲的大口径手枪弹，常用于UNSC的马格南系列手枪。</Ammo_127x40mmUNSC_FMJ.description>
+  <Ammo_127x40mmUNSC_FMJ.label>12.7×40毫米 UNSC枪弹 (全金属被甲)</Ammo_127x40mmUNSC_FMJ.label>
+  <Ammo_127x40mmUNSC_HP.description>这是一种威力强劲的大口径手枪弹，常用于UNSC的马格南系列手枪。</Ammo_127x40mmUNSC_HP.description>
+  <Ammo_127x40mmUNSC_HP.label>12.7×40毫米 UNSC枪弹 (空尖)</Ammo_127x40mmUNSC_HP.label>
+  <Ammo_127x99mmUNSC_FMJ.description>多种UNSC重机枪使用的大口径弹药。</Ammo_127x99mmUNSC_FMJ.description>
+  <Ammo_127x99mmUNSC_FMJ.label>12.7×99毫米 UNSC枪弹 (全金属被甲)</Ammo_127x99mmUNSC_FMJ.label>
+  <Ammo_127x99mmUNSC_HE.description>多种UNSC重机枪使用的大口径弹药。</Ammo_127x99mmUNSC_HE.description>
+  <Ammo_127x99mmUNSC_HE.label>12.7×99毫米 UNSC枪弹 (穿甲高爆)</Ammo_127x99mmUNSC_HE.label>
+  <Ammo_127x99mmUNSC_Incendiary.description>多种UNSC重机枪使用的大口径弹药。</Ammo_127x99mmUNSC_Incendiary.description>
+  <Ammo_127x99mmUNSC_Incendiary.label>12.7×99毫米 UNSC枪弹 (穿甲燃烧)</Ammo_127x99mmUNSC_Incendiary.label>
+  <Ammo_127x99mmUNSC_Sabot.description>多种UNSC重机枪使用的大口径弹药。</Ammo_127x99mmUNSC_Sabot.description>
+  <Ammo_127x99mmUNSC_Sabot.label>12.7×99毫米 UNSC枪弹 (脱壳穿甲)</Ammo_127x99mmUNSC_Sabot.label>
+  <Ammo_145x114mmUNSC_FMJ.description>原为反坦克步枪设计的老式弹药，如今用于UNSC重型狙击步枪。</Ammo_145x114mmUNSC_FMJ.description>
+  <Ammo_145x114mmUNSC_FMJ.label>14.5×114毫米 UNSC枪弹 (全金属被甲)</Ammo_145x114mmUNSC_FMJ.label>
+  <Ammo_145x114mmUNSC_HE.description>原为反坦克步枪设计的老式弹药，如今用于UNSC重型狙击步枪。</Ammo_145x114mmUNSC_HE.description>
+  <Ammo_145x114mmUNSC_HE.label>14.5×114毫米 UNSC枪弹 (高爆)</Ammo_145x114mmUNSC_HE.label>
+  <Ammo_145x114mmUNSC_Incendiary.description>原为反坦克步枪设计的老式弹药，如今用于UNSC重型狙击步枪。</Ammo_145x114mmUNSC_Incendiary.description>
+  <Ammo_145x114mmUNSC_Incendiary.label>14.5×114毫米 UNSC枪弹 (穿甲燃烧)</Ammo_145x114mmUNSC_Incendiary.label>
+  <Ammo_145x114mmUNSC_Sabot.description>原为反坦克步枪设计的老式弹药，如今用于UNSC重型狙击步枪。</Ammo_145x114mmUNSC_Sabot.description>
+  <Ammo_145x114mmUNSC_Sabot.label>14.5×114毫米 UNSC枪弹 (脱壳穿甲)</Ammo_145x114mmUNSC_Sabot.label>
+  <Ammo_40x46mmGrenadeUNSC_EMP.description>用于UNSC手持榴弹发射器的中速榴弹。</Ammo_40x46mmGrenadeUNSC_EMP.description>
+  <Ammo_40x46mmGrenadeUNSC_EMP.label>40×46毫米榴弹 (电磁脉冲)</Ammo_40x46mmGrenadeUNSC_EMP.label>
+  <Ammo_40x46mmGrenadeUNSC_HE.description>用于UNSC手持榴弹发射器的中速榴弹。</Ammo_40x46mmGrenadeUNSC_HE.description>
+  <Ammo_40x46mmGrenadeUNSC_HE.label>40×46毫米榴弹 (高爆)</Ammo_40x46mmGrenadeUNSC_HE.label>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.description>用于UNSC手持榴弹发射器的中速榴弹。</Ammo_40x46mmGrenadeUNSC_HEDP.description>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.label>40×46毫米榴弹 (双用途高爆)</Ammo_40x46mmGrenadeUNSC_HEDP.label>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.description>用于UNSC手持榴弹发射器的中速榴弹。</Ammo_40x46mmGrenadeUNSC_Smoke.description>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.label>40×46毫米榴弹 (烟雾)</Ammo_40x46mmGrenadeUNSC_Smoke.label>
+  <Ammo_5x23mmCaselessUNSC_AP.description>固体发射药包裹弹丸的无壳弹，用于UNSC冲锋枪。</Ammo_5x23mmCaselessUNSC_AP.description>
+  <Ammo_5x23mmCaselessUNSC_AP.label>5×23毫米 无壳 UNSC枪弹 (穿甲)</Ammo_5x23mmCaselessUNSC_AP.label>
+  <Ammo_5x23mmCaselessUNSC_FMJ.description>固体发射药包裹弹丸的无壳弹，用于UNSC冲锋枪。</Ammo_5x23mmCaselessUNSC_FMJ.description>
+  <Ammo_5x23mmCaselessUNSC_FMJ.label>5×23毫米 无壳 UNSC枪弹 (全金属被甲)</Ammo_5x23mmCaselessUNSC_FMJ.label>
+  <Ammo_5x23mmCaselessUNSC_HE.description>固体发射药包裹弹丸的无壳弹，用于UNSC冲锋枪。</Ammo_5x23mmCaselessUNSC_HE.description>
+  <Ammo_5x23mmCaselessUNSC_HE.label>5×23毫米 无壳 UNSC枪弹 (高爆)</Ammo_5x23mmCaselessUNSC_HE.label>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.description>固体发射药包裹弹丸的无壳弹，用于UNSC冲锋枪。</Ammo_5x23mmCaselessUNSC_Incendiary.description>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.label>5×23毫米 无壳 UNSC枪弹 (穿甲燃烧)</Ammo_5x23mmCaselessUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_AP.description>较少见的小口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC的VK78突击队步枪。</Ammo_65x48mmUNSC_AP.description>
+  <Ammo_65x48mmUNSC_AP.label>6.5×48毫米 UNSC枪弹 (穿甲)</Ammo_65x48mmUNSC_AP.label>
+  <Ammo_65x48mmUNSC_FMJ.description>较少见的小口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC的VK78突击队步枪。</Ammo_65x48mmUNSC_FMJ.description>
+  <Ammo_65x48mmUNSC_FMJ.label>6.5×48毫米 UNSC枪弹 (全金属被甲)</Ammo_65x48mmUNSC_FMJ.label>
+  <Ammo_65x48mmUNSC_HE.description>较少见的小口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC的VK78突击队步枪。</Ammo_65x48mmUNSC_HE.description>
+  <Ammo_65x48mmUNSC_HE.label>6.5×48毫米 UNSC枪弹 (高爆)</Ammo_65x48mmUNSC_HE.label>
+  <Ammo_65x48mmUNSC_Incendiary.description>较少见的小口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC的VK78突击队步枪。</Ammo_65x48mmUNSC_Incendiary.description>
+  <Ammo_65x48mmUNSC_Incendiary.label>6.5×48毫米 UNSC枪弹 (穿甲燃烧)</Ammo_65x48mmUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_Sabot.description>较少见的小口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC的VK78突击队步枪。</Ammo_65x48mmUNSC_Sabot.description>
+  <Ammo_65x48mmUNSC_Sabot.label>6.5×48毫米 UNSC枪弹 (脱壳穿甲)</Ammo_65x48mmUNSC_Sabot.label>
+  <Ammo_762x51mmUNSC_AP.description>古老的7.62×51毫米枪弹的改进型。为应对不断进步的防弹技术，采用硬化弹芯和新型发射药，牺牲少许制止力来提高穿透力。广泛用于UNSC的各式武器。</Ammo_762x51mmUNSC_AP.description>
+  <Ammo_762x51mmUNSC_AP.label>7.62×51毫米 UNSC枪弹 (穿甲)</Ammo_762x51mmUNSC_AP.label>
+  <Ammo_762x51mmUNSC_FMJ.description>古老的7.62×51毫米枪弹的改进型。为应对不断进步的防弹技术，采用硬化弹芯和新型发射药，牺牲少许制止力来提高穿透力。广泛用于UNSC的各式武器。</Ammo_762x51mmUNSC_FMJ.description>
+  <Ammo_762x51mmUNSC_FMJ.label>7.62×51毫米 UNSC枪弹 (全金属被甲)</Ammo_762x51mmUNSC_FMJ.label>
+  <Ammo_762x51mmUNSC_HE.description>古老的7.62×51毫米枪弹的改进型。为应对不断进步的防弹技术，采用硬化弹芯和新型发射药，牺牲少许制止力来提高穿透力。广泛用于UNSC的各式武器。</Ammo_762x51mmUNSC_HE.description>
+  <Ammo_762x51mmUNSC_HE.label>7.62×51毫米 UNSC枪弹 (高爆)</Ammo_762x51mmUNSC_HE.label>
+  <Ammo_762x51mmUNSC_Incendiary.description>古老的7.62×51毫米枪弹的改进型。为应对不断进步的防弹技术，采用硬化弹芯和新型发射药，牺牲少许制止力来提高穿透力。广泛用于UNSC的各式武器。</Ammo_762x51mmUNSC_Incendiary.description>
+  <Ammo_762x51mmUNSC_Incendiary.label>7.62×51毫米 UNSC枪弹 (穿甲燃烧)</Ammo_762x51mmUNSC_Incendiary.label>
+  <Ammo_762x51mmUNSC_Sabot.description>古老的7.62×51毫米枪弹的改进型。为应对不断进步的防弹技术，采用硬化弹芯和新型发射药，牺牲少许制止力来提高穿透力。广泛用于UNSC的各式武器。</Ammo_762x51mmUNSC_Sabot.description>
+  <Ammo_762x51mmUNSC_Sabot.label>7.62×51毫米 UNSC枪弹 (脱壳穿甲)</Ammo_762x51mmUNSC_Sabot.label>
+  <Ammo_8GaugeUNSC_Buck.description>少见的大号霰弹，主要供军用。</Ammo_8GaugeUNSC_Buck.description>
+  <Ammo_8GaugeUNSC_Buck.label>8 gauge UNSC霰弹 (鹿弹)</Ammo_8GaugeUNSC_Buck.label>
+  <Ammo_8GaugeUNSC_ElectroSlug.description>少见的大号霰弹，主要供军用。</Ammo_8GaugeUNSC_ElectroSlug.description>
+  <Ammo_8GaugeUNSC_ElectroSlug.label>8 gauge UNSC霰弹 (电磁脉冲)</Ammo_8GaugeUNSC_ElectroSlug.label>
+  <Ammo_8GaugeUNSC_Flechette.description>少见的大号霰弹，主要供军用。</Ammo_8GaugeUNSC_Flechette.description>
+  <Ammo_8GaugeUNSC_Flechette.label>8 gauge UNSC霰弹 (箭形弹)</Ammo_8GaugeUNSC_Flechette.label>
+  <Ammo_8GaugeUNSC_PrometheumBuck.description>少见的大号霰弹，主要供军用。</Ammo_8GaugeUNSC_PrometheumBuck.description>
+  <Ammo_8GaugeUNSC_PrometheumBuck.label>8 gauge UNSC霰弹 (钷)</Ammo_8GaugeUNSC_PrometheumBuck.label>
+  <Ammo_8GaugeUNSC_Slug.description>少见的大号霰弹，主要供军用。</Ammo_8GaugeUNSC_Slug.description>
+  <Ammo_8GaugeUNSC_Slug.label>8 gauge UNSC霰弹 (独头弹)</Ammo_8GaugeUNSC_Slug.label>
+  <Ammo_95x40mmUNSC_AP.description>较少见的大口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC战斗步枪。</Ammo_95x40mmUNSC_AP.description>
+  <Ammo_95x40mmUNSC_AP.label>9.5×40毫米 UNSC枪弹 (穿甲)</Ammo_95x40mmUNSC_AP.label>
+  <Ammo_95x40mmUNSC_FMJ.description>较少见的大口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC战斗步枪。</Ammo_95x40mmUNSC_FMJ.description>
+  <Ammo_95x40mmUNSC_FMJ.label>9.5×40毫米 UNSC枪弹 (全金属被甲)</Ammo_95x40mmUNSC_FMJ.label>
+  <Ammo_95x40mmUNSC_Incendiary.description>较少见的大口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC战斗步枪。</Ammo_95x40mmUNSC_Incendiary.description>
+  <Ammo_95x40mmUNSC_Incendiary.label>9.5×40毫米 UNSC枪弹 (穿甲燃烧)</Ammo_95x40mmUNSC_Incendiary.label>
+  <Ammo_95x40mmUNSC_Sabot.description>较少见的大口径步枪弹。先进的发射药让弹壳大幅缩短而不损失威力。目前仅用于UNSC战斗步枪。</Ammo_95x40mmUNSC_Sabot.description>
+  <Ammo_95x40mmUNSC_Sabot.label>9.5×40毫米 UNSC枪弹 (脱壳穿甲)</Ammo_95x40mmUNSC_Sabot.label>
+  <Ammo_M41RocketUNSC_HE.description>M41发射器专用火箭弹。发射后，弹载火箭发动机启动，继续推动弹体前进。</Ammo_M41RocketUNSC_HE.description>
+  <Ammo_M41RocketUNSC_HE.label>M41火箭弹 (杀伤)</Ammo_M41RocketUNSC_HE.label>
+  <Ammo_M41RocketUNSC_HEAT.description>M41发射器专用火箭弹。发射后，弹载火箭发动机启动，继续推动弹体前进。</Ammo_M41RocketUNSC_HEAT.description>
+  <Ammo_M41RocketUNSC_HEAT.label>M41火箭弹 (破甲)</Ammo_M41RocketUNSC_HEAT.label>
+  <Bullet_10mmUNSC_AP.label>10毫米 UNSC弹头 (穿甲)</Bullet_10mmUNSC_AP.label>
+  <Bullet_10mmUNSC_FMJ.label>10毫米 UNSC弹头 (全金属被甲)</Bullet_10mmUNSC_FMJ.label>
+  <Bullet_10mmUNSC_HP.label>10毫米 UNSC弹头 (空尖)</Bullet_10mmUNSC_HP.label>
+  <Bullet_127x40mmUNSC_AP.label>12.7×40毫米 UNSC弹头 (穿甲)</Bullet_127x40mmUNSC_AP.label>
+  <Bullet_127x40mmUNSC_FMJ.label>12.7×40毫米 UNSC弹头 (全金属被甲)</Bullet_127x40mmUNSC_FMJ.label>
+  <Bullet_127x40mmUNSC_HP.label>12.7×40毫米 UNSC弹头 (空尖)</Bullet_127x40mmUNSC_HP.label>
+  <Bullet_127x99mmUNSC_FMJ.label>12.7×99毫米 UNSC弹头 (全金属被甲)</Bullet_127x99mmUNSC_FMJ.label>
+  <Bullet_127x99mmUNSC_HE.label>12.7×99毫米 UNSC弹头 (穿甲高爆)</Bullet_127x99mmUNSC_HE.label>
+  <Bullet_127x99mmUNSC_Incendiary.label>12.7×99毫米 UNSC弹头 (穿甲燃烧)</Bullet_127x99mmUNSC_Incendiary.label>
+  <Bullet_127x99mmUNSC_Sabot.label>12.7×99毫米 UNSC弹头 (脱壳穿甲)</Bullet_127x99mmUNSC_Sabot.label>
+  <Bullet_145x114mmUNSC_FMJ.label>14.5×114毫米 UNSC弹头 (全金属被甲)</Bullet_145x114mmUNSC_FMJ.label>
+  <Bullet_145x114mmUNSC_HE.label>14.5×114毫米 UNSC弹头 (高爆)</Bullet_145x114mmUNSC_HE.label>
+  <Bullet_145x114mmUNSC_Incendiary.label>14.5×114毫米 UNSC弹头 (穿甲燃烧)</Bullet_145x114mmUNSC_Incendiary.label>
+  <Bullet_145x114mmUNSC_Sabot.label>14.5×114毫米 UNSC弹头 (脱壳穿甲)</Bullet_145x114mmUNSC_Sabot.label>
+  <Bullet_40x46mmGrenadeUNSC_EMP.label>40×46毫米 UNSC榴弹 (电磁脉冲)</Bullet_40x46mmGrenadeUNSC_EMP.label>
+  <Bullet_40x46mmGrenadeUNSC_HE.label>40×46毫米 UNSC榴弹 (高爆)</Bullet_40x46mmGrenadeUNSC_HE.label>
+  <Bullet_40x46mmGrenadeUNSC_HEDP.label>40×46毫米 UNSC榴弹 (双用途高爆)</Bullet_40x46mmGrenadeUNSC_HEDP.label>
+  <Bullet_40x46mmGrenadeUNSC_Smoke.label>40×46毫米 UNSC榴弹 (烟雾)</Bullet_40x46mmGrenadeUNSC_Smoke.label>
+  <Bullet_5x23mmCaselessUNSC_AP.label>5毫米 无壳弹头 (穿甲)</Bullet_5x23mmCaselessUNSC_AP.label>
+  <Bullet_5x23mmCaselessUNSC_FMJ.label>5毫米 无壳弹头 (全金属被甲)</Bullet_5x23mmCaselessUNSC_FMJ.label>
+  <Bullet_5x23mmCaselessUNSC_HE.label>5毫米 无壳弹头 (高爆)</Bullet_5x23mmCaselessUNSC_HE.label>
+  <Bullet_5x23mmCaselessUNSC_Incendiary.label>5毫米 无壳弹头 (穿甲燃烧)</Bullet_5x23mmCaselessUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_AP.label>7.62毫米 UNSC弹头 (穿甲)</Bullet_65x48mmUNSC_AP.label>
+  <Bullet_65x48mmUNSC_FMJ.label>7.62毫米 UNSC弹头 (全金属被甲)</Bullet_65x48mmUNSC_FMJ.label>
+  <Bullet_65x48mmUNSC_HE.label>7.62毫米 UNSC弹头 (高爆)</Bullet_65x48mmUNSC_HE.label>
+  <Bullet_65x48mmUNSC_Incendiary.label>7.62毫米 UNSC弹头 (穿甲燃烧)</Bullet_65x48mmUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_Sabot.label>7.62毫米 UNSC弹头 (脱壳穿甲)</Bullet_65x48mmUNSC_Sabot.label>
+  <Bullet_762x51mmUNSC_AP.label>7.62毫米 UNSC弹头 (穿甲)</Bullet_762x51mmUNSC_AP.label>
+  <Bullet_762x51mmUNSC_FMJ.label>7.62毫米 UNSC弹头 (全金属被甲)</Bullet_762x51mmUNSC_FMJ.label>
+  <Bullet_762x51mmUNSC_HE.label>7.62毫米 UNSC弹头 (高爆)</Bullet_762x51mmUNSC_HE.label>
+  <Bullet_762x51mmUNSC_Incendiary.label>7.62毫米 UNSC弹头 (穿甲燃烧)</Bullet_762x51mmUNSC_Incendiary.label>
+  <Bullet_762x51mmUNSC_Sabot.label>7.62毫米 UNSC弹头 (脱壳穿甲)</Bullet_762x51mmUNSC_Sabot.label>
+  <Bullet_8GaugeUNSC_Buck.label>鹿弹弹丸</Bullet_8GaugeUNSC_Buck.label>
+  <Bullet_8GaugeUNSC_ElectroSlug.label>电磁脉冲独头弹</Bullet_8GaugeUNSC_ElectroSlug.label>
+  <Bullet_8GaugeUNSC_Flechette.label>箭形弹</Bullet_8GaugeUNSC_Flechette.label>
+  <Bullet_8GaugeUNSC_PrometheumBuck.label>浸钷霰弹弹丸</Bullet_8GaugeUNSC_PrometheumBuck.label>
+  <Bullet_8GaugeUNSC_Slug.label>霰弹枪独头弹</Bullet_8GaugeUNSC_Slug.label>
+  <Bullet_95x40mmUNSC_AP.label>9.5×40毫米 UNSC弹头 (穿甲)</Bullet_95x40mmUNSC_AP.label>
+  <Bullet_95x40mmUNSC_FMJ.label>9.5×40毫米 UNSC弹头 (全金属被甲)</Bullet_95x40mmUNSC_FMJ.label>
+  <Bullet_95x40mmUNSC_Incendiary.label>9.5×40毫米 UNSC弹头 (穿甲燃烧)</Bullet_95x40mmUNSC_Incendiary.label>
+  <Bullet_95x40mmUNSC_Sabot.label>9.5×40毫米 UNSC弹头 (脱壳穿甲)</Bullet_95x40mmUNSC_Sabot.label>
+  <Bullet_M41RocketUNSC_HE.label>M41 UNSC火箭弹 (高爆)</Bullet_M41RocketUNSC_HE.label>
+  <Bullet_M41RocketUNSC_HEAT.label>M41 UNSC火箭弹 (破甲)</Bullet_M41RocketUNSC_HEAT.label>
+  <HALO_UNSC_BR55_BR.tools.0.label>枪托</HALO_UNSC_BR55_BR.tools.0.label>
+  <HALO_UNSC_BR55_BR.tools.1.label>枪管</HALO_UNSC_BR55_BR.tools.1.label>
+  <HALO_UNSC_BR55_BR.tools.2.label>枪口</HALO_UNSC_BR55_BR.tools.2.label>
+  <HALO_UNSC_LaserBeam_SpartanLaser.label>UNSC斯巴达激光束</HALO_UNSC_LaserBeam_SpartanLaser.label>
+  <HALO_UNSC_M319_GL.tools.0.label>枪管</HALO_UNSC_M319_GL.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.0.label>枪托</HALO_UNSC_M392_DMR.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.1.label>枪管</HALO_UNSC_M392_DMR.tools.1.label>
+  <HALO_UNSC_M392_DMR.tools.2.label>枪口</HALO_UNSC_M392_DMR.tools.2.label>
+  <HALO_UNSC_M41_RL.tools.0.label>枪管</HALO_UNSC_M41_RL.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.0.label>握把</HALO_UNSC_M6G_Pistol.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.1.label>枪口</HALO_UNSC_M6G_Pistol.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.0.label>枪托</HALO_UNSC_M739_LMG.tools.0.label>
+  <HALO_UNSC_M739_LMG.tools.1.label>枪管</HALO_UNSC_M739_LMG.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.2.label>枪口</HALO_UNSC_M739_LMG.tools.2.label>
+  <HALO_UNSC_M7S_SMG.tools.0.label>握把</HALO_UNSC_M7S_SMG.tools.0.label>
+  <HALO_UNSC_M7S_SMG.tools.1.label>枪口</HALO_UNSC_M7S_SMG.tools.1.label>
+  <HALO_UNSC_M7_SMG.tools.0.label>握把</HALO_UNSC_M7_SMG.tools.0.label>
+  <HALO_UNSC_M7_SMG.tools.1.label>枪口</HALO_UNSC_M7_SMG.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.0.label>枪托</HALO_UNSC_M90_Shotgun.tools.0.label>
+  <HALO_UNSC_M90_Shotgun.tools.1.label>枪管</HALO_UNSC_M90_Shotgun.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.2.label>枪口</HALO_UNSC_M90_Shotgun.tools.2.label>
+  <HALO_UNSC_MA37_AR.tools.0.label>枪托</HALO_UNSC_MA37_AR.tools.0.label>
+  <HALO_UNSC_MA37_AR.tools.1.label>枪管</HALO_UNSC_MA37_AR.tools.1.label>
+  <HALO_UNSC_MA37_AR.tools.2.label>枪口</HALO_UNSC_MA37_AR.tools.2.label>
+  <HALO_UNSC_MA5B_AR.tools.0.label>枪托</HALO_UNSC_MA5B_AR.tools.0.label>
+  <HALO_UNSC_MA5B_AR.tools.1.label>枪管</HALO_UNSC_MA5B_AR.tools.1.label>
+  <HALO_UNSC_MA5B_AR.tools.2.label>枪口</HALO_UNSC_MA5B_AR.tools.2.label>
+  <HALO_UNSC_MK50_Pistol.tools.0.label>握把</HALO_UNSC_MK50_Pistol.tools.0.label>
+  <HALO_UNSC_MK50_Pistol.tools.1.label>枪口</HALO_UNSC_MK50_Pistol.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.0.label>枪托</HALO_UNSC_SRS99_AM.tools.0.label>
+  <HALO_UNSC_SRS99_AM.tools.1.label>枪管</HALO_UNSC_SRS99_AM.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.2.label>枪口</HALO_UNSC_SRS99_AM.tools.2.label>
+  <HALO_UNSC_VK78_DMR.tools.0.label>枪托</HALO_UNSC_VK78_DMR.tools.0.label>
+  <HALO_UNSC_VK78_DMR.tools.1.label>枪管</HALO_UNSC_VK78_DMR.tools.1.label>
+  <HALO_UNSC_VK78_DMR.tools.2.label>枪口</HALO_UNSC_VK78_DMR.tools.2.label>
+</LanguageData>

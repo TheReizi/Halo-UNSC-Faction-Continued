@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Mod setting (through Vanilla Expanded Framework): how fast the Mjolnir shield recharges.
+       EnergyShieldRechargeRate is the fraction of the full shield regained per second, so full recharge = 1 / rate seconds.
+       The value in Mjolnir_Armor.xml (0.5 = 2 seconds) is the original. -->
+  <Operation Class="HaloUNSC.ShieldRecharge">
+    <id>HALO_UNSC_MjolnirShield</id>
+    <order>10</order>
+    <options>
+      <li>
+        <id>HALO_UNSC_MjolnirShield_Recharge2s</id>
+        <defaultValue>false</defaultValue>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="HALO_UNSC_MjolnirArmor"]/comps/li[EnergyShieldRechargeRate]/EnergyShieldRechargeRate</xpath>
+            <value>
+              <EnergyShieldRechargeRate>0.5</EnergyShieldRechargeRate>
+            </value>
+          </li>
+        </operations>
+      </li>
+      <li>
+        <id>HALO_UNSC_MjolnirShield_Recharge10s</id>
+        <defaultValue>false</defaultValue>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="HALO_UNSC_MjolnirArmor"]/comps/li[EnergyShieldRechargeRate]/EnergyShieldRechargeRate</xpath>
+            <value>
+              <EnergyShieldRechargeRate>0.1</EnergyShieldRechargeRate>
+            </value>
+          </li>
+        </operations>
+      </li>
+      <li>
+        <id>HALO_UNSC_MjolnirShield_Recharge20s</id>
+        <defaultValue>true</defaultValue>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="HALO_UNSC_MjolnirArmor"]/comps/li[EnergyShieldRechargeRate]/EnergyShieldRechargeRate</xpath>
+            <value>
+              <EnergyShieldRechargeRate>0.05</EnergyShieldRechargeRate>
+            </value>
+          </li>
+        </operations>
+      </li>
+      <li>
+        <id>HALO_UNSC_MjolnirShield_Recharge40s</id>
+        <defaultValue>false</defaultValue>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="HALO_UNSC_MjolnirArmor"]/comps/li[EnergyShieldRechargeRate]/EnergyShieldRechargeRate</xpath>
+            <value>
+              <EnergyShieldRechargeRate>0.025</EnergyShieldRechargeRate>
+            </value>
+          </li>
+        </operations>
+      </li>
+    </options>
+  </Operation>
+
+</Patch>

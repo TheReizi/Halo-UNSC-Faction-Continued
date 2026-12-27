@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Ammo_10mmUNSC_AP.description>Une puissante cartouche de gros calibre pour le pistolet MK50 Sidekick.</Ammo_10mmUNSC_AP.description>
+  <Ammo_10mmUNSC_AP.label>Cartouche 10 mm UNSC (perforant)</Ammo_10mmUNSC_AP.label>
+  <Ammo_10mmUNSC_FMJ.description>Une puissante cartouche de gros calibre pour le pistolet MK50 Sidekick.</Ammo_10mmUNSC_FMJ.description>
+  <Ammo_10mmUNSC_FMJ.label>Cartouche 10 mm UNSC (FMJ)</Ammo_10mmUNSC_FMJ.label>
+  <Ammo_10mmUNSC_HP.description>Une puissante cartouche de gros calibre pour le pistolet MK50 Sidekick.</Ammo_10mmUNSC_HP.description>
+  <Ammo_10mmUNSC_HP.label>Cartouche 10 mm UNSC (à pointe creuse)</Ammo_10mmUNSC_HP.label>
+  <Ammo_127x40mmUNSC_AP.description>Une cartouche puissante parmi les plus gros calibres d’armes de poing, généralement utilisée dans les pistolets Magnum de l’UNSC.</Ammo_127x40mmUNSC_AP.description>
+  <Ammo_127x40mmUNSC_AP.label>Cartouche 12.7×40 mm UNSC (perforant)</Ammo_127x40mmUNSC_AP.label>
+  <Ammo_127x40mmUNSC_FMJ.description>Une cartouche puissante parmi les plus gros calibres d’armes de poing, généralement utilisée dans les pistolets Magnum de l’UNSC.</Ammo_127x40mmUNSC_FMJ.description>
+  <Ammo_127x40mmUNSC_FMJ.label>Cartouche 12.7×40 mm UNSC (FMJ)</Ammo_127x40mmUNSC_FMJ.label>
+  <Ammo_127x40mmUNSC_HP.description>Une cartouche puissante parmi les plus gros calibres d’armes de poing, généralement utilisée dans les pistolets Magnum de l’UNSC.</Ammo_127x40mmUNSC_HP.description>
+  <Ammo_127x40mmUNSC_HP.label>Cartouche 12.7×40 mm UNSC (à pointe creuse)</Ammo_127x40mmUNSC_HP.label>
+  <Ammo_127x99mmUNSC_FMJ.description>Une munition de gros calibre utilisée par plusieurs mitrailleuses lourdes de l’UNSC.</Ammo_127x99mmUNSC_FMJ.description>
+  <Ammo_127x99mmUNSC_FMJ.label>Cartouche 12.7×99 mm UNSC (FMJ)</Ammo_127x99mmUNSC_FMJ.label>
+  <Ammo_127x99mmUNSC_HE.description>Une munition de gros calibre utilisée par plusieurs mitrailleuses lourdes de l’UNSC.</Ammo_127x99mmUNSC_HE.description>
+  <Ammo_127x99mmUNSC_HE.label>Cartouche 12.7×99 mm UNSC (perforant explosif)</Ammo_127x99mmUNSC_HE.label>
+  <Ammo_127x99mmUNSC_Incendiary.description>Une munition de gros calibre utilisée par plusieurs mitrailleuses lourdes de l’UNSC.</Ammo_127x99mmUNSC_Incendiary.description>
+  <Ammo_127x99mmUNSC_Incendiary.label>Cartouche 12.7×99 mm UNSC (perforant incendiaire)</Ammo_127x99mmUNSC_Incendiary.label>
+  <Ammo_127x99mmUNSC_Sabot.description>Une munition de gros calibre utilisée par plusieurs mitrailleuses lourdes de l’UNSC.</Ammo_127x99mmUNSC_Sabot.description>
+  <Ammo_127x99mmUNSC_Sabot.label>Cartouche 12.7×99 mm UNSC (sabot)</Ammo_127x99mmUNSC_Sabot.label>
+  <Ammo_145x114mmUNSC_FMJ.description>Une ancienne cartouche conçue pour les fusils antichars, désormais employée dans les fusils de précision lourds de l’UNSC.</Ammo_145x114mmUNSC_FMJ.description>
+  <Ammo_145x114mmUNSC_FMJ.label>Cartouche 14.5×114 mm UNSC (FMJ)</Ammo_145x114mmUNSC_FMJ.label>
+  <Ammo_145x114mmUNSC_HE.description>Une ancienne cartouche conçue pour les fusils antichars, désormais employée dans les fusils de précision lourds de l’UNSC.</Ammo_145x114mmUNSC_HE.description>
+  <Ammo_145x114mmUNSC_HE.label>Cartouche 14.5×114 mm UNSC (explosif)</Ammo_145x114mmUNSC_HE.label>
+  <Ammo_145x114mmUNSC_Incendiary.description>Une ancienne cartouche conçue pour les fusils antichars, désormais employée dans les fusils de précision lourds de l’UNSC.</Ammo_145x114mmUNSC_Incendiary.description>
+  <Ammo_145x114mmUNSC_Incendiary.label>Cartouche 14.5×114 mm UNSC (perforant incendiaire)</Ammo_145x114mmUNSC_Incendiary.label>
+  <Ammo_145x114mmUNSC_Sabot.description>Une ancienne cartouche conçue pour les fusils antichars, désormais employée dans les fusils de précision lourds de l’UNSC.</Ammo_145x114mmUNSC_Sabot.description>
+  <Ammo_145x114mmUNSC_Sabot.label>Cartouche 14.5×114 mm UNSC (sabot)</Ammo_145x114mmUNSC_Sabot.label>
+  <Ammo_40x46mmGrenadeUNSC_EMP.description>Une grenade à vitesse moyenne destinée aux lance-grenades portatifs de l’UNSC.</Ammo_40x46mmGrenadeUNSC_EMP.description>
+  <Ammo_40x46mmGrenadeUNSC_EMP.label>Grenade 40×46 mm (IEM)</Ammo_40x46mmGrenadeUNSC_EMP.label>
+  <Ammo_40x46mmGrenadeUNSC_HE.description>Une grenade à vitesse moyenne destinée aux lance-grenades portatifs de l’UNSC.</Ammo_40x46mmGrenadeUNSC_HE.description>
+  <Ammo_40x46mmGrenadeUNSC_HE.label>Grenade 40×46 mm (explosif)</Ammo_40x46mmGrenadeUNSC_HE.label>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.description>Une grenade à vitesse moyenne destinée aux lance-grenades portatifs de l’UNSC.</Ammo_40x46mmGrenadeUNSC_HEDP.description>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.label>Grenade 40×46 mm (explosif à double usage)</Ammo_40x46mmGrenadeUNSC_HEDP.label>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.description>Une grenade à vitesse moyenne destinée aux lance-grenades portatifs de l’UNSC.</Ammo_40x46mmGrenadeUNSC_Smoke.description>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.label>Grenade 40×46 mm (fumigène)</Ammo_40x46mmGrenadeUNSC_Smoke.label>
+  <Ammo_5x23mmCaselessUNSC_AP.description>Une munition sans étui dont la charge propulsive solide enveloppe le projectile. Elle équipe les pistolets-mitrailleurs de l’UNSC.</Ammo_5x23mmCaselessUNSC_AP.description>
+  <Ammo_5x23mmCaselessUNSC_AP.label>Cartouche 5×23 mm sans étui UNSC (perforant)</Ammo_5x23mmCaselessUNSC_AP.label>
+  <Ammo_5x23mmCaselessUNSC_FMJ.description>Une munition sans étui dont la charge propulsive solide enveloppe le projectile. Elle équipe les pistolets-mitrailleurs de l’UNSC.</Ammo_5x23mmCaselessUNSC_FMJ.description>
+  <Ammo_5x23mmCaselessUNSC_FMJ.label>Cartouche 5×23 mm sans étui UNSC (FMJ)</Ammo_5x23mmCaselessUNSC_FMJ.label>
+  <Ammo_5x23mmCaselessUNSC_HE.description>Une munition sans étui dont la charge propulsive solide enveloppe le projectile. Elle équipe les pistolets-mitrailleurs de l’UNSC.</Ammo_5x23mmCaselessUNSC_HE.description>
+  <Ammo_5x23mmCaselessUNSC_HE.label>Cartouche 5×23 mm sans étui UNSC (explosif)</Ammo_5x23mmCaselessUNSC_HE.label>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.description>Une munition sans étui dont la charge propulsive solide enveloppe le projectile. Elle équipe les pistolets-mitrailleurs de l’UNSC.</Ammo_5x23mmCaselessUNSC_Incendiary.description>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.label>Cartouche 5×23 mm sans étui UNSC (perforant incendiaire)</Ammo_5x23mmCaselessUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_AP.description>Une cartouche de fusil de petit calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seul le VK78 Commando de l’UNSC l’utilise actuellement.</Ammo_65x48mmUNSC_AP.description>
+  <Ammo_65x48mmUNSC_AP.label>Cartouche 6.5×48 mm UNSC (perforant)</Ammo_65x48mmUNSC_AP.label>
+  <Ammo_65x48mmUNSC_FMJ.description>Une cartouche de fusil de petit calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seul le VK78 Commando de l’UNSC l’utilise actuellement.</Ammo_65x48mmUNSC_FMJ.description>
+  <Ammo_65x48mmUNSC_FMJ.label>Cartouche 6.5×48 mm UNSC (FMJ)</Ammo_65x48mmUNSC_FMJ.label>
+  <Ammo_65x48mmUNSC_HE.description>Une cartouche de fusil de petit calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seul le VK78 Commando de l’UNSC l’utilise actuellement.</Ammo_65x48mmUNSC_HE.description>
+  <Ammo_65x48mmUNSC_HE.label>Cartouche 6.5×48 mm UNSC (explosif)</Ammo_65x48mmUNSC_HE.label>
+  <Ammo_65x48mmUNSC_Incendiary.description>Une cartouche de fusil de petit calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seul le VK78 Commando de l’UNSC l’utilise actuellement.</Ammo_65x48mmUNSC_Incendiary.description>
+  <Ammo_65x48mmUNSC_Incendiary.label>Cartouche 6.5×48 mm UNSC (perforant incendiaire)</Ammo_65x48mmUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_Sabot.description>Une cartouche de fusil de petit calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seul le VK78 Commando de l’UNSC l’utilise actuellement.</Ammo_65x48mmUNSC_Sabot.description>
+  <Ammo_65x48mmUNSC_Sabot.label>Cartouche 6.5×48 mm UNSC (sabot)</Ammo_65x48mmUNSC_Sabot.label>
+  <Ammo_762x51mmUNSC_AP.description>Une évolution de l’ancienne cartouche de 7,62 × 51 mm. Un noyau durci et une poudre plus efficace améliorent la pénétration des protections modernes au prix d’une légère perte de pouvoir d’arrêt. De nombreuses armes de l’UNSC l’utilisent.</Ammo_762x51mmUNSC_AP.description>
+  <Ammo_762x51mmUNSC_AP.label>Cartouche 7.62×51 mm UNSC (perforant)</Ammo_762x51mmUNSC_AP.label>
+  <Ammo_762x51mmUNSC_FMJ.description>Une évolution de l’ancienne cartouche de 7,62 × 51 mm. Un noyau durci et une poudre plus efficace améliorent la pénétration des protections modernes au prix d’une légère perte de pouvoir d’arrêt. De nombreuses armes de l’UNSC l’utilisent.</Ammo_762x51mmUNSC_FMJ.description>
+  <Ammo_762x51mmUNSC_FMJ.label>Cartouche 7.62×51 mm UNSC (FMJ)</Ammo_762x51mmUNSC_FMJ.label>
+  <Ammo_762x51mmUNSC_HE.description>Une évolution de l’ancienne cartouche de 7,62 × 51 mm. Un noyau durci et une poudre plus efficace améliorent la pénétration des protections modernes au prix d’une légère perte de pouvoir d’arrêt. De nombreuses armes de l’UNSC l’utilisent.</Ammo_762x51mmUNSC_HE.description>
+  <Ammo_762x51mmUNSC_HE.label>Cartouche 7.62×51 mm UNSC (explosif)</Ammo_762x51mmUNSC_HE.label>
+  <Ammo_762x51mmUNSC_Incendiary.description>Une évolution de l’ancienne cartouche de 7,62 × 51 mm. Un noyau durci et une poudre plus efficace améliorent la pénétration des protections modernes au prix d’une légère perte de pouvoir d’arrêt. De nombreuses armes de l’UNSC l’utilisent.</Ammo_762x51mmUNSC_Incendiary.description>
+  <Ammo_762x51mmUNSC_Incendiary.label>Cartouche 7.62×51 mm UNSC (perforant incendiaire)</Ammo_762x51mmUNSC_Incendiary.label>
+  <Ammo_762x51mmUNSC_Sabot.description>Une évolution de l’ancienne cartouche de 7,62 × 51 mm. Un noyau durci et une poudre plus efficace améliorent la pénétration des protections modernes au prix d’une légère perte de pouvoir d’arrêt. De nombreuses armes de l’UNSC l’utilisent.</Ammo_762x51mmUNSC_Sabot.description>
+  <Ammo_762x51mmUNSC_Sabot.label>Cartouche 7.62×51 mm UNSC (sabot)</Ammo_762x51mmUNSC_Sabot.label>
+  <Ammo_8GaugeUNSC_Buck.description>Une cartouche de fusil de chasse de très gros calibre, peu courante et principalement réservée à l’usage militaire.</Ammo_8GaugeUNSC_Buck.description>
+  <Ammo_8GaugeUNSC_Buck.label>Cartouche 8 gauge UNSC (chevrotine)</Ammo_8GaugeUNSC_Buck.label>
+  <Ammo_8GaugeUNSC_ElectroSlug.description>Une cartouche de fusil de chasse de très gros calibre, peu courante et principalement réservée à l’usage militaire.</Ammo_8GaugeUNSC_ElectroSlug.description>
+  <Ammo_8GaugeUNSC_ElectroSlug.label>Cartouche 8 gauge UNSC (IEM)</Ammo_8GaugeUNSC_ElectroSlug.label>
+  <Ammo_8GaugeUNSC_Flechette.description>Une cartouche de fusil de chasse de très gros calibre, peu courante et principalement réservée à l’usage militaire.</Ammo_8GaugeUNSC_Flechette.description>
+  <Ammo_8GaugeUNSC_Flechette.label>Cartouche 8 gauge UNSC (fléchettes)</Ammo_8GaugeUNSC_Flechette.label>
+  <Ammo_8GaugeUNSC_PrometheumBuck.description>Une cartouche de fusil de chasse de très gros calibre, peu courante et principalement réservée à l’usage militaire.</Ammo_8GaugeUNSC_PrometheumBuck.description>
+  <Ammo_8GaugeUNSC_PrometheumBuck.label>Cartouche 8 gauge UNSC (Prométhéum)</Ammo_8GaugeUNSC_PrometheumBuck.label>
+  <Ammo_8GaugeUNSC_Slug.description>Une cartouche de fusil de chasse de très gros calibre, peu courante et principalement réservée à l’usage militaire.</Ammo_8GaugeUNSC_Slug.description>
+  <Ammo_8GaugeUNSC_Slug.label>Cartouche 8 gauge UNSC (balle Slug)</Ammo_8GaugeUNSC_Slug.label>
+  <Ammo_95x40mmUNSC_AP.description>Une cartouche de fusil de gros calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seuls les fusils de combat de l’UNSC l’utilisent actuellement.</Ammo_95x40mmUNSC_AP.description>
+  <Ammo_95x40mmUNSC_AP.label>Cartouche 9.5×40 mm UNSC (perforant)</Ammo_95x40mmUNSC_AP.label>
+  <Ammo_95x40mmUNSC_FMJ.description>Une cartouche de fusil de gros calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seuls les fusils de combat de l’UNSC l’utilisent actuellement.</Ammo_95x40mmUNSC_FMJ.description>
+  <Ammo_95x40mmUNSC_FMJ.label>Cartouche 9.5×40 mm UNSC (FMJ)</Ammo_95x40mmUNSC_FMJ.label>
+  <Ammo_95x40mmUNSC_Incendiary.description>Une cartouche de fusil de gros calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seuls les fusils de combat de l’UNSC l’utilisent actuellement.</Ammo_95x40mmUNSC_Incendiary.description>
+  <Ammo_95x40mmUNSC_Incendiary.label>Cartouche 9.5×40 mm UNSC (perforant incendiaire)</Ammo_95x40mmUNSC_Incendiary.label>
+  <Ammo_95x40mmUNSC_Sabot.description>Une cartouche de fusil de gros calibre assez rare. Une poudre perfectionnée permet de raccourcir l’étui sans perte de puissance. Seuls les fusils de combat de l’UNSC l’utilisent actuellement.</Ammo_95x40mmUNSC_Sabot.description>
+  <Ammo_95x40mmUNSC_Sabot.label>Cartouche 9.5×40 mm UNSC (sabot)</Ammo_95x40mmUNSC_Sabot.label>
+  <Ammo_M41RocketUNSC_HE.description>Une roquette pour le lanceur M41. Après le tir, le moteur-fusée s’allume et prolonge sa course.</Ammo_M41RocketUNSC_HE.description>
+  <Ammo_M41RocketUNSC_HE.label>Roquette M41 (antipersonnel)</Ammo_M41RocketUNSC_HE.label>
+  <Ammo_M41RocketUNSC_HEAT.description>Une roquette pour le lanceur M41. Après le tir, le moteur-fusée s’allume et prolonge sa course.</Ammo_M41RocketUNSC_HEAT.description>
+  <Ammo_M41RocketUNSC_HEAT.label>Roquette M41 (antichar à charge creuse)</Ammo_M41RocketUNSC_HEAT.label>
+  <Bullet_10mmUNSC_AP.label>Projectile 10 mm UNSC (perforant)</Bullet_10mmUNSC_AP.label>
+  <Bullet_10mmUNSC_FMJ.label>Projectile 10 mm UNSC (FMJ)</Bullet_10mmUNSC_FMJ.label>
+  <Bullet_10mmUNSC_HP.label>Projectile 10 mm UNSC (à pointe creuse)</Bullet_10mmUNSC_HP.label>
+  <Bullet_127x40mmUNSC_AP.label>Projectile 12.7×40 mm UNSC (perforant)</Bullet_127x40mmUNSC_AP.label>
+  <Bullet_127x40mmUNSC_FMJ.label>Projectile 12.7×40 mm UNSC (FMJ)</Bullet_127x40mmUNSC_FMJ.label>
+  <Bullet_127x40mmUNSC_HP.label>Projectile 12.7×40 mm UNSC (à pointe creuse)</Bullet_127x40mmUNSC_HP.label>
+  <Bullet_127x99mmUNSC_FMJ.label>Projectile 12.7×99 mm UNSC (FMJ)</Bullet_127x99mmUNSC_FMJ.label>
+  <Bullet_127x99mmUNSC_HE.label>Projectile 12.7×99 mm UNSC (perforant explosif)</Bullet_127x99mmUNSC_HE.label>
+  <Bullet_127x99mmUNSC_Incendiary.label>Projectile 12.7×99 mm UNSC (perforant incendiaire)</Bullet_127x99mmUNSC_Incendiary.label>
+  <Bullet_127x99mmUNSC_Sabot.label>Projectile 12.7×99 mm UNSC (sabot)</Bullet_127x99mmUNSC_Sabot.label>
+  <Bullet_145x114mmUNSC_FMJ.label>Projectile 14.5×114 mm UNSC (FMJ)</Bullet_145x114mmUNSC_FMJ.label>
+  <Bullet_145x114mmUNSC_HE.label>Projectile 14.5×114 mm UNSC (explosif)</Bullet_145x114mmUNSC_HE.label>
+  <Bullet_145x114mmUNSC_Incendiary.label>Projectile 14.5×114 mm UNSC (perforant incendiaire)</Bullet_145x114mmUNSC_Incendiary.label>
+  <Bullet_145x114mmUNSC_Sabot.label>Projectile 14.5×114 mm UNSC (sabot)</Bullet_145x114mmUNSC_Sabot.label>
+  <Bullet_40x46mmGrenadeUNSC_EMP.label>Grenade 40×46 mm UNSC (IEM)</Bullet_40x46mmGrenadeUNSC_EMP.label>
+  <Bullet_40x46mmGrenadeUNSC_HE.label>Grenade 40×46 mm UNSC (explosif)</Bullet_40x46mmGrenadeUNSC_HE.label>
+  <Bullet_40x46mmGrenadeUNSC_HEDP.label>Grenade 40×46 mm UNSC (explosif à double usage)</Bullet_40x46mmGrenadeUNSC_HEDP.label>
+  <Bullet_40x46mmGrenadeUNSC_Smoke.label>Grenade 40×46 mm UNSC (fumigène)</Bullet_40x46mmGrenadeUNSC_Smoke.label>
+  <Bullet_5x23mmCaselessUNSC_AP.label>Projectile 5 mm sans étui (perforant)</Bullet_5x23mmCaselessUNSC_AP.label>
+  <Bullet_5x23mmCaselessUNSC_FMJ.label>Projectile 5 mm sans étui (FMJ)</Bullet_5x23mmCaselessUNSC_FMJ.label>
+  <Bullet_5x23mmCaselessUNSC_HE.label>Projectile 5 mm sans étui (explosif)</Bullet_5x23mmCaselessUNSC_HE.label>
+  <Bullet_5x23mmCaselessUNSC_Incendiary.label>Projectile 5 mm sans étui (perforant incendiaire)</Bullet_5x23mmCaselessUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_AP.label>Projectile 7.62 mm UNSC (perforant)</Bullet_65x48mmUNSC_AP.label>
+  <Bullet_65x48mmUNSC_FMJ.label>Projectile 7.62 mm UNSC (FMJ)</Bullet_65x48mmUNSC_FMJ.label>
+  <Bullet_65x48mmUNSC_HE.label>Projectile 7.62 mm UNSC (explosif)</Bullet_65x48mmUNSC_HE.label>
+  <Bullet_65x48mmUNSC_Incendiary.label>Projectile 7.62 mm UNSC (perforant incendiaire)</Bullet_65x48mmUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_Sabot.label>Projectile 7.62 mm UNSC (sabot)</Bullet_65x48mmUNSC_Sabot.label>
+  <Bullet_762x51mmUNSC_AP.label>Projectile 7.62 mm UNSC (perforant)</Bullet_762x51mmUNSC_AP.label>
+  <Bullet_762x51mmUNSC_FMJ.label>Projectile 7.62 mm UNSC (FMJ)</Bullet_762x51mmUNSC_FMJ.label>
+  <Bullet_762x51mmUNSC_HE.label>Projectile 7.62 mm UNSC (explosif)</Bullet_762x51mmUNSC_HE.label>
+  <Bullet_762x51mmUNSC_Incendiary.label>Projectile 7.62 mm UNSC (perforant incendiaire)</Bullet_762x51mmUNSC_Incendiary.label>
+  <Bullet_762x51mmUNSC_Sabot.label>Projectile 7.62 mm UNSC (sabot)</Bullet_762x51mmUNSC_Sabot.label>
+  <Bullet_8GaugeUNSC_Buck.label>Grain de chevrotine</Bullet_8GaugeUNSC_Buck.label>
+  <Bullet_8GaugeUNSC_ElectroSlug.label>Balle Slug à IEM</Bullet_8GaugeUNSC_ElectroSlug.label>
+  <Bullet_8GaugeUNSC_Flechette.label>Fléchette</Bullet_8GaugeUNSC_Flechette.label>
+  <Bullet_8GaugeUNSC_PrometheumBuck.label>Grain imprégné de prométhéum</Bullet_8GaugeUNSC_PrometheumBuck.label>
+  <Bullet_8GaugeUNSC_Slug.label>Balle Slug de fusil de chasse</Bullet_8GaugeUNSC_Slug.label>
+  <Bullet_95x40mmUNSC_AP.label>Projectile 9.5×40 mm UNSC (perforant)</Bullet_95x40mmUNSC_AP.label>
+  <Bullet_95x40mmUNSC_FMJ.label>Projectile 9.5×40 mm UNSC (FMJ)</Bullet_95x40mmUNSC_FMJ.label>
+  <Bullet_95x40mmUNSC_Incendiary.label>Projectile 9.5×40 mm UNSC (perforant incendiaire)</Bullet_95x40mmUNSC_Incendiary.label>
+  <Bullet_95x40mmUNSC_Sabot.label>Projectile 9.5×40 mm UNSC (sabot)</Bullet_95x40mmUNSC_Sabot.label>
+  <Bullet_M41RocketUNSC_HE.label>Roquette M41 UNSC (explosif)</Bullet_M41RocketUNSC_HE.label>
+  <Bullet_M41RocketUNSC_HEAT.label>Roquette M41 UNSC (antichar à charge creuse)</Bullet_M41RocketUNSC_HEAT.label>
+  <HALO_UNSC_BR55_BR.tools.0.label>crosse</HALO_UNSC_BR55_BR.tools.0.label>
+  <HALO_UNSC_BR55_BR.tools.1.label>canon</HALO_UNSC_BR55_BR.tools.1.label>
+  <HALO_UNSC_BR55_BR.tools.2.label>bouche du canon</HALO_UNSC_BR55_BR.tools.2.label>
+  <HALO_UNSC_LaserBeam_SpartanLaser.label>Faisceau du laser Spartan de l’UNSC</HALO_UNSC_LaserBeam_SpartanLaser.label>
+  <HALO_UNSC_M319_GL.tools.0.label>canon</HALO_UNSC_M319_GL.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.0.label>crosse</HALO_UNSC_M392_DMR.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.1.label>canon</HALO_UNSC_M392_DMR.tools.1.label>
+  <HALO_UNSC_M392_DMR.tools.2.label>bouche du canon</HALO_UNSC_M392_DMR.tools.2.label>
+  <HALO_UNSC_M41_RL.tools.0.label>canon</HALO_UNSC_M41_RL.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.0.label>poignée</HALO_UNSC_M6G_Pistol.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.1.label>bouche du canon</HALO_UNSC_M6G_Pistol.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.0.label>crosse</HALO_UNSC_M739_LMG.tools.0.label>
+  <HALO_UNSC_M739_LMG.tools.1.label>canon</HALO_UNSC_M739_LMG.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.2.label>bouche du canon</HALO_UNSC_M739_LMG.tools.2.label>
+  <HALO_UNSC_M7S_SMG.tools.0.label>poignée</HALO_UNSC_M7S_SMG.tools.0.label>
+  <HALO_UNSC_M7S_SMG.tools.1.label>bouche du canon</HALO_UNSC_M7S_SMG.tools.1.label>
+  <HALO_UNSC_M7_SMG.tools.0.label>poignée</HALO_UNSC_M7_SMG.tools.0.label>
+  <HALO_UNSC_M7_SMG.tools.1.label>bouche du canon</HALO_UNSC_M7_SMG.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.0.label>crosse</HALO_UNSC_M90_Shotgun.tools.0.label>
+  <HALO_UNSC_M90_Shotgun.tools.1.label>canon</HALO_UNSC_M90_Shotgun.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.2.label>bouche du canon</HALO_UNSC_M90_Shotgun.tools.2.label>
+  <HALO_UNSC_MA37_AR.tools.0.label>crosse</HALO_UNSC_MA37_AR.tools.0.label>
+  <HALO_UNSC_MA37_AR.tools.1.label>canon</HALO_UNSC_MA37_AR.tools.1.label>
+  <HALO_UNSC_MA37_AR.tools.2.label>bouche du canon</HALO_UNSC_MA37_AR.tools.2.label>
+  <HALO_UNSC_MA5B_AR.tools.0.label>crosse</HALO_UNSC_MA5B_AR.tools.0.label>
+  <HALO_UNSC_MA5B_AR.tools.1.label>canon</HALO_UNSC_MA5B_AR.tools.1.label>
+  <HALO_UNSC_MA5B_AR.tools.2.label>bouche du canon</HALO_UNSC_MA5B_AR.tools.2.label>
+  <HALO_UNSC_MK50_Pistol.tools.0.label>poignée</HALO_UNSC_MK50_Pistol.tools.0.label>
+  <HALO_UNSC_MK50_Pistol.tools.1.label>bouche du canon</HALO_UNSC_MK50_Pistol.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.0.label>crosse</HALO_UNSC_SRS99_AM.tools.0.label>
+  <HALO_UNSC_SRS99_AM.tools.1.label>canon</HALO_UNSC_SRS99_AM.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.2.label>bouche du canon</HALO_UNSC_SRS99_AM.tools.2.label>
+  <HALO_UNSC_VK78_DMR.tools.0.label>crosse</HALO_UNSC_VK78_DMR.tools.0.label>
+  <HALO_UNSC_VK78_DMR.tools.1.label>canon</HALO_UNSC_VK78_DMR.tools.1.label>
+  <HALO_UNSC_VK78_DMR.tools.2.label>bouche du canon</HALO_UNSC_VK78_DMR.tools.2.label>
+</LanguageData>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_BR55_BR.tools.0.label>crosse</HALO_UNSC_BR55_BR.tools.0.label>
+  <HALO_UNSC_BR55_BR.tools.1.label>canon</HALO_UNSC_BR55_BR.tools.1.label>
+  <HALO_UNSC_BR55_BR.tools.2.label>poignée</HALO_UNSC_BR55_BR.tools.2.label>
+  <HALO_UNSC_M319_GL.tools.0.label>crosse</HALO_UNSC_M319_GL.tools.0.label>
+  <HALO_UNSC_M319_GL.tools.1.label>canon</HALO_UNSC_M319_GL.tools.1.label>
+  <HALO_UNSC_M392_DMR.tools.0.label>crosse</HALO_UNSC_M392_DMR.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.1.label>canon</HALO_UNSC_M392_DMR.tools.1.label>
+  <HALO_UNSC_M41_RL.tools.0.label>canon</HALO_UNSC_M41_RL.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.0.label>poignée</HALO_UNSC_M6G_Pistol.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.1.label>canon</HALO_UNSC_M6G_Pistol.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.0.label>crosse</HALO_UNSC_M739_LMG.tools.0.label>
+  <HALO_UNSC_M739_LMG.tools.1.label>canon</HALO_UNSC_M739_LMG.tools.1.label>
+  <HALO_UNSC_M7S_SMG.tools.0.label>crosse</HALO_UNSC_M7S_SMG.tools.0.label>
+  <HALO_UNSC_M7S_SMG.tools.1.label>canon</HALO_UNSC_M7S_SMG.tools.1.label>
+  <HALO_UNSC_M7_SMG.tools.0.label>crosse</HALO_UNSC_M7_SMG.tools.0.label>
+  <HALO_UNSC_M7_SMG.tools.1.label>canon</HALO_UNSC_M7_SMG.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.0.label>crosse</HALO_UNSC_M90_Shotgun.tools.0.label>
+  <HALO_UNSC_M90_Shotgun.tools.1.label>canon</HALO_UNSC_M90_Shotgun.tools.1.label>
+  <HALO_UNSC_M9Frag.verbs.0.label>Lancer une grenade à fragmentation M9</HALO_UNSC_M9Frag.verbs.0.label>
+  <HALO_UNSC_MA37_AR.tools.0.label>crosse</HALO_UNSC_MA37_AR.tools.0.label>
+  <HALO_UNSC_MA37_AR.tools.1.label>canon</HALO_UNSC_MA37_AR.tools.1.label>
+  <HALO_UNSC_MA5B_AR.tools.0.label>crosse</HALO_UNSC_MA5B_AR.tools.0.label>
+  <HALO_UNSC_MA5B_AR.tools.1.label>canon</HALO_UNSC_MA5B_AR.tools.1.label>
+  <HALO_UNSC_MK50_Pistol.tools.0.label>poignée</HALO_UNSC_MK50_Pistol.tools.0.label>
+  <HALO_UNSC_MK50_Pistol.tools.1.label>canon</HALO_UNSC_MK50_Pistol.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.0.label>crosse</HALO_UNSC_SRS99_AM.tools.0.label>
+  <HALO_UNSC_SRS99_AM.tools.1.label>canon</HALO_UNSC_SRS99_AM.tools.1.label>
+  <HALO_UNSC_Turret_AIE486H.comps.2.fuelGizmoLabel>Durabilité du canon</HALO_UNSC_Turret_AIE486H.comps.2.fuelGizmoLabel>
+  <HALO_UNSC_Turret_AIE486H.comps.2.fuelLabel>Tirs avant remplacement du canon</HALO_UNSC_Turret_AIE486H.comps.2.fuelLabel>
+  <HALO_UNSC_Turret_AIE486H.comps.2.outOfFuelMessage>Tir impossible. Remplacez les canons.</HALO_UNSC_Turret_AIE486H.comps.2.outOfFuelMessage>
+  <HALO_UNSC_Turret_M46Vulcan.comps.2.fuelGizmoLabel>Durabilité du canon</HALO_UNSC_Turret_M46Vulcan.comps.2.fuelGizmoLabel>
+  <HALO_UNSC_Turret_M46Vulcan.comps.2.fuelLabel>Tirs avant remplacement du canon</HALO_UNSC_Turret_M46Vulcan.comps.2.fuelLabel>
+  <HALO_UNSC_Turret_M46Vulcan.comps.2.outOfFuelMessage>Tir impossible. Remplacez le canon.</HALO_UNSC_Turret_M46Vulcan.comps.2.outOfFuelMessage>
+  <HALO_UNSC_VK78_DMR.tools.0.label>crosse</HALO_UNSC_VK78_DMR.tools.0.label>
+  <HALO_UNSC_VK78_DMR.tools.1.label>canon</HALO_UNSC_VK78_DMR.tools.1.label>
+</LanguageData>

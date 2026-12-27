@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Assembler.description>Un établi servant à assembler les machines, les armes, les munitions et d’autres équipements ou composants de l’UNSC.</HALO_UNSC_Assembler.description>
+  <HALO_UNSC_Assembler.label>Établi d’assemblage de l’UNSC</HALO_UNSC_Assembler.label>
+  <HALO_UNSC_BR55_BR.description>Fusil de combat de Misriah Armory doté d’une lunette ×2 et d’un chargeur de 36 cartouches de 9,5 × 40 mm. Il tire par rafales de trois coups. Compact et puissant à longue portée, il supplanta la plupart des fusils de tireur désigné dès le début de la guerre contre les Covenants.</HALO_UNSC_BR55_BR.description>
+  <HALO_UNSC_BR55_BR.label>Fusil de combat BR55</HALO_UNSC_BR55_BR.label>
+  <HALO_UNSC_BiofoamCanister.description>Une bonbonne de biomousse de premiers secours utilisée par les troupes de l’UNSC. Injectée dans une plaie, la mousse gonfle et durcit, arrêtant presque toute l’hémorragie. Elle soulage la douleur et favorise la régénération des tissus.\n\nLa mousse se dégrade en deux heures environ. Les blessures graves nécessitent toujours un médecin.</HALO_UNSC_BiofoamCanister.description>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>Injecter {0}</HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>Injection de {0}.</HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>
+  <HALO_UNSC_BiofoamCanister.label>Bonbonne de biomousse</HALO_UNSC_BiofoamCanister.label>
+  <HALO_UNSC_Bullet_AIE486H.label>Balle de AIE-486H</HALO_UNSC_Bullet_AIE486H.label>
+  <HALO_UNSC_Bullet_BR55_BR.label>Balle de BR55</HALO_UNSC_Bullet_BR55_BR.label>
+  <HALO_UNSC_Bullet_M319_GL.label>Explosion de M319</HALO_UNSC_Bullet_M319_GL.label>
+  <HALO_UNSC_Bullet_M392_DMR.label>Balle de M392</HALO_UNSC_Bullet_M392_DMR.label>
+  <HALO_UNSC_Bullet_M41_RL.label>Explosion de M41 SPNKR</HALO_UNSC_Bullet_M41_RL.label>
+  <HALO_UNSC_Bullet_M46Vulcan.label>Balle de M46 Vulcan</HALO_UNSC_Bullet_M46Vulcan.label>
+  <HALO_UNSC_Bullet_M6G_Pistol.label>Balle de M6G</HALO_UNSC_Bullet_M6G_Pistol.label>
+  <HALO_UNSC_Bullet_M739_LMG.label>Balle de M739 SAW</HALO_UNSC_Bullet_M739_LMG.label>
+  <HALO_UNSC_Bullet_M7_SMG.label>Balle de M7</HALO_UNSC_Bullet_M7_SMG.label>
+  <HALO_UNSC_Bullet_M90_Shotgun.label>Explosion de M90 CAWS</HALO_UNSC_Bullet_M90_Shotgun.label>
+  <HALO_UNSC_Bullet_MA37_AR.label>Balle de MA37</HALO_UNSC_Bullet_MA37_AR.label>
+  <HALO_UNSC_Bullet_MA5B_AR.label>Balle de MA5B</HALO_UNSC_Bullet_MA5B_AR.label>
+  <HALO_UNSC_Bullet_MK50_Pistol.label>Balle de MK50 Sidekick</HALO_UNSC_Bullet_MK50_Pistol.label>
+  <HALO_UNSC_Bullet_SRS99_AM.label>Balle de SRS99</HALO_UNSC_Bullet_SRS99_AM.label>
+  <HALO_UNSC_Bullet_VK78_DMR.label>Balle de VK78 Commando</HALO_UNSC_Bullet_VK78_DMR.label>
+  <HALO_UNSC_M319_GL.description>Ce lance-grenades basculant à un coup de Misriah Armory équipe l’infanterie depuis des décennies. Il accepte toutes les grenades standard de 40 mm. Durant la guerre contre les Covenants, les grenades explosives et les grenades IEM capables de neutraliser véhicules et boucliers dominaient.</HALO_UNSC_M319_GL.description>
+  <HALO_UNSC_M319_GL.label>Lance-grenades M319</HALO_UNSC_M319_GL.label>
+  <HALO_UNSC_M392_DMR.description>Ce fusil de tireur désigné de Misriah Armory équipa l’armée de terre pendant plus de cinquante ans. Semi-automatique de type bullpup, il associe une lunette connectée ×3 à un chargeur de 15 cartouches perforantes de 7,62 × 51 mm. Ailleurs remplacé par le BR55, il traversa presque sans modification l’Insurrection et la guerre contre les Covenants.</HALO_UNSC_M392_DMR.description>
+  <HALO_UNSC_M392_DMR.label>Fusil de tireur désigné M392</HALO_UNSC_M392_DMR.label>
+  <HALO_UNSC_M41_RL.description>Le SPNKr de Misriah Armory est le lance-roquettes le plus répandu de l’UNSC. Ses deux tubes permettent de tirer à l’épaule deux roquettes de 102 mm avant de recharger, de quoi détruire un blindé ou disperser un groupe de fantassins.</HALO_UNSC_M41_RL.description>
+  <HALO_UNSC_M41_RL.label>Lance-roquettes M41 SPNKR</HALO_UNSC_M41_RL.label>
+  <HALO_UNSC_M6G_Pistol.description>Ce Magnum semi-automatique de la série M6 de Misriah Armory est l’arme de poing réglementaire de l’UNSC. Il possède un chargeur de 8 cartouches de 12,7 × 40 mm et un viseur connecté ×2. Durant la guerre contre les Covenants, l’armée utilisait le M6G et les Marines le M6G2, presque identique.</HALO_UNSC_M6G_Pistol.description>
+  <HALO_UNSC_M6G_Pistol.label>Pistolet M6G</HALO_UNSC_M6G_Pistol.label>
+  <HALO_UNSC_M739_LMG.description>La mitrailleuse légère d’escouade de Misriah Armory. Son tambour de 72 cartouches utilise les mêmes munitions de 7,62 × 51 mm que les fusils d’assaut de l’UNSC. Son tir soutenu cloue l’ennemi au sol.</HALO_UNSC_M739_LMG.description>
+  <HALO_UNSC_M739_LMG.label>Mitrailleuse légère M739 SAW</HALO_UNSC_M739_LMG.label>
+  <HALO_UNSC_M7S_SMG.description>Variante du M7 pour les opérations spéciales, dotée d’un silencieux, d’une lampe et d’un laser sous le canon. Son viseur connecté projette le point de visée dans le casque. Le chargeur contient 60 cartouches sans étui de 5 × 23 mm.</HALO_UNSC_M7S_SMG.description>
+  <HALO_UNSC_M7S_SMG.label>Pistolet-mitrailleur M7S</HALO_UNSC_M7S_SMG.label>
+  <HALO_UNSC_M7_SMG.description>Un pistolet-mitrailleur compact de Misriah Armory tirant en automatique 60 cartouches sans étui de 5 × 23 mm par chargeur. Initialement destiné aux équipages, il séduisit forces spéciales et insurgés lors des abordages et des combats urbains. Principale arme de sa catégorie durant la guerre contre les Covenants, il céda ensuite sa place au M20.</HALO_UNSC_M7_SMG.description>
+  <HALO_UNSC_M7_SMG.label>Pistolet-mitrailleur M7</HALO_UNSC_M7_SMG.label>
+  <HALO_UNSC_M90_Shotgun.description>Un fusil à pompe de Weapon System Technology chambré en calibre 8 Magnum. Son magasin de 12 cartouches offre le double de la capacité habituelle des fusils à pompe de l’UNSC. Les Marines le privilégient pour les abordages depuis des décennies.</HALO_UNSC_M90_Shotgun.description>
+  <HALO_UNSC_M90_Shotgun.label>Fusil à pompe M90 CAWS</HALO_UNSC_M90_Shotgun.label>
+  <HALO_UNSC_M9Frag.description>Toutes les branches de l’UNSC emploient la grenade explosive M9. Sa coque métallique se fragmente en éclats capables de percer la plupart des armures d’infanterie.</HALO_UNSC_M9Frag.description>
+  <HALO_UNSC_M9Frag.label>Grenade à fragmentation M9</HALO_UNSC_M9Frag.label>
+  <HALO_UNSC_MA37_AR.description>Fusil d’assaut réglementaire de l’armée de terre de l’UNSC, fabriqué par Misriah Armory. Il tire en automatique des cartouches perforantes de 7,62 × 51 mm par chargeurs de 32. Alors que les Marines passaient au MA5, l’armée conserva le MA37, principal fusil de la défense de Reach.</HALO_UNSC_MA37_AR.description>
+  <HALO_UNSC_MA37_AR.label>Fusil d’assaut MA37</HALO_UNSC_MA37_AR.label>
+  <HALO_UNSC_MA5B_AR.description>Ancien modèle compact du fusil d’assaut MA5 de Misriah Armory. Il tire en automatique des munitions perforantes de 7,62 × 51 mm par chargeurs de 60. Moins précis que ses successeurs, il fut très apprécié à bord des navires pendant l’Insurrection et la guerre contre les Covenants grâce à sa taille et à son grand chargeur.</HALO_UNSC_MA5B_AR.description>
+  <HALO_UNSC_MA5B_AR.label>Fusil d’assaut MA5B</HALO_UNSC_MA5B_AR.label>
+  <HALO_UNSC_MK50_Pistol.description>Un pistolet semi-automatique compact d’Emerson Tactical Systems. Son chargeur contient 12 cartouches de 10 mm. Moins puissant que le Magnum M6, il est rapide et précis à courte portée. Après la guerre contre les Covenants, il s’est répandu chez les Spartans et les forces spéciales.</HALO_UNSC_MK50_Pistol.description>
+  <HALO_UNSC_MK50_Pistol.label>Pistolet MK50 Sidekick</HALO_UNSC_MK50_Pistol.label>
+  <HALO_UNSC_MarineArmor.description>La tenue de combat des Marines de l’UNSC protège le torse, les épaules et les tibias par des plaques balistiques. Elle arrête bien les balles ordinaires, mais le plasma la traverse rapidement.</HALO_UNSC_MarineArmor.description>
+  <HALO_UNSC_MarineArmor.label>Armure de marine</HALO_UNSC_MarineArmor.label>
+  <HALO_UNSC_MarineHelmet_Advanced.description>Chaque tenue de combat des marines comporte une variante du casque réglementaire CH252, peinte aux couleurs de l’armure. On peut y monter un oculaire holographique, une caméra, un micro-perche, des lunettes polarisées, une lampe ou un dispositif de vision nocturne. Une cagoule peut se porter par climat froid ou tempéré. En milieu dangereux, les marines utilisent un masque à gaz comme le S90.</HALO_UNSC_MarineHelmet_Advanced.description>
+  <HALO_UNSC_MarineHelmet_Advanced.label>Casque de marine amélioré de l’UNSC</HALO_UNSC_MarineHelmet_Advanced.label>
+  <HALO_UNSC_MarineHelmet_Marksman.description>Chaque tenue de combat des marines comporte une variante du casque réglementaire CH252, peinte aux couleurs de l’armure. On peut y monter un oculaire holographique, une caméra, un micro-perche, des lunettes polarisées, une lampe ou un dispositif de vision nocturne. Une cagoule peut se porter par climat froid ou tempéré. En milieu dangereux, les marines utilisent un masque à gaz comme le S90.</HALO_UNSC_MarineHelmet_Marksman.description>
+  <HALO_UNSC_MarineHelmet_Marksman.label>Casque de tireur de précision de l’UNSC</HALO_UNSC_MarineHelmet_Marksman.label>
+  <HALO_UNSC_MarineHelmet_Regular.description>Le casque réglementaire des Marines de l’UNSC, assorti à leur armure. Il peut recevoir un monocle tactique, une caméra, un micro radio, une lampe ou un dispositif de vision nocturne.</HALO_UNSC_MarineHelmet_Regular.description>
+  <HALO_UNSC_MarineHelmet_Regular.label>Casque de marine de l’UNSC</HALO_UNSC_MarineHelmet_Regular.label>
+  <HALO_UNSC_MarineHelmet_Reinforced.description>Chaque tenue de combat des marines comporte une variante du casque réglementaire CH252, peinte aux couleurs de l’armure. On peut y monter un oculaire holographique, une caméra, un micro-perche, des lunettes polarisées, une lampe ou un dispositif de vision nocturne. Une cagoule peut se porter par climat froid ou tempéré. En milieu dangereux, les marines utilisent un masque à gaz comme le S90.</HALO_UNSC_MarineHelmet_Reinforced.description>
+  <HALO_UNSC_MarineHelmet_Reinforced.label>Casque de marine renforcé de l’UNSC</HALO_UNSC_MarineHelmet_Reinforced.label>
+  <HALO_UNSC_MjolnirArmor.description>Développée en parallèle du programme SPARTAN-II par le groupe Matériaux du Service des renseignements de la Navy, l’armure d’assaut motorisée Mjolnir associe une demi-tonne de blindage composite à un réacteur à fusion compact. Seuls les Spartans augmentés peuvent la porter sans danger. Elle protège du vide, des toxines et des radiations. Sa sous-combinaison permet de soulever deux tonnes et de réagir bien plus vite qu’un soldat ordinaire. Les versions ultérieures intègrent un bouclier dérivé de technologies covenantes capturées.</HALO_UNSC_MjolnirArmor.description>
+  <HALO_UNSC_MjolnirArmor.label>Armure Mjolnir</HALO_UNSC_MjolnirArmor.label>
+  <HALO_UNSC_MjolnirHelmet.description>Le casque étanche de l’armure Mjolnir protège du vide, des gaz toxiques et des radiations. Il relie le soldat à l’ordinateur de l’armure et au réseau de combat de l’UNSC.</HALO_UNSC_MjolnirHelmet.description>
+  <HALO_UNSC_MjolnirHelmet.label>Casque Mjolnir</HALO_UNSC_MjolnirHelmet.label>
+  <HALO_UNSC_ODSTArmor.description>Conçue pour le largage orbital, l’armure étanche des ASCO permet de brefs séjours dans le vide. Elle régule la température et protège des balles, de la chaleur de la rentrée atmosphérique et des armes à énergie covenantes.</HALO_UNSC_ODSTArmor.description>
+  <HALO_UNSC_ODSTArmor.label>Armure ASCO</HALO_UNSC_ODSTArmor.label>
+  <HALO_UNSC_ODSTHelmet.description>Le casque fermé des ASCO possède une coque en titane rembourrée à revêtement dissipant la chaleur. Il contient quinze minutes d’air et sa visière polarisable peut dissimuler le visage.</HALO_UNSC_ODSTHelmet.description>
+  <HALO_UNSC_ODSTHelmet.label>Casque ASCO</HALO_UNSC_ODSTHelmet.label>
+  <HALO_UNSC_Proj_M9Frag.label>Grenade à fragmentation M9</HALO_UNSC_Proj_M9Frag.label>
+  <HALO_UNSC_ResearchTerminal.description>Relié aux tables de recherche voisines, ce terminal accélère les travaux et donne accès aux projets avancés et aux technologies de l’UNSC.</HALO_UNSC_ResearchTerminal.description>
+  <HALO_UNSC_ResearchTerminal.label>Terminal de recherche de l’UNSC</HALO_UNSC_ResearchTerminal.label>
+  <HALO_UNSC_SRS99_AM.description>Fusil antimatériel semi-automatique de Misriah Armory, réglementaire chez les tireurs d’élite de l’UNSC depuis 2521. Son chargeur contient 4 cartouches perforantes de 14,5 × 114 mm et sa lunette Oracle grossit jusqu’à 10 fois. Un seul tir peut traverser un bouclier et une armure lourde, ou neutraliser un véhicule à très longue portée.</HALO_UNSC_SRS99_AM.description>
+  <HALO_UNSC_SRS99_AM.label>Fusil de précision SRS99</HALO_UNSC_SRS99_AM.label>
+  <HALO_UNSC_TurretGun_AIE486H.description>Une bruyante mitrailleuse lourde à trois canons sur trépied, à alimentation par bande, chambrée en 7,62 × 51 mm. Les Marines apprécient autant sa puissance de feu que la terreur qu’elle inspire.</HALO_UNSC_TurretGun_AIE486H.description>
+  <HALO_UNSC_TurretGun_AIE486H.label>Mitrailleuse AIE-486H</HALO_UNSC_TurretGun_AIE486H.label>
+  <HALO_UNSC_TurretGun_M46Vulcan.description>Le Vulcan est un canon antiaérien léger à canons multiples et à entraînement électrique, alimenté par bande de 12,7 × 99 mm. Conçu pour défendre les avant-postes frontaliers, il doit sa renommée aux Warthogs. Le M46 est le modèle le plus répandu dans l’UNSC.</HALO_UNSC_TurretGun_M46Vulcan.description>
+  <HALO_UNSC_TurretGun_M46Vulcan.label>Mitrailleuse M46 Vulcan</HALO_UNSC_TurretGun_M46Vulcan.label>
+  <HALO_UNSC_Turret_AIE486H.description>Une bruyante mitrailleuse lourde à trois canons sur trépied, à alimentation par bande, chambrée en 7,62 × 51 mm. Les Marines apprécient autant sa puissance de feu que la terreur qu’elle inspire.</HALO_UNSC_Turret_AIE486H.description>
+  <HALO_UNSC_Turret_AIE486H.label>AIE486H</HALO_UNSC_Turret_AIE486H.label>
+  <HALO_UNSC_Turret_M46Vulcan.description>Le Vulcan est un canon antiaérien léger à canons multiples et à entraînement électrique, alimenté par bande de 12,7 × 99 mm. Conçu pour défendre les avant-postes frontaliers, il doit sa renommée aux Warthogs. Le M46 est le modèle le plus répandu dans l’UNSC.</HALO_UNSC_Turret_M46Vulcan.description>
+  <HALO_UNSC_Turret_M46Vulcan.label>M46 Vulcan</HALO_UNSC_Turret_M46Vulcan.label>
+  <HALO_UNSC_VK78_DMR.description>Ce fusil automatique de Vakara GmbH a longtemps équipé les troupes coloniales frontalières. Il possède un chargeur de 20 cartouches de 6,5 × 48 mm et une lunette ×2. Les modèles récents des Marines passent au coup par coup à la visée. Contrairement à la plupart des fusils de l’UNSC, il adopte une configuration classique.</HALO_UNSC_VK78_DMR.description>
+  <HALO_UNSC_VK78_DMR.label>Fusil VK78 Commando</HALO_UNSC_VK78_DMR.label>
+</LanguageData>

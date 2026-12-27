@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Ammo_10mmUNSC_AP.description>MK50サイドキック・ピストル用の大口径で強力な弾薬です。</Ammo_10mmUNSC_AP.description>
+  <Ammo_10mmUNSC_AP.label>10mm UNSC 弾薬 (徹甲)</Ammo_10mmUNSC_AP.label>
+  <Ammo_10mmUNSC_FMJ.description>MK50サイドキック・ピストル用の大口径で強力な弾薬です。</Ammo_10mmUNSC_FMJ.description>
+  <Ammo_10mmUNSC_FMJ.label>10mm UNSC 弾薬 (FMJ)</Ammo_10mmUNSC_FMJ.label>
+  <Ammo_10mmUNSC_HP.description>MK50サイドキック・ピストル用の大口径で強力な弾薬です。</Ammo_10mmUNSC_HP.description>
+  <Ammo_10mmUNSC_HP.label>10mm UNSC 弾薬 (ホローポイント)</Ammo_10mmUNSC_HP.label>
+  <Ammo_127x40mmUNSC_AP.description>拳銃弾の中でも特に大口径の高威力弾。主にUNSCのマグナム拳銃で使われる。</Ammo_127x40mmUNSC_AP.description>
+  <Ammo_127x40mmUNSC_AP.label>12.7×40mm UNSC 弾薬 (徹甲)</Ammo_127x40mmUNSC_AP.label>
+  <Ammo_127x40mmUNSC_FMJ.description>拳銃弾の中でも特に大口径の高威力弾。主にUNSCのマグナム拳銃で使われる。</Ammo_127x40mmUNSC_FMJ.description>
+  <Ammo_127x40mmUNSC_FMJ.label>12.7×40mm UNSC 弾薬 (FMJ)</Ammo_127x40mmUNSC_FMJ.label>
+  <Ammo_127x40mmUNSC_HP.description>拳銃弾の中でも特に大口径の高威力弾。主にUNSCのマグナム拳銃で使われる。</Ammo_127x40mmUNSC_HP.description>
+  <Ammo_127x40mmUNSC_HP.label>12.7×40mm UNSC 弾薬 (ホローポイント)</Ammo_127x40mmUNSC_HP.label>
+  <Ammo_127x99mmUNSC_FMJ.description>多くのUNSC重機関銃で使われる大口径弾。</Ammo_127x99mmUNSC_FMJ.description>
+  <Ammo_127x99mmUNSC_FMJ.label>12.7×99mm UNSC 弾薬 (FMJ)</Ammo_127x99mmUNSC_FMJ.label>
+  <Ammo_127x99mmUNSC_HE.description>多くのUNSC重機関銃で使われる大口径弾。</Ammo_127x99mmUNSC_HE.description>
+  <Ammo_127x99mmUNSC_HE.label>12.7×99mm UNSC 弾薬 (徹甲榴弾)</Ammo_127x99mmUNSC_HE.label>
+  <Ammo_127x99mmUNSC_Incendiary.description>多くのUNSC重機関銃で使われる大口径弾。</Ammo_127x99mmUNSC_Incendiary.description>
+  <Ammo_127x99mmUNSC_Incendiary.label>12.7×99mm UNSC 弾薬 (徹甲焼夷)</Ammo_127x99mmUNSC_Incendiary.label>
+  <Ammo_127x99mmUNSC_Sabot.description>多くのUNSC重機関銃で使われる大口径弾。</Ammo_127x99mmUNSC_Sabot.description>
+  <Ammo_127x99mmUNSC_Sabot.label>12.7×99mm UNSC 弾薬 (装弾筒付徹甲)</Ammo_127x99mmUNSC_Sabot.label>
+  <Ammo_145x114mmUNSC_FMJ.description>対戦車ライフル用に開発された旧式弾。現在はUNSCの重狙撃銃で使われる。</Ammo_145x114mmUNSC_FMJ.description>
+  <Ammo_145x114mmUNSC_FMJ.label>14.5×114mm UNSC 弾薬 (FMJ)</Ammo_145x114mmUNSC_FMJ.label>
+  <Ammo_145x114mmUNSC_HE.description>対戦車ライフル用に開発された旧式弾。現在はUNSCの重狙撃銃で使われる。</Ammo_145x114mmUNSC_HE.description>
+  <Ammo_145x114mmUNSC_HE.label>14.5×114mm UNSC 弾薬 (榴弾)</Ammo_145x114mmUNSC_HE.label>
+  <Ammo_145x114mmUNSC_Incendiary.description>対戦車ライフル用に開発された旧式弾。現在はUNSCの重狙撃銃で使われる。</Ammo_145x114mmUNSC_Incendiary.description>
+  <Ammo_145x114mmUNSC_Incendiary.label>14.5×114mm UNSC 弾薬 (徹甲焼夷)</Ammo_145x114mmUNSC_Incendiary.label>
+  <Ammo_145x114mmUNSC_Sabot.description>対戦車ライフル用に開発された旧式弾。現在はUNSCの重狙撃銃で使われる。</Ammo_145x114mmUNSC_Sabot.description>
+  <Ammo_145x114mmUNSC_Sabot.label>14.5×114mm UNSC 弾薬 (装弾筒付徹甲)</Ammo_145x114mmUNSC_Sabot.label>
+  <Ammo_40x46mmGrenadeUNSC_EMP.description>UNSCの携行型擲弾発射器で使う中速擲弾。</Ammo_40x46mmGrenadeUNSC_EMP.description>
+  <Ammo_40x46mmGrenadeUNSC_EMP.label>40×46mm 擲弾 (EMP)</Ammo_40x46mmGrenadeUNSC_EMP.label>
+  <Ammo_40x46mmGrenadeUNSC_HE.description>UNSCの携行型擲弾発射器で使う中速擲弾。</Ammo_40x46mmGrenadeUNSC_HE.description>
+  <Ammo_40x46mmGrenadeUNSC_HE.label>40×46mm 擲弾 (榴弾)</Ammo_40x46mmGrenadeUNSC_HE.label>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.description>UNSCの携行型擲弾発射器で使う中速擲弾。</Ammo_40x46mmGrenadeUNSC_HEDP.description>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.label>40×46mm 擲弾 (多目的榴弾)</Ammo_40x46mmGrenadeUNSC_HEDP.label>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.description>UNSCの携行型擲弾発射器で使う中速擲弾。</Ammo_40x46mmGrenadeUNSC_Smoke.description>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.label>40×46mm 擲弾 (煙幕)</Ammo_40x46mmGrenadeUNSC_Smoke.label>
+  <Ammo_5x23mmCaselessUNSC_AP.description>弾頭を固体装薬で包んだケースレス弾。UNSCの短機関銃で使用する。</Ammo_5x23mmCaselessUNSC_AP.description>
+  <Ammo_5x23mmCaselessUNSC_AP.label>5×23mm ケースレス UNSC 弾薬 (徹甲)</Ammo_5x23mmCaselessUNSC_AP.label>
+  <Ammo_5x23mmCaselessUNSC_FMJ.description>弾頭を固体装薬で包んだケースレス弾。UNSCの短機関銃で使用する。</Ammo_5x23mmCaselessUNSC_FMJ.description>
+  <Ammo_5x23mmCaselessUNSC_FMJ.label>5×23mm ケースレス UNSC 弾薬 (FMJ)</Ammo_5x23mmCaselessUNSC_FMJ.label>
+  <Ammo_5x23mmCaselessUNSC_HE.description>弾頭を固体装薬で包んだケースレス弾。UNSCの短機関銃で使用する。</Ammo_5x23mmCaselessUNSC_HE.description>
+  <Ammo_5x23mmCaselessUNSC_HE.label>5×23mm ケースレス UNSC 弾薬 (榴弾)</Ammo_5x23mmCaselessUNSC_HE.label>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.description>弾頭を固体装薬で包んだケースレス弾。UNSCの短機関銃で使用する。</Ammo_5x23mmCaselessUNSC_Incendiary.description>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.label>5×23mm ケースレス UNSC 弾薬 (徹甲焼夷)</Ammo_5x23mmCaselessUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_AP.description>比較的珍しい小口径のライフル弾です。高性能な発射薬により威力を損なわずに薬莢を短縮しました。現在はUNSCのVK78コマンドーだけが使用しています。</Ammo_65x48mmUNSC_AP.description>
+  <Ammo_65x48mmUNSC_AP.label>6.5×48mm UNSC 弾薬 (徹甲)</Ammo_65x48mmUNSC_AP.label>
+  <Ammo_65x48mmUNSC_FMJ.description>比較的珍しい小口径のライフル弾です。高性能な発射薬により威力を損なわずに薬莢を短縮しました。現在はUNSCのVK78コマンドーだけが使用しています。</Ammo_65x48mmUNSC_FMJ.description>
+  <Ammo_65x48mmUNSC_FMJ.label>6.5×48mm UNSC 弾薬 (FMJ)</Ammo_65x48mmUNSC_FMJ.label>
+  <Ammo_65x48mmUNSC_HE.description>比較的珍しい小口径のライフル弾です。高性能な発射薬により威力を損なわずに薬莢を短縮しました。現在はUNSCのVK78コマンドーだけが使用しています。</Ammo_65x48mmUNSC_HE.description>
+  <Ammo_65x48mmUNSC_HE.label>6.5×48mm UNSC 弾薬 (榴弾)</Ammo_65x48mmUNSC_HE.label>
+  <Ammo_65x48mmUNSC_Incendiary.description>比較的珍しい小口径のライフル弾です。高性能な発射薬により威力を損なわずに薬莢を短縮しました。現在はUNSCのVK78コマンドーだけが使用しています。</Ammo_65x48mmUNSC_Incendiary.description>
+  <Ammo_65x48mmUNSC_Incendiary.label>6.5×48mm UNSC 弾薬 (徹甲焼夷)</Ammo_65x48mmUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_Sabot.description>比較的珍しい小口径のライフル弾です。高性能な発射薬により威力を損なわずに薬莢を短縮しました。現在はUNSCのVK78コマンドーだけが使用しています。</Ammo_65x48mmUNSC_Sabot.description>
+  <Ammo_65x48mmUNSC_Sabot.label>6.5×48mm UNSC 弾薬 (装弾筒付徹甲)</Ammo_65x48mmUNSC_Sabot.label>
+  <Ammo_762x51mmUNSC_AP.description>古くからある7.62×51mm弾の改良型です。防具の進歩に合わせて弾芯を硬化し、発射薬を改良しました。制止力はわずかに落ちますが、貫通力に優れ、UNSCの多くの銃で使われています。</Ammo_762x51mmUNSC_AP.description>
+  <Ammo_762x51mmUNSC_AP.label>7.62×51mm UNSC 弾薬 (徹甲)</Ammo_762x51mmUNSC_AP.label>
+  <Ammo_762x51mmUNSC_FMJ.description>古くからある7.62×51mm弾の改良型です。防具の進歩に合わせて弾芯を硬化し、発射薬を改良しました。制止力はわずかに落ちますが、貫通力に優れ、UNSCの多くの銃で使われています。</Ammo_762x51mmUNSC_FMJ.description>
+  <Ammo_762x51mmUNSC_FMJ.label>7.62×51mm UNSC 弾薬 (FMJ)</Ammo_762x51mmUNSC_FMJ.label>
+  <Ammo_762x51mmUNSC_HE.description>古くからある7.62×51mm弾の改良型です。防具の進歩に合わせて弾芯を硬化し、発射薬を改良しました。制止力はわずかに落ちますが、貫通力に優れ、UNSCの多くの銃で使われています。</Ammo_762x51mmUNSC_HE.description>
+  <Ammo_762x51mmUNSC_HE.label>7.62×51mm UNSC 弾薬 (榴弾)</Ammo_762x51mmUNSC_HE.label>
+  <Ammo_762x51mmUNSC_Incendiary.description>古くからある7.62×51mm弾の改良型です。防具の進歩に合わせて弾芯を硬化し、発射薬を改良しました。制止力はわずかに落ちますが、貫通力に優れ、UNSCの多くの銃で使われています。</Ammo_762x51mmUNSC_Incendiary.description>
+  <Ammo_762x51mmUNSC_Incendiary.label>7.62×51mm UNSC 弾薬 (徹甲焼夷)</Ammo_762x51mmUNSC_Incendiary.label>
+  <Ammo_762x51mmUNSC_Sabot.description>古くからある7.62×51mm弾の改良型です。防具の進歩に合わせて弾芯を硬化し、発射薬を改良しました。制止力はわずかに落ちますが、貫通力に優れ、UNSCの多くの銃で使われています。</Ammo_762x51mmUNSC_Sabot.description>
+  <Ammo_762x51mmUNSC_Sabot.label>7.62×51mm UNSC 弾薬 (装弾筒付徹甲)</Ammo_762x51mmUNSC_Sabot.label>
+  <Ammo_8GaugeUNSC_Buck.description>軍用が中心の珍しい大口径散弾。</Ammo_8GaugeUNSC_Buck.description>
+  <Ammo_8GaugeUNSC_Buck.label>8 gauge UNSC 散弾 (バックショット)</Ammo_8GaugeUNSC_Buck.label>
+  <Ammo_8GaugeUNSC_ElectroSlug.description>軍用が中心の珍しい大口径散弾。</Ammo_8GaugeUNSC_ElectroSlug.description>
+  <Ammo_8GaugeUNSC_ElectroSlug.label>8 gauge UNSC 散弾 (EMP)</Ammo_8GaugeUNSC_ElectroSlug.label>
+  <Ammo_8GaugeUNSC_Flechette.description>軍用が中心の珍しい大口径散弾。</Ammo_8GaugeUNSC_Flechette.description>
+  <Ammo_8GaugeUNSC_Flechette.label>8 gauge UNSC 散弾 (フレシェット)</Ammo_8GaugeUNSC_Flechette.label>
+  <Ammo_8GaugeUNSC_PrometheumBuck.description>軍用が中心の珍しい大口径散弾。</Ammo_8GaugeUNSC_PrometheumBuck.description>
+  <Ammo_8GaugeUNSC_PrometheumBuck.label>8 gauge UNSC 散弾 (プロメチウム)</Ammo_8GaugeUNSC_PrometheumBuck.label>
+  <Ammo_8GaugeUNSC_Slug.description>軍用が中心の珍しい大口径散弾。</Ammo_8GaugeUNSC_Slug.description>
+  <Ammo_8GaugeUNSC_Slug.label>8 gauge UNSC 散弾 (スラッグ)</Ammo_8GaugeUNSC_Slug.label>
+  <Ammo_95x40mmUNSC_AP.description>比較的珍しい大口径のライフル弾です。高性能な発射薬で威力を保ったまま薬莢を短縮しました。現在はUNSCのバトルライフル専用です。</Ammo_95x40mmUNSC_AP.description>
+  <Ammo_95x40mmUNSC_AP.label>9.5×40mm UNSC 弾薬 (徹甲)</Ammo_95x40mmUNSC_AP.label>
+  <Ammo_95x40mmUNSC_FMJ.description>比較的珍しい大口径のライフル弾です。高性能な発射薬で威力を保ったまま薬莢を短縮しました。現在はUNSCのバトルライフル専用です。</Ammo_95x40mmUNSC_FMJ.description>
+  <Ammo_95x40mmUNSC_FMJ.label>9.5×40mm UNSC 弾薬 (FMJ)</Ammo_95x40mmUNSC_FMJ.label>
+  <Ammo_95x40mmUNSC_Incendiary.description>比較的珍しい大口径のライフル弾です。高性能な発射薬で威力を保ったまま薬莢を短縮しました。現在はUNSCのバトルライフル専用です。</Ammo_95x40mmUNSC_Incendiary.description>
+  <Ammo_95x40mmUNSC_Incendiary.label>9.5×40mm UNSC 弾薬 (徹甲焼夷)</Ammo_95x40mmUNSC_Incendiary.label>
+  <Ammo_95x40mmUNSC_Sabot.description>比較的珍しい大口径のライフル弾です。高性能な発射薬で威力を保ったまま薬莢を短縮しました。現在はUNSCのバトルライフル専用です。</Ammo_95x40mmUNSC_Sabot.description>
+  <Ammo_95x40mmUNSC_Sabot.label>9.5×40mm UNSC 弾薬 (装弾筒付徹甲)</Ammo_95x40mmUNSC_Sabot.label>
+  <Ammo_M41RocketUNSC_HE.description>M41発射器用のロケット弾。発射後にロケットモーターが点火し、弾体をさらに加速する。</Ammo_M41RocketUNSC_HE.description>
+  <Ammo_M41RocketUNSC_HE.label>M41 ロケット弾 (対人)</Ammo_M41RocketUNSC_HE.label>
+  <Ammo_M41RocketUNSC_HEAT.description>M41発射器用のロケット弾。発射後にロケットモーターが点火し、弾体をさらに加速する。</Ammo_M41RocketUNSC_HEAT.description>
+  <Ammo_M41RocketUNSC_HEAT.label>M41 ロケット弾 (対戦車榴弾)</Ammo_M41RocketUNSC_HEAT.label>
+  <Bullet_10mmUNSC_AP.label>10mm UNSC 弾頭 (徹甲)</Bullet_10mmUNSC_AP.label>
+  <Bullet_10mmUNSC_FMJ.label>10mm UNSC 弾頭 (FMJ)</Bullet_10mmUNSC_FMJ.label>
+  <Bullet_10mmUNSC_HP.label>10mm UNSC 弾頭 (ホローポイント)</Bullet_10mmUNSC_HP.label>
+  <Bullet_127x40mmUNSC_AP.label>12.7×40mm UNSC 弾頭 (徹甲)</Bullet_127x40mmUNSC_AP.label>
+  <Bullet_127x40mmUNSC_FMJ.label>12.7×40mm UNSC 弾頭 (FMJ)</Bullet_127x40mmUNSC_FMJ.label>
+  <Bullet_127x40mmUNSC_HP.label>12.7×40mm UNSC 弾頭 (ホローポイント)</Bullet_127x40mmUNSC_HP.label>
+  <Bullet_127x99mmUNSC_FMJ.label>12.7×99mm UNSC 弾頭 (FMJ)</Bullet_127x99mmUNSC_FMJ.label>
+  <Bullet_127x99mmUNSC_HE.label>12.7×99mm UNSC 弾頭 (徹甲榴弾)</Bullet_127x99mmUNSC_HE.label>
+  <Bullet_127x99mmUNSC_Incendiary.label>12.7×99mm UNSC 弾頭 (徹甲焼夷)</Bullet_127x99mmUNSC_Incendiary.label>
+  <Bullet_127x99mmUNSC_Sabot.label>12.7×99mm UNSC 弾頭 (装弾筒付徹甲)</Bullet_127x99mmUNSC_Sabot.label>
+  <Bullet_145x114mmUNSC_FMJ.label>14.5×114mm UNSC 弾頭 (FMJ)</Bullet_145x114mmUNSC_FMJ.label>
+  <Bullet_145x114mmUNSC_HE.label>14.5×114mm UNSC 弾頭 (榴弾)</Bullet_145x114mmUNSC_HE.label>
+  <Bullet_145x114mmUNSC_Incendiary.label>14.5×114mm UNSC 弾頭 (徹甲焼夷)</Bullet_145x114mmUNSC_Incendiary.label>
+  <Bullet_145x114mmUNSC_Sabot.label>14.5×114mm UNSC 弾頭 (装弾筒付徹甲)</Bullet_145x114mmUNSC_Sabot.label>
+  <Bullet_40x46mmGrenadeUNSC_EMP.label>40×46mm UNSC 擲弾 (EMP)</Bullet_40x46mmGrenadeUNSC_EMP.label>
+  <Bullet_40x46mmGrenadeUNSC_HE.label>40×46mm UNSC 擲弾 (榴弾)</Bullet_40x46mmGrenadeUNSC_HE.label>
+  <Bullet_40x46mmGrenadeUNSC_HEDP.label>40×46mm UNSC 擲弾 (多目的榴弾)</Bullet_40x46mmGrenadeUNSC_HEDP.label>
+  <Bullet_40x46mmGrenadeUNSC_Smoke.label>40×46mm UNSC 擲弾 (煙幕)</Bullet_40x46mmGrenadeUNSC_Smoke.label>
+  <Bullet_5x23mmCaselessUNSC_AP.label>5mm ケースレス 弾頭 (徹甲)</Bullet_5x23mmCaselessUNSC_AP.label>
+  <Bullet_5x23mmCaselessUNSC_FMJ.label>5mm ケースレス 弾頭 (FMJ)</Bullet_5x23mmCaselessUNSC_FMJ.label>
+  <Bullet_5x23mmCaselessUNSC_HE.label>5mm ケースレス 弾頭 (榴弾)</Bullet_5x23mmCaselessUNSC_HE.label>
+  <Bullet_5x23mmCaselessUNSC_Incendiary.label>5mm ケースレス 弾頭 (徹甲焼夷)</Bullet_5x23mmCaselessUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_AP.label>7.62mm UNSC 弾頭 (徹甲)</Bullet_65x48mmUNSC_AP.label>
+  <Bullet_65x48mmUNSC_FMJ.label>7.62mm UNSC 弾頭 (FMJ)</Bullet_65x48mmUNSC_FMJ.label>
+  <Bullet_65x48mmUNSC_HE.label>7.62mm UNSC 弾頭 (榴弾)</Bullet_65x48mmUNSC_HE.label>
+  <Bullet_65x48mmUNSC_Incendiary.label>7.62mm UNSC 弾頭 (徹甲焼夷)</Bullet_65x48mmUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_Sabot.label>7.62mm UNSC 弾頭 (装弾筒付徹甲)</Bullet_65x48mmUNSC_Sabot.label>
+  <Bullet_762x51mmUNSC_AP.label>7.62mm UNSC 弾頭 (徹甲)</Bullet_762x51mmUNSC_AP.label>
+  <Bullet_762x51mmUNSC_FMJ.label>7.62mm UNSC 弾頭 (FMJ)</Bullet_762x51mmUNSC_FMJ.label>
+  <Bullet_762x51mmUNSC_HE.label>7.62mm UNSC 弾頭 (榴弾)</Bullet_762x51mmUNSC_HE.label>
+  <Bullet_762x51mmUNSC_Incendiary.label>7.62mm UNSC 弾頭 (徹甲焼夷)</Bullet_762x51mmUNSC_Incendiary.label>
+  <Bullet_762x51mmUNSC_Sabot.label>7.62mm UNSC 弾頭 (装弾筒付徹甲)</Bullet_762x51mmUNSC_Sabot.label>
+  <Bullet_8GaugeUNSC_Buck.label>バックショットの散弾</Bullet_8GaugeUNSC_Buck.label>
+  <Bullet_8GaugeUNSC_ElectroSlug.label>EMPスラッグ弾</Bullet_8GaugeUNSC_ElectroSlug.label>
+  <Bullet_8GaugeUNSC_Flechette.label>フレシェット</Bullet_8GaugeUNSC_Flechette.label>
+  <Bullet_8GaugeUNSC_PrometheumBuck.label>プロメチウムを染み込ませた散弾</Bullet_8GaugeUNSC_PrometheumBuck.label>
+  <Bullet_8GaugeUNSC_Slug.label>ショットガン用スラッグ弾</Bullet_8GaugeUNSC_Slug.label>
+  <Bullet_95x40mmUNSC_AP.label>9.5×40mm UNSC 弾頭 (徹甲)</Bullet_95x40mmUNSC_AP.label>
+  <Bullet_95x40mmUNSC_FMJ.label>9.5×40mm UNSC 弾頭 (FMJ)</Bullet_95x40mmUNSC_FMJ.label>
+  <Bullet_95x40mmUNSC_Incendiary.label>9.5×40mm UNSC 弾頭 (徹甲焼夷)</Bullet_95x40mmUNSC_Incendiary.label>
+  <Bullet_95x40mmUNSC_Sabot.label>9.5×40mm UNSC 弾頭 (装弾筒付徹甲)</Bullet_95x40mmUNSC_Sabot.label>
+  <Bullet_M41RocketUNSC_HE.label>M41 UNSC ロケット弾 (榴弾)</Bullet_M41RocketUNSC_HE.label>
+  <Bullet_M41RocketUNSC_HEAT.label>M41 UNSC ロケット弾 (対戦車榴弾)</Bullet_M41RocketUNSC_HEAT.label>
+  <HALO_UNSC_BR55_BR.tools.0.label>銃床</HALO_UNSC_BR55_BR.tools.0.label>
+  <HALO_UNSC_BR55_BR.tools.1.label>銃身</HALO_UNSC_BR55_BR.tools.1.label>
+  <HALO_UNSC_BR55_BR.tools.2.label>銃口</HALO_UNSC_BR55_BR.tools.2.label>
+  <HALO_UNSC_LaserBeam_SpartanLaser.label>UNSCスパルタンレーザーの光線</HALO_UNSC_LaserBeam_SpartanLaser.label>
+  <HALO_UNSC_M319_GL.tools.0.label>銃身</HALO_UNSC_M319_GL.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.0.label>銃床</HALO_UNSC_M392_DMR.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.1.label>銃身</HALO_UNSC_M392_DMR.tools.1.label>
+  <HALO_UNSC_M392_DMR.tools.2.label>銃口</HALO_UNSC_M392_DMR.tools.2.label>
+  <HALO_UNSC_M41_RL.tools.0.label>銃身</HALO_UNSC_M41_RL.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.0.label>グリップ</HALO_UNSC_M6G_Pistol.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.1.label>銃口</HALO_UNSC_M6G_Pistol.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.0.label>銃床</HALO_UNSC_M739_LMG.tools.0.label>
+  <HALO_UNSC_M739_LMG.tools.1.label>銃身</HALO_UNSC_M739_LMG.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.2.label>銃口</HALO_UNSC_M739_LMG.tools.2.label>
+  <HALO_UNSC_M7S_SMG.tools.0.label>グリップ</HALO_UNSC_M7S_SMG.tools.0.label>
+  <HALO_UNSC_M7S_SMG.tools.1.label>銃口</HALO_UNSC_M7S_SMG.tools.1.label>
+  <HALO_UNSC_M7_SMG.tools.0.label>グリップ</HALO_UNSC_M7_SMG.tools.0.label>
+  <HALO_UNSC_M7_SMG.tools.1.label>銃口</HALO_UNSC_M7_SMG.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.0.label>銃床</HALO_UNSC_M90_Shotgun.tools.0.label>
+  <HALO_UNSC_M90_Shotgun.tools.1.label>銃身</HALO_UNSC_M90_Shotgun.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.2.label>銃口</HALO_UNSC_M90_Shotgun.tools.2.label>
+  <HALO_UNSC_MA37_AR.tools.0.label>銃床</HALO_UNSC_MA37_AR.tools.0.label>
+  <HALO_UNSC_MA37_AR.tools.1.label>銃身</HALO_UNSC_MA37_AR.tools.1.label>
+  <HALO_UNSC_MA37_AR.tools.2.label>銃口</HALO_UNSC_MA37_AR.tools.2.label>
+  <HALO_UNSC_MA5B_AR.tools.0.label>銃床</HALO_UNSC_MA5B_AR.tools.0.label>
+  <HALO_UNSC_MA5B_AR.tools.1.label>銃身</HALO_UNSC_MA5B_AR.tools.1.label>
+  <HALO_UNSC_MA5B_AR.tools.2.label>銃口</HALO_UNSC_MA5B_AR.tools.2.label>
+  <HALO_UNSC_MK50_Pistol.tools.0.label>グリップ</HALO_UNSC_MK50_Pistol.tools.0.label>
+  <HALO_UNSC_MK50_Pistol.tools.1.label>銃口</HALO_UNSC_MK50_Pistol.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.0.label>銃床</HALO_UNSC_SRS99_AM.tools.0.label>
+  <HALO_UNSC_SRS99_AM.tools.1.label>銃身</HALO_UNSC_SRS99_AM.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.2.label>銃口</HALO_UNSC_SRS99_AM.tools.2.label>
+  <HALO_UNSC_VK78_DMR.tools.0.label>銃床</HALO_UNSC_VK78_DMR.tools.0.label>
+  <HALO_UNSC_VK78_DMR.tools.1.label>銃身</HALO_UNSC_VK78_DMR.tools.1.label>
+  <HALO_UNSC_VK78_DMR.tools.2.label>銃口</HALO_UNSC_VK78_DMR.tools.2.label>
+</LanguageData>

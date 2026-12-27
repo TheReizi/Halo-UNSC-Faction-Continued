@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Faction.description>国連宇宙司令部は地球統一政府の軍事、探査、科学研究を担い、コヴナントとの戦争で人類を率いました。</HALO_UNSC_Faction.description>
+  <HALO_UNSC_Faction.label>国連宇宙司令部</HALO_UNSC_Faction.label>
+  <HALO_UNSC_Faction.leaderTitle>統合参謀議長</HALO_UNSC_Faction.leaderTitle>
+  <HALO_UNSC_Faction.pawnSingular>海兵隊員</HALO_UNSC_Faction.pawnSingular>
+  <HALO_UNSC_Faction.pawnsPlural>海兵隊員</HALO_UNSC_Faction.pawnsPlural>
+  <HALO_UNSC_Insurgents_Faction.description>地球統一政府とその軍事部門であるUNSCから植民地を解放するために戦う反乱軍です。コヴナントの出現よりはるか前から、購入、略奪、自作で手に入れたあらゆる武器で戦ってきました。</HALO_UNSC_Insurgents_Faction.description>
+  <HALO_UNSC_Insurgents_Faction.label>反乱軍</HALO_UNSC_Insurgents_Faction.label>
+  <HALO_UNSC_Insurgents_Faction.leaderTitle>反乱軍の指導者</HALO_UNSC_Insurgents_Faction.leaderTitle>
+  <HALO_UNSC_Insurgents_Faction.pawnSingular>反乱兵</HALO_UNSC_Insurgents_Faction.pawnSingular>
+  <HALO_UNSC_Insurgents_Faction.pawnsPlural>反乱兵</HALO_UNSC_Insurgents_Faction.pawnsPlural>
+  <HALO_UNSC_PlayerColony.description>降下後に孤立した少数のUNSC軌道降下強襲兵です。自力で生き延びなければなりません。</HALO_UNSC_PlayerColony.description>
+  <HALO_UNSC_PlayerColony.label>ODST分隊</HALO_UNSC_PlayerColony.label>
+  <HALO_UNSC_PlayerColony.pawnSingular>入植者</HALO_UNSC_PlayerColony.pawnSingular>
+  <HALO_UNSC_PlayerColony.pawnsPlural>入植者</HALO_UNSC_PlayerColony.pawnsPlural>
+</LanguageData>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAttributeSet">
+        <xpath>/Defs/ThingDef[defName="HALO_UNSC_MjolnirArmor"]/comps/li[@Class="VEF.Apparels.CompProperties_ShieldBubble"]</xpath>
+        <attribute>Class</attribute>
+        <value>VFECore.CompProperties_ShieldBubble</value>
+    </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="HALO_UNSC_MjolnirArmor"]/comps/li[@Class="VFECore.CompProperties_ShieldBubble"]/compClass</xpath>
+        <value><compClass>VFECore.CompShieldBubble</compClass></value>
+    </Operation>
+    <Operation Class="PatchOperationAttributeSet">
+        <xpath>/Defs/ThingDef[starts-with(defName,"HALO_UNSC_")]/modExtensions/li[@Class="VEF.Things.ThingDefExtension"]</xpath>
+        <attribute>Class</attribute>
+        <value>VFECore.ThingDefExtension</value>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="HALO_UNSC_SpartanLaser"]/thingClass[.="VEF.Weapons.LaserGun"]</xpath>
+        <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="HALO_UNSC_SpartanLaser"]/thingClass[.="VEF.Weapons.LaserGun"]</xpath>
+            <value><thingClass>VanillaWeaponsExpandedLaser.LaserGun</thingClass></value>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[@Name="HALO_UNSC_Bullet_LaserGeneric"]</xpath>
+        <match Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[@Name="HALO_UNSC_Bullet_LaserGeneric"]/thingClass</xpath>
+                    <value><thingClass>VanillaWeaponsExpandedLaser.LaserBeam</thingClass></value>
+                </li>
+                <li Class="PatchOperationAttributeSet">
+                    <xpath>/Defs/ThingDef[defName="HALO_UNSC_Bullet_SpartanLaser"]</xpath>
+                    <attribute>Class</attribute>
+                    <value>VanillaWeaponsExpandedLaser.LaserBeamDef</value>
+                </li>
+            </operations>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[starts-with(defName,"HALO_UNSC_")]/modExtensions/li[@Class="VEF.Graphics.FloorGraphicExtension"]</xpath>
+        <match Class="PatchOperationAttributeSet">
+            <xpath>/Defs/ThingDef[starts-with(defName,"HALO_UNSC_")]/modExtensions/li[@Class="VEF.Graphics.FloorGraphicExtension"]</xpath>
+            <attribute>Class</attribute>
+            <value>VFECore.FloorGraphicExtension</value>
+        </match>
+    </Operation>
+</Patch>

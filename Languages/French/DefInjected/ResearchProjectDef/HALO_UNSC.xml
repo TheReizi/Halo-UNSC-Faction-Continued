@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_Research_UNSC_AdvancedFirearms.description>Permet de fabriquer les armes avancées de l’UNSC.</HALO_Research_UNSC_AdvancedFirearms.description>
+  <HALO_Research_UNSC_AdvancedFirearms.label>Armes avancées de l’UNSC</HALO_Research_UNSC_AdvancedFirearms.label>
+  <HALO_Research_UNSC_BasicFirearms.description>Permet de fabriquer les armes de base de l’UNSC.</HALO_Research_UNSC_BasicFirearms.description>
+  <HALO_Research_UNSC_BasicFirearms.label>Armes de base de l’UNSC</HALO_Research_UNSC_BasicFirearms.label>
+  <HALO_Research_UNSC_Emplacements.description>Permet de construire les emplacements de tir de base de l’UNSC, servis par un tireur.</HALO_Research_UNSC_Emplacements.description>
+  <HALO_Research_UNSC_Emplacements.label>Emplacements de tir de l’UNSC</HALO_Research_UNSC_Emplacements.label>
+  <HALO_Research_UNSC_HeavyFirearms.description>Permet de fabriquer les armes de gros calibre, les armes lourdes et les armes explosives de l’UNSC.</HALO_Research_UNSC_HeavyFirearms.description>
+  <HALO_Research_UNSC_HeavyFirearms.label>Armes lourdes de l’UNSC</HALO_Research_UNSC_HeavyFirearms.label>
+  <HALO_Research_UNSC_MarineArmor.description>Apprenez à fabriquer l’armure des Marines, la protection de base des forces de l’UNSC.</HALO_Research_UNSC_MarineArmor.description>
+  <HALO_Research_UNSC_MarineArmor.label>Armures de marine de l’UNSC</HALO_Research_UNSC_MarineArmor.label>
+  <HALO_Research_UNSC_MjolnirArmor.description>Apprenez à fabriquer l’armure d’assaut motorisée Mjolnir, la plus résistante de l’UNSC, conçue pour les super-soldats Spartans.</HALO_Research_UNSC_MjolnirArmor.description>
+  <HALO_Research_UNSC_MjolnirArmor.label>Armures Mjolnir de l’UNSC</HALO_Research_UNSC_MjolnirArmor.label>
+  <HALO_Research_UNSC_ODSTArmor.description>Apprenez à fabriquer l’armure étanche des ASCO, les troupes de choc orbitales de l’UNSC.</HALO_Research_UNSC_ODSTArmor.description>
+  <HALO_Research_UNSC_ODSTArmor.label>Armures ASCO de l’UNSC</HALO_Research_UNSC_ODSTArmor.label>
+  <HALO_Research_UNSC_PrecisionFirearms.description>Permet de fabriquer les armes de précision de l’UNSC.</HALO_Research_UNSC_PrecisionFirearms.description>
+  <HALO_Research_UNSC_PrecisionFirearms.label>Armes de précision de l’UNSC</HALO_Research_UNSC_PrecisionFirearms.label>
+  <HALO_Research_UNSC_UNSCContact.description>Étudiez les technologies récupérées de l’UNSC pour débloquer le terminal de recherche de l’UNSC, l’établi d’assemblage de l’UNSC et les bonbonnes de biomousse. Pour commencer cette recherche, achetez votre premier terminal auprès d’un fournisseur de l’UNSC ou dans une colonie de l’UNSC.</HALO_Research_UNSC_UNSCContact.description>
+  <HALO_Research_UNSC_UNSCContact.label>Contact avec l’UNSC</HALO_Research_UNSC_UNSCContact.label>
+</LanguageData>

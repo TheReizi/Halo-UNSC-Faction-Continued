@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Recipe_M9Grenade.description>制作10发M9破片手雷。</HALO_UNSC_Recipe_M9Grenade.description>
+  <HALO_UNSC_Recipe_M9Grenade.jobString>正在制作M9破片手雷。</HALO_UNSC_Recipe_M9Grenade.jobString>
+  <HALO_UNSC_Recipe_M9Grenade.label>制作M9破片手雷 ×10</HALO_UNSC_Recipe_M9Grenade.label>
+  <MakeAmmo_10mmUNSC_AP.description>制作500发10毫米 UNSC枪弹 (穿甲)。</MakeAmmo_10mmUNSC_AP.description>
+  <MakeAmmo_10mmUNSC_AP.jobString>正在制作10毫米 UNSC枪弹 (穿甲)。</MakeAmmo_10mmUNSC_AP.jobString>
+  <MakeAmmo_10mmUNSC_AP.label>制作10毫米 UNSC枪弹 (穿甲) ×500</MakeAmmo_10mmUNSC_AP.label>
+  <MakeAmmo_10mmUNSC_FMJ.description>制作500发10毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_10mmUNSC_FMJ.description>
+  <MakeAmmo_10mmUNSC_FMJ.jobString>正在制作10毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_10mmUNSC_FMJ.jobString>
+  <MakeAmmo_10mmUNSC_FMJ.label>制作10毫米 UNSC枪弹 (全金属被甲) ×500</MakeAmmo_10mmUNSC_FMJ.label>
+  <MakeAmmo_10mmUNSC_HP.description>制作500发10毫米 UNSC枪弹 (空尖)。</MakeAmmo_10mmUNSC_HP.description>
+  <MakeAmmo_10mmUNSC_HP.jobString>正在制作10毫米 UNSC枪弹 (空尖)。</MakeAmmo_10mmUNSC_HP.jobString>
+  <MakeAmmo_10mmUNSC_HP.label>制作10毫米 UNSC枪弹 (空尖) ×500</MakeAmmo_10mmUNSC_HP.label>
+  <MakeAmmo_127x40mmUNSC_AP.description>制作500发12.7×40毫米 UNSC枪弹 (穿甲)。</MakeAmmo_127x40mmUNSC_AP.description>
+  <MakeAmmo_127x40mmUNSC_AP.jobString>正在制作12.7×40毫米 UNSC枪弹 (穿甲)。</MakeAmmo_127x40mmUNSC_AP.jobString>
+  <MakeAmmo_127x40mmUNSC_AP.label>制作12.7×40毫米 UNSC枪弹 (穿甲) ×500</MakeAmmo_127x40mmUNSC_AP.label>
+  <MakeAmmo_127x40mmUNSC_FMJ.description>制作500发12.7×40毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_127x40mmUNSC_FMJ.description>
+  <MakeAmmo_127x40mmUNSC_FMJ.jobString>正在制作12.7×40毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_127x40mmUNSC_FMJ.jobString>
+  <MakeAmmo_127x40mmUNSC_FMJ.label>制作12.7×40毫米 UNSC枪弹 (全金属被甲) ×500</MakeAmmo_127x40mmUNSC_FMJ.label>
+  <MakeAmmo_127x40mmUNSC_HP.description>制作500发12.7×40毫米 UNSC枪弹 (空尖)。</MakeAmmo_127x40mmUNSC_HP.description>
+  <MakeAmmo_127x40mmUNSC_HP.jobString>正在制作12.7×40毫米 UNSC枪弹 (空尖)。</MakeAmmo_127x40mmUNSC_HP.jobString>
+  <MakeAmmo_127x40mmUNSC_HP.label>制作12.7×40毫米 UNSC枪弹 (空尖) ×500</MakeAmmo_127x40mmUNSC_HP.label>
+  <MakeAmmo_127x99mmUNSC_FMJ.description>制作200发12.7×99毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_127x99mmUNSC_FMJ.description>
+  <MakeAmmo_127x99mmUNSC_FMJ.jobString>正在制作12.7×99毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_127x99mmUNSC_FMJ.jobString>
+  <MakeAmmo_127x99mmUNSC_FMJ.label>制作12.7×99毫米 UNSC枪弹 (全金属被甲) ×200</MakeAmmo_127x99mmUNSC_FMJ.label>
+  <MakeAmmo_127x99mmUNSC_HE.description>制作200发12.7×99毫米 UNSC枪弹 (高爆)。</MakeAmmo_127x99mmUNSC_HE.description>
+  <MakeAmmo_127x99mmUNSC_HE.jobString>正在制作12.7×99毫米 UNSC枪弹 (高爆)。</MakeAmmo_127x99mmUNSC_HE.jobString>
+  <MakeAmmo_127x99mmUNSC_HE.label>制作12.7×99毫米 UNSC枪弹 (穿甲高爆) ×200</MakeAmmo_127x99mmUNSC_HE.label>
+  <MakeAmmo_127x99mmUNSC_Incendiary.description>制作200发12.7×99毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_127x99mmUNSC_Incendiary.description>
+  <MakeAmmo_127x99mmUNSC_Incendiary.jobString>正在制作12.7×99毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_127x99mmUNSC_Incendiary.jobString>
+  <MakeAmmo_127x99mmUNSC_Incendiary.label>制作12.7×99毫米 UNSC枪弹 (穿甲燃烧) ×200</MakeAmmo_127x99mmUNSC_Incendiary.label>
+  <MakeAmmo_127x99mmUNSC_Sabot.description>制作200发12.7×99毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_127x99mmUNSC_Sabot.description>
+  <MakeAmmo_127x99mmUNSC_Sabot.jobString>正在制作12.7×99毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_127x99mmUNSC_Sabot.jobString>
+  <MakeAmmo_127x99mmUNSC_Sabot.label>制作12.7×99毫米 UNSC枪弹 (脱壳穿甲) ×200</MakeAmmo_127x99mmUNSC_Sabot.label>
+  <MakeAmmo_145x114mmUNSC_FMJ.description>制作200发14.5×114毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_145x114mmUNSC_FMJ.description>
+  <MakeAmmo_145x114mmUNSC_FMJ.jobString>正在制作14.5×114毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_145x114mmUNSC_FMJ.jobString>
+  <MakeAmmo_145x114mmUNSC_FMJ.label>制作14.5×114毫米 UNSC枪弹 (全金属被甲) ×200</MakeAmmo_145x114mmUNSC_FMJ.label>
+  <MakeAmmo_145x114mmUNSC_HE.description>制作200发14.5×114毫米 UNSC枪弹 (高爆)。</MakeAmmo_145x114mmUNSC_HE.description>
+  <MakeAmmo_145x114mmUNSC_HE.jobString>正在制作14.5×114毫米 UNSC枪弹 (高爆)。</MakeAmmo_145x114mmUNSC_HE.jobString>
+  <MakeAmmo_145x114mmUNSC_HE.label>制作14.5×114毫米 UNSC枪弹 (高爆) ×200</MakeAmmo_145x114mmUNSC_HE.label>
+  <MakeAmmo_145x114mmUNSC_Incendiary.description>制作200发14.5×114毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_145x114mmUNSC_Incendiary.description>
+  <MakeAmmo_145x114mmUNSC_Incendiary.jobString>正在制作14.5×114毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_145x114mmUNSC_Incendiary.jobString>
+  <MakeAmmo_145x114mmUNSC_Incendiary.label>制作14.5×114毫米 UNSC枪弹 (穿甲燃烧) ×200</MakeAmmo_145x114mmUNSC_Incendiary.label>
+  <MakeAmmo_145x114mmUNSC_Sabot.description>制作200发14.5×114毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_145x114mmUNSC_Sabot.description>
+  <MakeAmmo_145x114mmUNSC_Sabot.jobString>正在制作14.5×114毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_145x114mmUNSC_Sabot.jobString>
+  <MakeAmmo_145x114mmUNSC_Sabot.label>制作14.5×114毫米 UNSC枪弹 (脱壳穿甲) ×200</MakeAmmo_145x114mmUNSC_Sabot.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.description>制作100发40×46毫米 UNSC榴弹 (电磁脉冲)。</MakeAmmo_40x46mmGrenadeUNSC_EMP.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.jobString>正在制作40×46毫米 UNSC榴弹 (电磁脉冲)。</MakeAmmo_40x46mmGrenadeUNSC_EMP.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_EMP.label>制作40×46毫米 UNSC榴弹 (电磁脉冲) ×100</MakeAmmo_40x46mmGrenadeUNSC_EMP.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.description>制作100发40×46毫米 UNSC榴弹 (高爆)。</MakeAmmo_40x46mmGrenadeUNSC_HE.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.jobString>正在制作40×46毫米 UNSC榴弹 (高爆)。</MakeAmmo_40x46mmGrenadeUNSC_HE.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_HE.label>制作40×46毫米 UNSC榴弹 (高爆) ×100</MakeAmmo_40x46mmGrenadeUNSC_HE.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.description>制作100发40×46毫米 UNSC榴弹 (双用途高爆)。</MakeAmmo_40x46mmGrenadeUNSC_HEDP.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.jobString>正在制作40×46毫米 UNSC榴弹 (双用途高爆)。</MakeAmmo_40x46mmGrenadeUNSC_HEDP.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_HEDP.label>制作40×46毫米 UNSC榴弹 (双用途高爆) ×100</MakeAmmo_40x46mmGrenadeUNSC_HEDP.label>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.description>制作100发40×46毫米 UNSC榴弹 (烟雾)。</MakeAmmo_40x46mmGrenadeUNSC_Smoke.description>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.jobString>正在制作40×46毫米 UNSC榴弹 (烟雾)。</MakeAmmo_40x46mmGrenadeUNSC_Smoke.jobString>
+  <MakeAmmo_40x46mmGrenadeUNSC_Smoke.label>制作40×46毫米 UNSC榴弹 (烟雾) ×100</MakeAmmo_40x46mmGrenadeUNSC_Smoke.label>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.description>制作500发5×23毫米 无壳 UNSC枪弹 (穿甲)。</MakeAmmo_5x23mmCaselessUNSC_AP.description>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.jobString>正在制作5×23毫米 无壳 UNSC枪弹 (穿甲)。</MakeAmmo_5x23mmCaselessUNSC_AP.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_AP.label>制作5×23毫米 无壳 UNSC枪弹 (穿甲) ×500</MakeAmmo_5x23mmCaselessUNSC_AP.label>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.description>制作500发5×23毫米 无壳 UNSC枪弹 (全金属被甲)。</MakeAmmo_5x23mmCaselessUNSC_FMJ.description>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.jobString>正在制作5×23毫米 无壳 UNSC枪弹 (全金属被甲)。</MakeAmmo_5x23mmCaselessUNSC_FMJ.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_FMJ.label>制作5×23毫米 无壳 UNSC枪弹 (全金属被甲) ×500</MakeAmmo_5x23mmCaselessUNSC_FMJ.label>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.description>制作500发5×23毫米 无壳 UNSC枪弹 (高爆)。</MakeAmmo_5x23mmCaselessUNSC_HE.description>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.jobString>正在制作5×23毫米 无壳 UNSC枪弹 (高爆)。</MakeAmmo_5x23mmCaselessUNSC_HE.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_HE.label>制作5×23毫米 无壳 UNSC枪弹 (高爆) ×500</MakeAmmo_5x23mmCaselessUNSC_HE.label>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.description>制作500发5×23毫米 无壳 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_5x23mmCaselessUNSC_Incendiary.description>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.jobString>正在制作5×23毫米 无壳 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_5x23mmCaselessUNSC_Incendiary.jobString>
+  <MakeAmmo_5x23mmCaselessUNSC_Incendiary.label>制作5×23毫米 无壳 UNSC枪弹 (穿甲燃烧) ×500</MakeAmmo_5x23mmCaselessUNSC_Incendiary.label>
+  <MakeAmmo_65x48mmUNSC_AP.description>制作500发6.5×48毫米 UNSC枪弹 (穿甲)。</MakeAmmo_65x48mmUNSC_AP.description>
+  <MakeAmmo_65x48mmUNSC_AP.jobString>正在制作6.5×48毫米 UNSC枪弹 (穿甲)。</MakeAmmo_65x48mmUNSC_AP.jobString>
+  <MakeAmmo_65x48mmUNSC_AP.label>制作6.5×48毫米 UNSC枪弹 (穿甲) ×500</MakeAmmo_65x48mmUNSC_AP.label>
+  <MakeAmmo_65x48mmUNSC_FMJ.description>制作500发6.5×48毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_65x48mmUNSC_FMJ.description>
+  <MakeAmmo_65x48mmUNSC_FMJ.jobString>正在制作6.5×48毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_65x48mmUNSC_FMJ.jobString>
+  <MakeAmmo_65x48mmUNSC_FMJ.label>制作6.5×48毫米 UNSC枪弹 (全金属被甲) ×500</MakeAmmo_65x48mmUNSC_FMJ.label>
+  <MakeAmmo_65x48mmUNSC_HE.description>制作500发6.5×48毫米 UNSC枪弹 (高爆)。</MakeAmmo_65x48mmUNSC_HE.description>
+  <MakeAmmo_65x48mmUNSC_HE.jobString>正在制作6.5×48毫米 UNSC枪弹 (高爆)。</MakeAmmo_65x48mmUNSC_HE.jobString>
+  <MakeAmmo_65x48mmUNSC_HE.label>制作6.5×48毫米 UNSC枪弹 (高爆) ×500</MakeAmmo_65x48mmUNSC_HE.label>
+  <MakeAmmo_65x48mmUNSC_Incendiary.description>制作500发6.5×48毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_65x48mmUNSC_Incendiary.description>
+  <MakeAmmo_65x48mmUNSC_Incendiary.jobString>正在制作6.5×48毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_65x48mmUNSC_Incendiary.jobString>
+  <MakeAmmo_65x48mmUNSC_Incendiary.label>制作6.5×48毫米 UNSC枪弹 (穿甲燃烧) ×500</MakeAmmo_65x48mmUNSC_Incendiary.label>
+  <MakeAmmo_65x48mmUNSC_Sabot.description>制作500发6.5×48毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_65x48mmUNSC_Sabot.description>
+  <MakeAmmo_65x48mmUNSC_Sabot.jobString>正在制作6.5×48毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_65x48mmUNSC_Sabot.jobString>
+  <MakeAmmo_65x48mmUNSC_Sabot.label>制作6.5×48毫米 UNSC枪弹 (脱壳穿甲) ×500</MakeAmmo_65x48mmUNSC_Sabot.label>
+  <MakeAmmo_762x51mmUNSC_AP.description>制作500发7.62×51毫米 UNSC枪弹 (穿甲)。</MakeAmmo_762x51mmUNSC_AP.description>
+  <MakeAmmo_762x51mmUNSC_AP.jobString>正在制作7.62×51毫米 UNSC枪弹 (穿甲)。</MakeAmmo_762x51mmUNSC_AP.jobString>
+  <MakeAmmo_762x51mmUNSC_AP.label>制作7.62×51毫米 UNSC枪弹 (穿甲) ×500</MakeAmmo_762x51mmUNSC_AP.label>
+  <MakeAmmo_762x51mmUNSC_FMJ.description>制作500发7.62×51毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_762x51mmUNSC_FMJ.description>
+  <MakeAmmo_762x51mmUNSC_FMJ.jobString>正在制作7.62×51毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_762x51mmUNSC_FMJ.jobString>
+  <MakeAmmo_762x51mmUNSC_FMJ.label>制作7.62×51毫米 UNSC枪弹 (全金属被甲) ×500</MakeAmmo_762x51mmUNSC_FMJ.label>
+  <MakeAmmo_762x51mmUNSC_HE.description>制作500发7.62×51毫米 UNSC枪弹 (高爆)。</MakeAmmo_762x51mmUNSC_HE.description>
+  <MakeAmmo_762x51mmUNSC_HE.jobString>正在制作7.62×51毫米 UNSC枪弹 (高爆)。</MakeAmmo_762x51mmUNSC_HE.jobString>
+  <MakeAmmo_762x51mmUNSC_HE.label>制作7.62×51毫米 UNSC枪弹 (高爆) ×500</MakeAmmo_762x51mmUNSC_HE.label>
+  <MakeAmmo_762x51mmUNSC_Incendiary.description>制作500发7.62×51毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_762x51mmUNSC_Incendiary.description>
+  <MakeAmmo_762x51mmUNSC_Incendiary.jobString>正在制作7.62×51毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_762x51mmUNSC_Incendiary.jobString>
+  <MakeAmmo_762x51mmUNSC_Incendiary.label>制作7.62×51毫米 UNSC枪弹 (穿甲燃烧) ×500</MakeAmmo_762x51mmUNSC_Incendiary.label>
+  <MakeAmmo_762x51mmUNSC_Sabot.description>制作500发7.62×51毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_762x51mmUNSC_Sabot.description>
+  <MakeAmmo_762x51mmUNSC_Sabot.jobString>正在制作7.62×51毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_762x51mmUNSC_Sabot.jobString>
+  <MakeAmmo_762x51mmUNSC_Sabot.label>制作7.62×51毫米 UNSC枪弹 (脱壳穿甲) ×500</MakeAmmo_762x51mmUNSC_Sabot.label>
+  <MakeAmmo_8GaugeUNSC_Buck.description>制作200发8 gauge UNSC霰弹 (鹿弹)。</MakeAmmo_8GaugeUNSC_Buck.description>
+  <MakeAmmo_8GaugeUNSC_Buck.jobString>正在制作gauge UNSC霰弹 (鹿弹)。</MakeAmmo_8GaugeUNSC_Buck.jobString>
+  <MakeAmmo_8GaugeUNSC_Buck.label>制作gauge UNSC霰弹 (鹿弹) ×200</MakeAmmo_8GaugeUNSC_Buck.label>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.description>制作200发8 gauge UNSC霰弹 (电磁脉冲)。</MakeAmmo_8GaugeUNSC_ElectroSlug.description>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.jobString>正在制作gauge UNSC霰弹 (电磁脉冲)。</MakeAmmo_8GaugeUNSC_ElectroSlug.jobString>
+  <MakeAmmo_8GaugeUNSC_ElectroSlug.label>制作gauge UNSC霰弹 (电磁脉冲) ×200</MakeAmmo_8GaugeUNSC_ElectroSlug.label>
+  <MakeAmmo_8GaugeUNSC_Flechette.description>制作200发8 gauge UNSC霰弹 (箭形弹)。</MakeAmmo_8GaugeUNSC_Flechette.description>
+  <MakeAmmo_8GaugeUNSC_Flechette.jobString>正在制作gauge UNSC霰弹 (箭形弹)。</MakeAmmo_8GaugeUNSC_Flechette.jobString>
+  <MakeAmmo_8GaugeUNSC_Flechette.label>制作gauge UNSC霰弹 (箭形弹) ×200</MakeAmmo_8GaugeUNSC_Flechette.label>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.description>制作200发8 gauge UNSC霰弹 (钷)。</MakeAmmo_8GaugeUNSC_PrometheumBuck.description>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.jobString>正在制作gauge UNSC霰弹 (钷)。</MakeAmmo_8GaugeUNSC_PrometheumBuck.jobString>
+  <MakeAmmo_8GaugeUNSC_PrometheumBuck.label>制作gauge UNSC霰弹 (钷) ×200</MakeAmmo_8GaugeUNSC_PrometheumBuck.label>
+  <MakeAmmo_8GaugeUNSC_Slug.description>制作200发8 gauge UNSC霰弹 (独头弹)。</MakeAmmo_8GaugeUNSC_Slug.description>
+  <MakeAmmo_8GaugeUNSC_Slug.jobString>正在制作gauge UNSC霰弹 (独头弹)。</MakeAmmo_8GaugeUNSC_Slug.jobString>
+  <MakeAmmo_8GaugeUNSC_Slug.label>制作gauge UNSC霰弹 (独头弹) ×200</MakeAmmo_8GaugeUNSC_Slug.label>
+  <MakeAmmo_95x40mmUNSC_AP.description>制作500发9.5×40毫米 UNSC枪弹 (穿甲)。</MakeAmmo_95x40mmUNSC_AP.description>
+  <MakeAmmo_95x40mmUNSC_AP.jobString>正在制作9.5×40毫米 UNSC枪弹 (穿甲)。</MakeAmmo_95x40mmUNSC_AP.jobString>
+  <MakeAmmo_95x40mmUNSC_AP.label>制作9.5×40毫米 UNSC枪弹 (穿甲) ×500</MakeAmmo_95x40mmUNSC_AP.label>
+  <MakeAmmo_95x40mmUNSC_FMJ.description>制作500发9.5×40毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_95x40mmUNSC_FMJ.description>
+  <MakeAmmo_95x40mmUNSC_FMJ.jobString>正在制作9.5×40毫米 UNSC枪弹 (全金属被甲)。</MakeAmmo_95x40mmUNSC_FMJ.jobString>
+  <MakeAmmo_95x40mmUNSC_FMJ.label>制作9.5×40毫米 UNSC枪弹 (全金属被甲) ×500</MakeAmmo_95x40mmUNSC_FMJ.label>
+  <MakeAmmo_95x40mmUNSC_Incendiary.description>制作500发9.5×40毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_95x40mmUNSC_Incendiary.description>
+  <MakeAmmo_95x40mmUNSC_Incendiary.jobString>正在制作9.5×40毫米 UNSC枪弹 (穿甲燃烧)。</MakeAmmo_95x40mmUNSC_Incendiary.jobString>
+  <MakeAmmo_95x40mmUNSC_Incendiary.label>制作9.5×40毫米 UNSC枪弹 (穿甲燃烧) ×500</MakeAmmo_95x40mmUNSC_Incendiary.label>
+  <MakeAmmo_95x40mmUNSC_Sabot.description>制作500发9.5×40毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_95x40mmUNSC_Sabot.description>
+  <MakeAmmo_95x40mmUNSC_Sabot.jobString>正在制作9.5×40毫米 UNSC枪弹 (脱壳穿甲)。</MakeAmmo_95x40mmUNSC_Sabot.jobString>
+  <MakeAmmo_95x40mmUNSC_Sabot.label>制作9.5×40毫米 UNSC枪弹 (脱壳穿甲) ×500</MakeAmmo_95x40mmUNSC_Sabot.label>
+  <MakeAmmo_M41RocketUNSC_HE.description>制作5发M41 UNSC火箭弹 (高爆)。</MakeAmmo_M41RocketUNSC_HE.description>
+  <MakeAmmo_M41RocketUNSC_HE.jobString>正在制作M41 UNSC火箭弹 (高爆)。</MakeAmmo_M41RocketUNSC_HE.jobString>
+  <MakeAmmo_M41RocketUNSC_HE.label>制作M41 UNSC火箭弹 (高爆) ×5</MakeAmmo_M41RocketUNSC_HE.label>
+  <MakeAmmo_M41RocketUNSC_HEAT.description>制作5发M41 UNSC火箭弹 (破甲)。</MakeAmmo_M41RocketUNSC_HEAT.description>
+  <MakeAmmo_M41RocketUNSC_HEAT.jobString>正在制作M41 UNSC火箭弹 (破甲)。</MakeAmmo_M41RocketUNSC_HEAT.jobString>
+  <MakeAmmo_M41RocketUNSC_HEAT.label>制作M41 UNSC火箭弹 (破甲) ×5</MakeAmmo_M41RocketUNSC_HEAT.label>
+</LanguageData>

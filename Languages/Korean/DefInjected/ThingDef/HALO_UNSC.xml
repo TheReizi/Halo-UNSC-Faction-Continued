@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Assembler.description>UNSC의 기계, 무기, 탄약 및 기타 장비와 부품을 조립하는 작업대입니다.</HALO_UNSC_Assembler.description>
+  <HALO_UNSC_Assembler.label>UNSC 조립 작업대</HALO_UNSC_Assembler.label>
+  <HALO_UNSC_BR55_BR.description>미스리아 조병창의 전투소총입니다. 2배율 조준경과 36발 탄창을 갖추고 9.5×40mm 탄약을 3점사로 발사합니다. 작고 장거리 위력이 뛰어나 코버넌트 전쟁 초기에 대부분의 군종에서 지정사수소총을 대체했습니다.</HALO_UNSC_BR55_BR.description>
+  <HALO_UNSC_BR55_BR.label>BR55 전투소총</HALO_UNSC_BR55_BR.label>
+  <HALO_UNSC_BiofoamCanister.description>UNSC 병사들이 휴대하는 응급처치용 바이오폼입니다. 상처에 주입하면 부풀어 굳으면서 출혈을 거의 멈추고, 통증을 줄이며 조직 재생을 돕습니다.\n\n약 두 시간 뒤에는 분해되므로 중상은 여전히 의사의 치료가 필요합니다.</HALO_UNSC_BiofoamCanister.description>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>{0} 주입</HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>{0} 주입 중.</HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>
+  <HALO_UNSC_BiofoamCanister.label>바이오폼 용기</HALO_UNSC_BiofoamCanister.label>
+  <HALO_UNSC_Bullet_AIE486H.label>AIE-486H 탄환</HALO_UNSC_Bullet_AIE486H.label>
+  <HALO_UNSC_Bullet_BR55_BR.label>BR55 탄환</HALO_UNSC_Bullet_BR55_BR.label>
+  <HALO_UNSC_Bullet_M319_GL.label>M319 폭발</HALO_UNSC_Bullet_M319_GL.label>
+  <HALO_UNSC_Bullet_M392_DMR.label>M392 탄환</HALO_UNSC_Bullet_M392_DMR.label>
+  <HALO_UNSC_Bullet_M41_RL.label>M41 SPNKR 폭발</HALO_UNSC_Bullet_M41_RL.label>
+  <HALO_UNSC_Bullet_M46Vulcan.label>M46 Vulcan 탄환</HALO_UNSC_Bullet_M46Vulcan.label>
+  <HALO_UNSC_Bullet_M6G_Pistol.label>M6G 탄환</HALO_UNSC_Bullet_M6G_Pistol.label>
+  <HALO_UNSC_Bullet_M739_LMG.label>M739 SAW 탄환</HALO_UNSC_Bullet_M739_LMG.label>
+  <HALO_UNSC_Bullet_M7_SMG.label>M7 탄환</HALO_UNSC_Bullet_M7_SMG.label>
+  <HALO_UNSC_Bullet_M90_Shotgun.label>M90 CAWS 폭발</HALO_UNSC_Bullet_M90_Shotgun.label>
+  <HALO_UNSC_Bullet_MA37_AR.label>MA37 탄환</HALO_UNSC_Bullet_MA37_AR.label>
+  <HALO_UNSC_Bullet_MA5B_AR.label>MA5B 탄환</HALO_UNSC_Bullet_MA5B_AR.label>
+  <HALO_UNSC_Bullet_MK50_Pistol.label>MK50 Sidekick 탄환</HALO_UNSC_Bullet_MK50_Pistol.label>
+  <HALO_UNSC_Bullet_SRS99_AM.label>SRS99 탄환</HALO_UNSC_Bullet_SRS99_AM.label>
+  <HALO_UNSC_Bullet_VK78_DMR.label>VK78 Commando 탄환</HALO_UNSC_Bullet_VK78_DMR.label>
+  <HALO_UNSC_M319_GL.description>수십 년간 육군 보병이 애용한 미스리아 조병창의 중절식 단발 40mm 유탄 발사기입니다. 모든 표준 40mm 유탄을 사용합니다. 코버넌트 전쟁에서는 고폭탄과 차량 및 보호막을 무력화하는 EMP탄이 가장 많이 쓰였습니다.</HALO_UNSC_M319_GL.description>
+  <HALO_UNSC_M319_GL.label>M319 유탄 발사기</HALO_UNSC_M319_GL.label>
+  <HALO_UNSC_M392_DMR.description>UNSC 육군의 제식 지정사수소총으로 50년 넘게 쓰인 미스리아 조병창의 반자동 불펍 소총입니다. 3배율 스마트 링크 조준경과 7.62×51mm 철갑탄 15발 탄창을 사용합니다. 타 군종이 BR55로 교체하는 동안에도 육군은 반란과 코버넌트 전쟁 내내 거의 그대로 사용했습니다.</HALO_UNSC_M392_DMR.description>
+  <HALO_UNSC_M392_DMR.label>M392 지정사수소총</HALO_UNSC_M392_DMR.label>
+  <HALO_UNSC_M41_RL.description>UNSC에서 가장 널리 쓰이는 미스리아 조병창의 2연장 견착식 로켓 발사기 SPNKr입니다. 재장전 전까지 102mm 로켓 두 발을 발사해 장갑차를 파괴하거나 보병을 흩어 놓습니다.</HALO_UNSC_M41_RL.description>
+  <HALO_UNSC_M41_RL.label>M41 SPNKR 로켓 발사기</HALO_UNSC_M41_RL.label>
+  <HALO_UNSC_M6G_Pistol.description>미스리아 조병창의 M6 계열 반자동 매그넘으로 UNSC의 제식 권총입니다. 12.7×40mm 8발 탄창과 2배율 스마트 링크 조준경을 갖췄습니다. 코버넌트 전쟁 당시 육군은 M6G를, 해병대는 거의 동일한 M6G2를 사용했습니다.</HALO_UNSC_M6G_Pistol.description>
+  <HALO_UNSC_M6G_Pistol.label>M6G 권총</HALO_UNSC_M6G_Pistol.label>
+  <HALO_UNSC_M739_LMG.description>미스리아 조병창의 UNSC 분대지원용 경기관총입니다. 72발 드럼 탄창에 돌격소총과 같은 7.62×51mm 탄약을 장전하며 지속 사격으로 적을 제압합니다.</HALO_UNSC_M739_LMG.description>
+  <HALO_UNSC_M739_LMG.label>M739 SAW 경기관총</HALO_UNSC_M739_LMG.label>
+  <HALO_UNSC_M7S_SMG.description>소음기와 총열 하단 손전등, 레이저를 장착한 특수작전용 M7입니다. 스마트 링크 조준경이 헬멧 화면에 조준점을 표시합니다. 5×23mm 무탄피탄 60발을 장전합니다.</HALO_UNSC_M7S_SMG.description>
+  <HALO_UNSC_M7S_SMG.label>M7S 기관단총</HALO_UNSC_M7S_SMG.label>
+  <HALO_UNSC_M7_SMG.description>미스리아 조병창의 소형 전자동 기관단총입니다. 5×23mm 무탄피탄 60발을 장전합니다. 차량 승무원의 비상용 무기로 출발했지만 반란 당시 함선 돌입과 시가전에서 양측 모두에게 인기를 얻었습니다. 코버넌트 전쟁이 끝난 뒤 M20으로 대체되었습니다.</HALO_UNSC_M7_SMG.description>
+  <HALO_UNSC_M7_SMG.label>M7 기관단총</HALO_UNSC_M7_SMG.label>
+  <HALO_UNSC_M90_Shotgun.description>웨폰 시스템 테크놀로지의 펌프식 산탄총으로 8게이지 매그넘 산탄을 사용합니다. 일반 UNSC 산탄총의 두 배인 12발을 장전할 수 있어 수십 년간 해병대의 함선 돌입 작전에서 애용되었습니다.</HALO_UNSC_M90_Shotgun.description>
+  <HALO_UNSC_M90_Shotgun.label>M90 CAWS 산탄총</HALO_UNSC_M90_Shotgun.label>
+  <HALO_UNSC_M9Frag.description>UNSC 전군에서 사용하는 M9 고폭 수류탄입니다. 폭발하면 금속 외피가 파편으로 흩어져 대부분의 보병 방어구를 관통합니다.</HALO_UNSC_M9Frag.description>
+  <HALO_UNSC_M9Frag.label>M9 파편 수류탄</HALO_UNSC_M9Frag.label>
+  <HALO_UNSC_MA37_AR.description>미스리아 조병창이 제작한 UNSC 육군의 제식 돌격소총입니다. 32발 탄창에서 7.62×51mm 철갑탄을 전자동으로 발사합니다. 해병대가 MA5로 교체한 뒤에도 육군은 MA37을 유지해 리치 방어전에서 주력으로 사용했습니다.</HALO_UNSC_MA37_AR.description>
+  <HALO_UNSC_MA37_AR.label>MA37 돌격소총</HALO_UNSC_MA37_AR.label>
+  <HALO_UNSC_MA5B_AR.description>미스리아 조병창의 초기형 소형 MA5 돌격소총입니다. 60발 탄창에서 7.62×51mm 철갑탄을 전자동으로 발사합니다. 후기형보다 정확도는 낮지만 작고 장탄수가 많아 반란과 코버넌트 전쟁에서 함선 방어와 돌입 작전의 주력이었습니다.</HALO_UNSC_MA5B_AR.description>
+  <HALO_UNSC_MA5B_AR.label>MA5B 돌격소총</HALO_UNSC_MA5B_AR.label>
+  <HALO_UNSC_MK50_Pistol.description>에머슨 전술 시스템이 제작한 소형 반자동 권총입니다. 탄창에 10mm 탄약 12발이 들어갑니다. M6 매그넘보다 위력은 약하지만 근거리에서 빠르고 정확해 전후 스파르탄과 특수부대에 널리 보급되었습니다.</HALO_UNSC_MK50_Pistol.description>
+  <HALO_UNSC_MK50_Pistol.label>MK50 Sidekick 권총</HALO_UNSC_MK50_Pistol.label>
+  <HALO_UNSC_MarineArmor.description>몸통과 어깨, 정강이에 방탄판을 덧댄 UNSC 해병대 전투복입니다. 일반 탄환을 잘 막아내지만 플라스마 무기에는 금방 뚫립니다.</HALO_UNSC_MarineArmor.description>
+  <HALO_UNSC_MarineArmor.label>해병대 방어구</HALO_UNSC_MarineArmor.label>
+  <HALO_UNSC_MarineHelmet_Advanced.description>해병대 전투복에는 방어구와 같은 색으로 도색한 제식 CH252 헬멧이 지급됩니다. 전술 홀로그램 접안경, 기록 장치, 붐 마이크, 편광 고글, 손전등 또는 야간투시 장비를 달 수 있습니다. 기후에 따라 발라클라바를 쓰며, 위험한 환경에서는 S90 같은 방독면을 착용합니다.</HALO_UNSC_MarineHelmet_Advanced.description>
+  <HALO_UNSC_MarineHelmet_Advanced.label>UNSC 해병대 개량형 헬멧</HALO_UNSC_MarineHelmet_Advanced.label>
+  <HALO_UNSC_MarineHelmet_Marksman.description>해병대 전투복에는 방어구와 같은 색으로 도색한 제식 CH252 헬멧이 지급됩니다. 전술 홀로그램 접안경, 기록 장치, 붐 마이크, 편광 고글, 손전등 또는 야간투시 장비를 달 수 있습니다. 기후에 따라 발라클라바를 쓰며, 위험한 환경에서는 S90 같은 방독면을 착용합니다.</HALO_UNSC_MarineHelmet_Marksman.description>
+  <HALO_UNSC_MarineHelmet_Marksman.label>UNSC 해병대 지정사수 헬멧</HALO_UNSC_MarineHelmet_Marksman.label>
+  <HALO_UNSC_MarineHelmet_Regular.description>방어구와 같은 색으로 도색한 UNSC 해병대의 표준 전투 헬멧입니다. 전술 접안경, 카메라, 무전기 마이크, 손전등이나 야간 투시경을 장착할 수 있습니다.</HALO_UNSC_MarineHelmet_Regular.description>
+  <HALO_UNSC_MarineHelmet_Regular.label>UNSC 해병대 헬멧</HALO_UNSC_MarineHelmet_Regular.label>
+  <HALO_UNSC_MarineHelmet_Reinforced.description>해병대 전투복에는 방어구와 같은 색으로 도색한 제식 CH252 헬멧이 지급됩니다. 전술 홀로그램 접안경, 기록 장치, 붐 마이크, 편광 고글, 손전등 또는 야간투시 장비를 달 수 있습니다. 기후에 따라 발라클라바를 쓰며, 위험한 환경에서는 S90 같은 방독면을 착용합니다.</HALO_UNSC_MarineHelmet_Reinforced.description>
+  <HALO_UNSC_MarineHelmet_Reinforced.label>UNSC 해병대 강화 헬멧</HALO_UNSC_MarineHelmet_Reinforced.label>
+  <HALO_UNSC_MjolnirArmor.description>해군 정보국 소재 연구팀이 스파르탄 II 계획과 함께 개발한 묠니르 동력 전투복입니다. 소형 핵융합로가 무게 0.5톤의 복합 장갑을 구동하며, 신체 강화를 거친 스파르탄만 안전하게 착용할 수 있습니다. 밀폐 구조가 진공, 독성 물질과 방사선을 막아 줍니다. 동력 내피 덕분에 2톤을 들어 올리고 일반 병사보다 훨씬 빠르게 반응할 수 있습니다. 후기형에는 노획한 코버넌트 기술로 만든 에너지 보호막이 추가되었습니다.</HALO_UNSC_MjolnirArmor.description>
+  <HALO_UNSC_MjolnirArmor.label>묠니르 전투복</HALO_UNSC_MjolnirArmor.label>
+  <HALO_UNSC_MjolnirHelmet.description>묠니르 전투복의 밀폐형 헬멧입니다. 진공과 유독 가스, 방사선으로부터 착용자를 보호하고 전투복 컴퓨터와 UNSC 전투망에 연결합니다.</HALO_UNSC_MjolnirHelmet.description>
+  <HALO_UNSC_MjolnirHelmet.label>묠니르 헬멧</HALO_UNSC_MjolnirHelmet.label>
+  <HALO_UNSC_ODSTArmor.description>궤도 강하용으로 설계된 ODST 방어구입니다. 밀폐 구조로 잠시 진공을 견디며 체온을 유지합니다. 탄환과 대기권 진입열, 코버넌트 에너지 무기로부터 착용자를 보호합니다.</HALO_UNSC_ODSTArmor.description>
+  <HALO_UNSC_ODSTArmor.label>ODST 방어구</HALO_UNSC_ODSTArmor.label>
+  <HALO_UNSC_ODSTHelmet.description>충격 흡수재와 방열 코팅을 갖춘 티타늄제 ODST 밀폐 헬멧입니다. 15분 분량의 공기를 저장하며, 편광 바이저로 얼굴을 가릴 수 있습니다.</HALO_UNSC_ODSTHelmet.description>
+  <HALO_UNSC_ODSTHelmet.label>ODST 헬멧</HALO_UNSC_ODSTHelmet.label>
+  <HALO_UNSC_Proj_M9Frag.label>M9 파편 수류탄</HALO_UNSC_Proj_M9Frag.label>
+  <HALO_UNSC_ResearchTerminal.description>근처 연구 작업대에 연결해 연구 속도를 높이고 고급 연구와 UNSC 기술을 해금합니다.</HALO_UNSC_ResearchTerminal.description>
+  <HALO_UNSC_ResearchTerminal.label>UNSC 연구 단말기</HALO_UNSC_ResearchTerminal.label>
+  <HALO_UNSC_SRS99_AM.description>2521년부터 UNSC의 제식 저격소총으로 쓰인 미스리아 조병창의 반자동 대물소총입니다. 14.5×114mm 철갑탄 4발 탄창과 최대 10배율 오라클 조준경을 사용합니다. 한 발로 에너지 보호막과 중장갑을 뚫고 먼 거리에서 차량을 무력화할 수 있습니다.</HALO_UNSC_SRS99_AM.description>
+  <HALO_UNSC_SRS99_AM.label>SRS99 저격소총</HALO_UNSC_SRS99_AM.label>
+  <HALO_UNSC_TurretGun_AIE486H.description>삼각대에 장착하는 세 총열의 중기관총으로, 7.62×51mm 탄약을 탄띠로 공급합니다. 해병들은 살상력뿐만 아니라 적에게 공포를 주는 굉음도 높이 평가합니다.</HALO_UNSC_TurretGun_AIE486H.description>
+  <HALO_UNSC_TurretGun_AIE486H.label>AIE-486H 기관총</HALO_UNSC_TurretGun_AIE486H.label>
+  <HALO_UNSC_TurretGun_M46Vulcan.description>벌컨은 12.7×99mm 탄띠를 쓰는 전동식 다총열 경대공포입니다. 원래 변경 전초기지 방어용으로 개발되었지만 워트호그에 장착되면서 유명해졌습니다. M46은 UNSC에서 가장 널리 쓰이는 모델입니다.</HALO_UNSC_TurretGun_M46Vulcan.description>
+  <HALO_UNSC_TurretGun_M46Vulcan.label>M46 Vulcan 기관총</HALO_UNSC_TurretGun_M46Vulcan.label>
+  <HALO_UNSC_Turret_AIE486H.description>삼각대에 장착하는 세 총열의 중기관총으로, 7.62×51mm 탄약을 탄띠로 공급합니다. 해병들은 살상력뿐만 아니라 적에게 공포를 주는 굉음도 높이 평가합니다.</HALO_UNSC_Turret_AIE486H.description>
+  <HALO_UNSC_Turret_AIE486H.label>AIE486H</HALO_UNSC_Turret_AIE486H.label>
+  <HALO_UNSC_Turret_M46Vulcan.description>벌컨은 12.7×99mm 탄띠를 쓰는 전동식 다총열 경대공포입니다. 원래 변경 전초기지 방어용으로 개발되었지만 워트호그에 장착되면서 유명해졌습니다. M46은 UNSC에서 가장 널리 쓰이는 모델입니다.</HALO_UNSC_Turret_M46Vulcan.description>
+  <HALO_UNSC_Turret_M46Vulcan.label>M46 Vulcan</HALO_UNSC_Turret_M46Vulcan.label>
+  <HALO_UNSC_VK78_DMR.description>변경 식민지군의 주력으로 오래 사용된 바카라사의 자동소총입니다. 6.5×48mm 20발 탄창과 2배율 조준경을 갖추었습니다. 해병대 신형은 조준 시 단발로 바뀝니다. 대다수 UNSC 소총과 달리 불펍 방식이 아닙니다.</HALO_UNSC_VK78_DMR.description>
+  <HALO_UNSC_VK78_DMR.label>VK78 Commando 소총</HALO_UNSC_VK78_DMR.label>
+</LanguageData>

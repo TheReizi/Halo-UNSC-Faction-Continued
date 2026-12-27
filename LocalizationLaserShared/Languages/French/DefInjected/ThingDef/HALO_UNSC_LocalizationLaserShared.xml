@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_SpartanLaser.description>Le fusil non linéaire Grindell/Galiléen M6 doit son surnom de laser Spartan aux soldats qui l’ont rendu célèbre. Ce laser à solide se tire à l’épaule. En une microseconde, son impulsion traverse le blindage des véhicules et l’acier trempé. Sa lunette à grossissement ×3 assure sa précision à très longue portée.</HALO_UNSC_SpartanLaser.description>
+  <HALO_UNSC_SpartanLaser.label>Laser Spartan M6</HALO_UNSC_SpartanLaser.label>
+  <HALO_UNSC_SpartanLaser.tools.0.label>canon</HALO_UNSC_SpartanLaser.tools.0.label>
+</LanguageData>

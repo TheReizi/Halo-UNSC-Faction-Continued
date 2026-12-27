@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Faction.description>Космическое командование Объединённых Наций отвечает за вооружённые силы, исследования космоса и науку Объединённого правительства Земли. ККОН возглавляло человечество в войне с Ковенантом.</HALO_UNSC_Faction.description>
+  <HALO_UNSC_Faction.label>Космическое командование Объединённых Наций</HALO_UNSC_Faction.label>
+  <HALO_UNSC_Faction.leaderTitle>Председатель штаба</HALO_UNSC_Faction.leaderTitle>
+  <HALO_UNSC_Faction.pawnSingular>морпех</HALO_UNSC_Faction.pawnSingular>
+  <HALO_UNSC_Faction.pawnsPlural>морпехи</HALO_UNSC_Faction.pawnsPlural>
+  <HALO_UNSC_Insurgents_Faction.description>Повстанцы добиваются независимости своих колоний от Объединённого правительства Земли и его вооружённых сил, ККОН. Их война началась задолго до появления Ковенанта. В ход идёт любое оружие, которое удаётся купить, украсть или собрать.</HALO_UNSC_Insurgents_Faction.description>
+  <HALO_UNSC_Insurgents_Faction.label>Повстанцы</HALO_UNSC_Insurgents_Faction.label>
+  <HALO_UNSC_Insurgents_Faction.leaderTitle>Лидер повстанцев</HALO_UNSC_Insurgents_Faction.leaderTitle>
+  <HALO_UNSC_Insurgents_Faction.pawnSingular>повстанец</HALO_UNSC_Insurgents_Faction.pawnSingular>
+  <HALO_UNSC_Insurgents_Faction.pawnsPlural>повстанцы</HALO_UNSC_Insurgents_Faction.pawnsPlural>
+  <HALO_UNSC_PlayerColony.description>Горстка бойцов УВОД ККОН, отрезанных от своих после высадки. Теперь им приходится рассчитывать только на себя.</HALO_UNSC_PlayerColony.description>
+  <HALO_UNSC_PlayerColony.label>Отряд УВОД</HALO_UNSC_PlayerColony.label>
+  <HALO_UNSC_PlayerColony.pawnSingular>колонист</HALO_UNSC_PlayerColony.pawnSingular>
+  <HALO_UNSC_PlayerColony.pawnsPlural>колонисты</HALO_UNSC_PlayerColony.pawnsPlural>
+</LanguageData>

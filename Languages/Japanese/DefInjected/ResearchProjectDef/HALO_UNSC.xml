@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_Research_UNSC_AdvancedFirearms.description>UNSCの高性能火器を製造できるようになる。</HALO_Research_UNSC_AdvancedFirearms.description>
+  <HALO_Research_UNSC_AdvancedFirearms.label>UNSCの高性能火器</HALO_Research_UNSC_AdvancedFirearms.label>
+  <HALO_Research_UNSC_BasicFirearms.description>UNSCの基本火器を製造できるようになる。</HALO_Research_UNSC_BasicFirearms.description>
+  <HALO_Research_UNSC_BasicFirearms.label>UNSCの基本火器</HALO_Research_UNSC_BasicFirearms.label>
+  <HALO_Research_UNSC_Emplacements.description>UNSCの基本的な有人固定火器を建設できるようになる。</HALO_Research_UNSC_Emplacements.description>
+  <HALO_Research_UNSC_Emplacements.label>UNSCの固定火器</HALO_Research_UNSC_Emplacements.label>
+  <HALO_Research_UNSC_HeavyFirearms.description>UNSCの大口径火器、重火器、爆発兵器を製造できるようになる。</HALO_Research_UNSC_HeavyFirearms.description>
+  <HALO_Research_UNSC_HeavyFirearms.label>UNSCの重火器</HALO_Research_UNSC_HeavyFirearms.label>
+  <HALO_Research_UNSC_MarineArmor.description>UNSCの基本装備である海兵隊アーマーの製造方法を学びます。</HALO_Research_UNSC_MarineArmor.description>
+  <HALO_Research_UNSC_MarineArmor.label>UNSC海兵隊アーマー</HALO_Research_UNSC_MarineArmor.label>
+  <HALO_Research_UNSC_MjolnirArmor.description>超人兵士スパルタンのために開発されたUNSC最強の強化装甲、ミョルニル・アーマーの製造方法を学びます。</HALO_Research_UNSC_MjolnirArmor.description>
+  <HALO_Research_UNSC_MjolnirArmor.label>UNSCのミョルニル・アーマー</HALO_Research_UNSC_MjolnirArmor.label>
+  <HALO_Research_UNSC_ODSTArmor.description>UNSC軌道降下強襲兵が使う密閉式ODSTアーマーの製造方法を学びます。</HALO_Research_UNSC_ODSTArmor.description>
+  <HALO_Research_UNSC_ODSTArmor.label>UNSCのODSTアーマー</HALO_Research_UNSC_ODSTArmor.label>
+  <HALO_Research_UNSC_PrecisionFirearms.description>UNSCの精密火器を製造できるようになる。</HALO_Research_UNSC_PrecisionFirearms.description>
+  <HALO_Research_UNSC_PrecisionFirearms.label>UNSCの精密火器</HALO_Research_UNSC_PrecisionFirearms.label>
+  <HALO_Research_UNSC_UNSCContact.description>回収したUNSCの技術を研究し、UNSC研究端末、UNSC組立作業台、バイオフォーム容器を製作できるようにします。研究を始めるには、まずUNSCの補給商かUNSCの拠点で最初のUNSC研究端末を購入してください。</HALO_Research_UNSC_UNSCContact.description>
+  <HALO_Research_UNSC_UNSCContact.label>UNSCとの接触</HALO_Research_UNSC_UNSCContact.label>
+</LanguageData>

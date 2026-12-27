@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Faction.description>聯合國太空司令部負責地球聯合政府的軍事、探索與科研工作，曾率領人類對抗星盟。</HALO_UNSC_Faction.description>
+  <HALO_UNSC_Faction.label>聯合國太空司令部</HALO_UNSC_Faction.label>
+  <HALO_UNSC_Faction.leaderTitle>參謀長</HALO_UNSC_Faction.leaderTitle>
+  <HALO_UNSC_Faction.pawnSingular>陸戰隊員</HALO_UNSC_Faction.pawnSingular>
+  <HALO_UNSC_Faction.pawnsPlural>陸戰隊員</HALO_UNSC_Faction.pawnsPlural>
+  <HALO_UNSC_Insurgents_Faction.description>為使殖民地擺脫地球聯合政府及其軍事機構UNSC的控制而戰的反叛軍。早在星盟出現之前，他們就用一切能買到、偷到或自制的武器作戰。</HALO_UNSC_Insurgents_Faction.description>
+  <HALO_UNSC_Insurgents_Faction.label>叛軍</HALO_UNSC_Insurgents_Faction.label>
+  <HALO_UNSC_Insurgents_Faction.leaderTitle>叛軍首領</HALO_UNSC_Insurgents_Faction.leaderTitle>
+  <HALO_UNSC_Insurgents_Faction.pawnSingular>叛軍成員</HALO_UNSC_Insurgents_Faction.pawnSingular>
+  <HALO_UNSC_Insurgents_Faction.pawnsPlural>叛軍</HALO_UNSC_Insurgents_Faction.pawnsPlural>
+  <HALO_UNSC_PlayerColony.description>幾名空降後與大部隊失散的UNSCODST。如今他們只能靠自己生存。</HALO_UNSC_PlayerColony.description>
+  <HALO_UNSC_PlayerColony.label>ODST小隊</HALO_UNSC_PlayerColony.label>
+  <HALO_UNSC_PlayerColony.pawnSingular>殖民者</HALO_UNSC_PlayerColony.pawnSingular>
+  <HALO_UNSC_PlayerColony.pawnsPlural>殖民者</HALO_UNSC_PlayerColony.pawnsPlural>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Faction.description>유엔 우주사령부는 지구 통합 정부의 군사, 탐사 및 과학 연구를 담당하며 코버넌트와의 전쟁에서 인류를 이끌었습니다.</HALO_UNSC_Faction.description>
+  <HALO_UNSC_Faction.label>유엔 우주사령부</HALO_UNSC_Faction.label>
+  <HALO_UNSC_Faction.leaderTitle>합참의장</HALO_UNSC_Faction.leaderTitle>
+  <HALO_UNSC_Faction.pawnSingular>해병</HALO_UNSC_Faction.pawnSingular>
+  <HALO_UNSC_Faction.pawnsPlural>해병</HALO_UNSC_Faction.pawnsPlural>
+  <HALO_UNSC_Insurgents_Faction.description>지구 통합 정부와 그 군사 조직인 UNSC로부터 식민지를 독립시키려는 반군입니다. 코버넌트가 나타나기 훨씬 전부터 무기를 사거나 훔치거나 직접 만들어 싸워 왔습니다.</HALO_UNSC_Insurgents_Faction.description>
+  <HALO_UNSC_Insurgents_Faction.label>반란군</HALO_UNSC_Insurgents_Faction.label>
+  <HALO_UNSC_Insurgents_Faction.leaderTitle>반란군 지도자</HALO_UNSC_Insurgents_Faction.leaderTitle>
+  <HALO_UNSC_Insurgents_Faction.pawnSingular>반란군</HALO_UNSC_Insurgents_Faction.pawnSingular>
+  <HALO_UNSC_Insurgents_Faction.pawnsPlural>반란군</HALO_UNSC_Insurgents_Faction.pawnsPlural>
+  <HALO_UNSC_PlayerColony.description>궤도 강하 후 고립된 소수의 UNSC 강하 충격대원입니다. 이제 스스로 살아남아야 합니다.</HALO_UNSC_PlayerColony.description>
+  <HALO_UNSC_PlayerColony.label>ODST 분대</HALO_UNSC_PlayerColony.label>
+  <HALO_UNSC_PlayerColony.pawnSingular>정착민</HALO_UNSC_PlayerColony.pawnSingular>
+  <HALO_UNSC_PlayerColony.pawnsPlural>정착민</HALO_UNSC_PlayerColony.pawnsPlural>
+</LanguageData>

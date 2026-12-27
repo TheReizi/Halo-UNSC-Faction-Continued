@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HALO_UNSC_MjolnirShield>雷神鎚護盾充滿所需時間（需重啟遊戲）</HALO_UNSC_MjolnirShield>
+  <HALO_UNSC_MjolnirShield_Tip>護盾受到攻擊時仍會充能。護盾被擊破後，無論選擇哪項，都會停用約53秒。</HALO_UNSC_MjolnirShield_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge2s>2秒（原版）</HALO_UNSC_MjolnirShield_Recharge2s>
+  <HALO_UNSC_MjolnirShield_Recharge2s_Tip>每秒恢復50%的護盾能量。</HALO_UNSC_MjolnirShield_Recharge2s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge10s>10秒</HALO_UNSC_MjolnirShield_Recharge10s>
+  <HALO_UNSC_MjolnirShield_Recharge10s_Tip>每秒恢復10%的護盾能量。</HALO_UNSC_MjolnirShield_Recharge10s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge20s>20秒（預設）</HALO_UNSC_MjolnirShield_Recharge20s>
+  <HALO_UNSC_MjolnirShield_Recharge20s_Tip>每秒恢復5%的護盾能量。</HALO_UNSC_MjolnirShield_Recharge20s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge40s>40秒</HALO_UNSC_MjolnirShield_Recharge40s>
+  <HALO_UNSC_MjolnirShield_Recharge40s_Tip>每秒恢復2.5%的護盾能量。</HALO_UNSC_MjolnirShield_Recharge40s_Tip>
+</LanguageData>

@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Ammo_10mmUNSC_AP.description>Мощный крупнокалиберный патрон для пистолета MK50 Sidekick.</Ammo_10mmUNSC_AP.description>
+  <Ammo_10mmUNSC_AP.label>Патрон 10 мм ККОН (бронебойный)</Ammo_10mmUNSC_AP.label>
+  <Ammo_10mmUNSC_FMJ.description>Мощный крупнокалиберный патрон для пистолета MK50 Sidekick.</Ammo_10mmUNSC_FMJ.description>
+  <Ammo_10mmUNSC_FMJ.label>Патрон 10 мм ККОН (FMJ)</Ammo_10mmUNSC_FMJ.label>
+  <Ammo_10mmUNSC_HP.description>Мощный крупнокалиберный патрон для пистолета MK50 Sidekick.</Ammo_10mmUNSC_HP.description>
+  <Ammo_10mmUNSC_HP.label>Патрон 10 мм ККОН (экспансивный)</Ammo_10mmUNSC_HP.label>
+  <Ammo_127x40mmUNSC_AP.description>Один из самых мощных крупнокалиберных пистолетных патронов. Распространён среди пистолетов ККОН класса «магнум».</Ammo_127x40mmUNSC_AP.description>
+  <Ammo_127x40mmUNSC_AP.label>Патрон 12,7×40 мм ККОН (бронебойный)</Ammo_127x40mmUNSC_AP.label>
+  <Ammo_127x40mmUNSC_FMJ.description>Один из самых мощных крупнокалиберных пистолетных патронов. Распространён среди пистолетов ККОН класса «магнум».</Ammo_127x40mmUNSC_FMJ.description>
+  <Ammo_127x40mmUNSC_FMJ.label>Патрон 12,7×40 мм ККОН (FMJ)</Ammo_127x40mmUNSC_FMJ.label>
+  <Ammo_127x40mmUNSC_HP.description>Один из самых мощных крупнокалиберных пистолетных патронов. Распространён среди пистолетов ККОН класса «магнум».</Ammo_127x40mmUNSC_HP.description>
+  <Ammo_127x40mmUNSC_HP.label>Патрон 12,7×40 мм ККОН (экспансивный)</Ammo_127x40mmUNSC_HP.label>
+  <Ammo_127x99mmUNSC_FMJ.description>Крупнокалиберный боеприпас для многих тяжёлых пулемётов ККОН.</Ammo_127x99mmUNSC_FMJ.description>
+  <Ammo_127x99mmUNSC_FMJ.label>Патрон 12,7×99 мм ККОН (FMJ)</Ammo_127x99mmUNSC_FMJ.label>
+  <Ammo_127x99mmUNSC_HE.description>Крупнокалиберный боеприпас для многих тяжёлых пулемётов ККОН.</Ammo_127x99mmUNSC_HE.description>
+  <Ammo_127x99mmUNSC_HE.label>Патрон 12,7×99 мм ККОН (бронебойно-фугасный)</Ammo_127x99mmUNSC_HE.label>
+  <Ammo_127x99mmUNSC_Incendiary.description>Крупнокалиберный боеприпас для многих тяжёлых пулемётов ККОН.</Ammo_127x99mmUNSC_Incendiary.description>
+  <Ammo_127x99mmUNSC_Incendiary.label>Патрон 12,7×99 мм ККОН (бронебойно-зажигательный)</Ammo_127x99mmUNSC_Incendiary.label>
+  <Ammo_127x99mmUNSC_Sabot.description>Крупнокалиберный боеприпас для многих тяжёлых пулемётов ККОН.</Ammo_127x99mmUNSC_Sabot.description>
+  <Ammo_127x99mmUNSC_Sabot.label>Патрон 12,7×99 мм ККОН (подкалиберный)</Ammo_127x99mmUNSC_Sabot.label>
+  <Ammo_145x114mmUNSC_FMJ.description>Старый боеприпас, разработанный для противотанковых ружей. Теперь его используют тяжёлые снайперские винтовки ККОН.</Ammo_145x114mmUNSC_FMJ.description>
+  <Ammo_145x114mmUNSC_FMJ.label>Патрон 14,5×114 мм ККОН (FMJ)</Ammo_145x114mmUNSC_FMJ.label>
+  <Ammo_145x114mmUNSC_HE.description>Старый боеприпас, разработанный для противотанковых ружей. Теперь его используют тяжёлые снайперские винтовки ККОН.</Ammo_145x114mmUNSC_HE.description>
+  <Ammo_145x114mmUNSC_HE.label>Патрон 14,5×114 мм ККОН (фугасный)</Ammo_145x114mmUNSC_HE.label>
+  <Ammo_145x114mmUNSC_Incendiary.description>Старый боеприпас, разработанный для противотанковых ружей. Теперь его используют тяжёлые снайперские винтовки ККОН.</Ammo_145x114mmUNSC_Incendiary.description>
+  <Ammo_145x114mmUNSC_Incendiary.label>Патрон 14,5×114 мм ККОН (бронебойно-зажигательный)</Ammo_145x114mmUNSC_Incendiary.label>
+  <Ammo_145x114mmUNSC_Sabot.description>Старый боеприпас, разработанный для противотанковых ружей. Теперь его используют тяжёлые снайперские винтовки ККОН.</Ammo_145x114mmUNSC_Sabot.description>
+  <Ammo_145x114mmUNSC_Sabot.label>Патрон 14,5×114 мм ККОН (подкалиберный)</Ammo_145x114mmUNSC_Sabot.label>
+  <Ammo_40x46mmGrenadeUNSC_EMP.description>Граната средней начальной скорости для ручных гранатомётов ККОН.</Ammo_40x46mmGrenadeUNSC_EMP.description>
+  <Ammo_40x46mmGrenadeUNSC_EMP.label>Граната 40×46 мм (ЭМИ)</Ammo_40x46mmGrenadeUNSC_EMP.label>
+  <Ammo_40x46mmGrenadeUNSC_HE.description>Граната средней начальной скорости для ручных гранатомётов ККОН.</Ammo_40x46mmGrenadeUNSC_HE.description>
+  <Ammo_40x46mmGrenadeUNSC_HE.label>Граната 40×46 мм (фугасный)</Ammo_40x46mmGrenadeUNSC_HE.label>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.description>Граната средней начальной скорости для ручных гранатомётов ККОН.</Ammo_40x46mmGrenadeUNSC_HEDP.description>
+  <Ammo_40x46mmGrenadeUNSC_HEDP.label>Граната 40×46 мм (кумулятивно-осколочный)</Ammo_40x46mmGrenadeUNSC_HEDP.label>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.description>Граната средней начальной скорости для ручных гранатомётов ККОН.</Ammo_40x46mmGrenadeUNSC_Smoke.description>
+  <Ammo_40x46mmGrenadeUNSC_Smoke.label>Граната 40×46 мм (дымовой)</Ammo_40x46mmGrenadeUNSC_Smoke.label>
+  <Ammo_5x23mmCaselessUNSC_AP.description>Безгильзовый патрон, в котором пулю окружает твёрдый метательный заряд. Применяется в пистолетах-пулемётах ККОН.</Ammo_5x23mmCaselessUNSC_AP.description>
+  <Ammo_5x23mmCaselessUNSC_AP.label>Патрон 5×23 мм безгильзовый ККОН (бронебойный)</Ammo_5x23mmCaselessUNSC_AP.label>
+  <Ammo_5x23mmCaselessUNSC_FMJ.description>Безгильзовый патрон, в котором пулю окружает твёрдый метательный заряд. Применяется в пистолетах-пулемётах ККОН.</Ammo_5x23mmCaselessUNSC_FMJ.description>
+  <Ammo_5x23mmCaselessUNSC_FMJ.label>Патрон 5×23 мм безгильзовый ККОН (FMJ)</Ammo_5x23mmCaselessUNSC_FMJ.label>
+  <Ammo_5x23mmCaselessUNSC_HE.description>Безгильзовый патрон, в котором пулю окружает твёрдый метательный заряд. Применяется в пистолетах-пулемётах ККОН.</Ammo_5x23mmCaselessUNSC_HE.description>
+  <Ammo_5x23mmCaselessUNSC_HE.label>Патрон 5×23 мм безгильзовый ККОН (фугасный)</Ammo_5x23mmCaselessUNSC_HE.label>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.description>Безгильзовый патрон, в котором пулю окружает твёрдый метательный заряд. Применяется в пистолетах-пулемётах ККОН.</Ammo_5x23mmCaselessUNSC_Incendiary.description>
+  <Ammo_5x23mmCaselessUNSC_Incendiary.label>Патрон 5×23 мм безгильзовый ККОН (бронебойно-зажигательный)</Ammo_5x23mmCaselessUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_AP.description>Сравнительно редкий малокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в винтовках VK78 Commando ККОН.</Ammo_65x48mmUNSC_AP.description>
+  <Ammo_65x48mmUNSC_AP.label>Патрон 6,5×48 мм ККОН (бронебойный)</Ammo_65x48mmUNSC_AP.label>
+  <Ammo_65x48mmUNSC_FMJ.description>Сравнительно редкий малокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в винтовках VK78 Commando ККОН.</Ammo_65x48mmUNSC_FMJ.description>
+  <Ammo_65x48mmUNSC_FMJ.label>Патрон 6,5×48 мм ККОН (FMJ)</Ammo_65x48mmUNSC_FMJ.label>
+  <Ammo_65x48mmUNSC_HE.description>Сравнительно редкий малокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в винтовках VK78 Commando ККОН.</Ammo_65x48mmUNSC_HE.description>
+  <Ammo_65x48mmUNSC_HE.label>Патрон 6,5×48 мм ККОН (фугасный)</Ammo_65x48mmUNSC_HE.label>
+  <Ammo_65x48mmUNSC_Incendiary.description>Сравнительно редкий малокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в винтовках VK78 Commando ККОН.</Ammo_65x48mmUNSC_Incendiary.description>
+  <Ammo_65x48mmUNSC_Incendiary.label>Патрон 6,5×48 мм ККОН (бронебойно-зажигательный)</Ammo_65x48mmUNSC_Incendiary.label>
+  <Ammo_65x48mmUNSC_Sabot.description>Сравнительно редкий малокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в винтовках VK78 Commando ККОН.</Ammo_65x48mmUNSC_Sabot.description>
+  <Ammo_65x48mmUNSC_Sabot.label>Патрон 6,5×48 мм ККОН (подкалиберный)</Ammo_65x48mmUNSC_Sabot.label>
+  <Ammo_762x51mmUNSC_AP.description>Усовершенствованный вариант старого патрона 7,62×51 мм. Закалённый сердечник и новый порох повысили бронепробиваемость ценой небольшой потери останавливающего действия. Широко применяется в оружии ККОН.</Ammo_762x51mmUNSC_AP.description>
+  <Ammo_762x51mmUNSC_AP.label>Патрон 7,62×51 мм ККОН (бронебойный)</Ammo_762x51mmUNSC_AP.label>
+  <Ammo_762x51mmUNSC_FMJ.description>Усовершенствованный вариант старого патрона 7,62×51 мм. Закалённый сердечник и новый порох повысили бронепробиваемость ценой небольшой потери останавливающего действия. Широко применяется в оружии ККОН.</Ammo_762x51mmUNSC_FMJ.description>
+  <Ammo_762x51mmUNSC_FMJ.label>Патрон 7,62×51 мм ККОН (FMJ)</Ammo_762x51mmUNSC_FMJ.label>
+  <Ammo_762x51mmUNSC_HE.description>Усовершенствованный вариант старого патрона 7,62×51 мм. Закалённый сердечник и новый порох повысили бронепробиваемость ценой небольшой потери останавливающего действия. Широко применяется в оружии ККОН.</Ammo_762x51mmUNSC_HE.description>
+  <Ammo_762x51mmUNSC_HE.label>Патрон 7,62×51 мм ККОН (фугасный)</Ammo_762x51mmUNSC_HE.label>
+  <Ammo_762x51mmUNSC_Incendiary.description>Усовершенствованный вариант старого патрона 7,62×51 мм. Закалённый сердечник и новый порох повысили бронепробиваемость ценой небольшой потери останавливающего действия. Широко применяется в оружии ККОН.</Ammo_762x51mmUNSC_Incendiary.description>
+  <Ammo_762x51mmUNSC_Incendiary.label>Патрон 7,62×51 мм ККОН (бронебойно-зажигательный)</Ammo_762x51mmUNSC_Incendiary.label>
+  <Ammo_762x51mmUNSC_Sabot.description>Усовершенствованный вариант старого патрона 7,62×51 мм. Закалённый сердечник и новый порох повысили бронепробиваемость ценой небольшой потери останавливающего действия. Широко применяется в оружии ККОН.</Ammo_762x51mmUNSC_Sabot.description>
+  <Ammo_762x51mmUNSC_Sabot.label>Патрон 7,62×51 мм ККОН (подкалиберный)</Ammo_762x51mmUNSC_Sabot.label>
+  <Ammo_8GaugeUNSC_Buck.description>Редкий крупный ружейный патрон, в основном применяемый военными.</Ammo_8GaugeUNSC_Buck.description>
+  <Ammo_8GaugeUNSC_Buck.label>Патрон 8 gauge ККОН (картечь)</Ammo_8GaugeUNSC_Buck.label>
+  <Ammo_8GaugeUNSC_ElectroSlug.description>Редкий крупный ружейный патрон, в основном применяемый военными.</Ammo_8GaugeUNSC_ElectroSlug.description>
+  <Ammo_8GaugeUNSC_ElectroSlug.label>Патрон 8 gauge ККОН (ЭМИ)</Ammo_8GaugeUNSC_ElectroSlug.label>
+  <Ammo_8GaugeUNSC_Flechette.description>Редкий крупный ружейный патрон, в основном применяемый военными.</Ammo_8GaugeUNSC_Flechette.description>
+  <Ammo_8GaugeUNSC_Flechette.label>Патрон 8 gauge ККОН (флешетты)</Ammo_8GaugeUNSC_Flechette.label>
+  <Ammo_8GaugeUNSC_PrometheumBuck.description>Редкий крупный ружейный патрон, в основном применяемый военными.</Ammo_8GaugeUNSC_PrometheumBuck.description>
+  <Ammo_8GaugeUNSC_PrometheumBuck.label>Патрон 8 gauge ККОН (Прометий)</Ammo_8GaugeUNSC_PrometheumBuck.label>
+  <Ammo_8GaugeUNSC_Slug.description>Редкий крупный ружейный патрон, в основном применяемый военными.</Ammo_8GaugeUNSC_Slug.description>
+  <Ammo_8GaugeUNSC_Slug.label>Патрон 8 gauge ККОН (пуля)</Ammo_8GaugeUNSC_Slug.label>
+  <Ammo_95x40mmUNSC_AP.description>Сравнительно редкий крупнокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в боевых винтовках ККОН.</Ammo_95x40mmUNSC_AP.description>
+  <Ammo_95x40mmUNSC_AP.label>Патрон 9,5×40 мм ККОН (бронебойный)</Ammo_95x40mmUNSC_AP.label>
+  <Ammo_95x40mmUNSC_FMJ.description>Сравнительно редкий крупнокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в боевых винтовках ККОН.</Ammo_95x40mmUNSC_FMJ.description>
+  <Ammo_95x40mmUNSC_FMJ.label>Патрон 9,5×40 мм ККОН (FMJ)</Ammo_95x40mmUNSC_FMJ.label>
+  <Ammo_95x40mmUNSC_Incendiary.description>Сравнительно редкий крупнокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в боевых винтовках ККОН.</Ammo_95x40mmUNSC_Incendiary.description>
+  <Ammo_95x40mmUNSC_Incendiary.label>Патрон 9,5×40 мм ККОН (бронебойно-зажигательный)</Ammo_95x40mmUNSC_Incendiary.label>
+  <Ammo_95x40mmUNSC_Sabot.description>Сравнительно редкий крупнокалиберный винтовочный патрон. Новый порох позволил укоротить гильзу без потери мощности. Используется только в боевых винтовках ККОН.</Ammo_95x40mmUNSC_Sabot.description>
+  <Ammo_95x40mmUNSC_Sabot.label>Патрон 9,5×40 мм ККОН (подкалиберный)</Ammo_95x40mmUNSC_Sabot.label>
+  <Ammo_M41RocketUNSC_HE.description>Ракеты для пусковой установки M41. После запуска включается ракетный двигатель, который разгоняет ракету на траектории.</Ammo_M41RocketUNSC_HE.description>
+  <Ammo_M41RocketUNSC_HE.label>Ракета M41 (противопехотный)</Ammo_M41RocketUNSC_HE.label>
+  <Ammo_M41RocketUNSC_HEAT.description>Ракеты для пусковой установки M41. После запуска включается ракетный двигатель, который разгоняет ракету на траектории.</Ammo_M41RocketUNSC_HEAT.description>
+  <Ammo_M41RocketUNSC_HEAT.label>Ракета M41 (кумулятивный)</Ammo_M41RocketUNSC_HEAT.label>
+  <Bullet_10mmUNSC_AP.label>Пуля 10 мм ККОН (бронебойный)</Bullet_10mmUNSC_AP.label>
+  <Bullet_10mmUNSC_FMJ.label>Пуля 10 мм ККОН (FMJ)</Bullet_10mmUNSC_FMJ.label>
+  <Bullet_10mmUNSC_HP.label>Пуля 10 мм ККОН (экспансивный)</Bullet_10mmUNSC_HP.label>
+  <Bullet_127x40mmUNSC_AP.label>Пуля 12,7×40 мм ККОН (бронебойный)</Bullet_127x40mmUNSC_AP.label>
+  <Bullet_127x40mmUNSC_FMJ.label>Пуля 12,7×40 мм ККОН (FMJ)</Bullet_127x40mmUNSC_FMJ.label>
+  <Bullet_127x40mmUNSC_HP.label>Пуля 12,7×40 мм ККОН (экспансивный)</Bullet_127x40mmUNSC_HP.label>
+  <Bullet_127x99mmUNSC_FMJ.label>Пуля 12,7×99 мм ККОН (FMJ)</Bullet_127x99mmUNSC_FMJ.label>
+  <Bullet_127x99mmUNSC_HE.label>Пуля 12,7×99 мм ККОН (бронебойно-фугасный)</Bullet_127x99mmUNSC_HE.label>
+  <Bullet_127x99mmUNSC_Incendiary.label>Пуля 12,7×99 мм ККОН (бронебойно-зажигательный)</Bullet_127x99mmUNSC_Incendiary.label>
+  <Bullet_127x99mmUNSC_Sabot.label>Пуля 12,7×99 мм ККОН (подкалиберный)</Bullet_127x99mmUNSC_Sabot.label>
+  <Bullet_145x114mmUNSC_FMJ.label>Пуля 14,5×114 мм ККОН (FMJ)</Bullet_145x114mmUNSC_FMJ.label>
+  <Bullet_145x114mmUNSC_HE.label>Пуля 14,5×114 мм ККОН (фугасный)</Bullet_145x114mmUNSC_HE.label>
+  <Bullet_145x114mmUNSC_Incendiary.label>Пуля 14,5×114 мм ККОН (бронебойно-зажигательный)</Bullet_145x114mmUNSC_Incendiary.label>
+  <Bullet_145x114mmUNSC_Sabot.label>Пуля 14,5×114 мм ККОН (подкалиберный)</Bullet_145x114mmUNSC_Sabot.label>
+  <Bullet_40x46mmGrenadeUNSC_EMP.label>Граната 40×46 мм ККОН (ЭМИ)</Bullet_40x46mmGrenadeUNSC_EMP.label>
+  <Bullet_40x46mmGrenadeUNSC_HE.label>Граната 40×46 мм ККОН (фугасный)</Bullet_40x46mmGrenadeUNSC_HE.label>
+  <Bullet_40x46mmGrenadeUNSC_HEDP.label>Граната 40×46 мм ККОН (кумулятивно-осколочный)</Bullet_40x46mmGrenadeUNSC_HEDP.label>
+  <Bullet_40x46mmGrenadeUNSC_Smoke.label>Граната 40×46 мм ККОН (дымовой)</Bullet_40x46mmGrenadeUNSC_Smoke.label>
+  <Bullet_5x23mmCaselessUNSC_AP.label>Пуля 5 мм безгильзовый (бронебойный)</Bullet_5x23mmCaselessUNSC_AP.label>
+  <Bullet_5x23mmCaselessUNSC_FMJ.label>Пуля 5 мм безгильзовый (FMJ)</Bullet_5x23mmCaselessUNSC_FMJ.label>
+  <Bullet_5x23mmCaselessUNSC_HE.label>Пуля 5 мм безгильзовый (фугасный)</Bullet_5x23mmCaselessUNSC_HE.label>
+  <Bullet_5x23mmCaselessUNSC_Incendiary.label>Пуля 5 мм безгильзовый (бронебойно-зажигательный)</Bullet_5x23mmCaselessUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_AP.label>Пуля 7,62 мм ККОН (бронебойный)</Bullet_65x48mmUNSC_AP.label>
+  <Bullet_65x48mmUNSC_FMJ.label>Пуля 7,62 мм ККОН (FMJ)</Bullet_65x48mmUNSC_FMJ.label>
+  <Bullet_65x48mmUNSC_HE.label>Пуля 7,62 мм ККОН (фугасный)</Bullet_65x48mmUNSC_HE.label>
+  <Bullet_65x48mmUNSC_Incendiary.label>Пуля 7,62 мм ККОН (бронебойно-зажигательный)</Bullet_65x48mmUNSC_Incendiary.label>
+  <Bullet_65x48mmUNSC_Sabot.label>Пуля 7,62 мм ККОН (подкалиберный)</Bullet_65x48mmUNSC_Sabot.label>
+  <Bullet_762x51mmUNSC_AP.label>Пуля 7,62 мм ККОН (бронебойный)</Bullet_762x51mmUNSC_AP.label>
+  <Bullet_762x51mmUNSC_FMJ.label>Пуля 7,62 мм ККОН (FMJ)</Bullet_762x51mmUNSC_FMJ.label>
+  <Bullet_762x51mmUNSC_HE.label>Пуля 7,62 мм ККОН (фугасный)</Bullet_762x51mmUNSC_HE.label>
+  <Bullet_762x51mmUNSC_Incendiary.label>Пуля 7,62 мм ККОН (бронебойно-зажигательный)</Bullet_762x51mmUNSC_Incendiary.label>
+  <Bullet_762x51mmUNSC_Sabot.label>Пуля 7,62 мм ККОН (подкалиберный)</Bullet_762x51mmUNSC_Sabot.label>
+  <Bullet_8GaugeUNSC_Buck.label>дробина картечи</Bullet_8GaugeUNSC_Buck.label>
+  <Bullet_8GaugeUNSC_ElectroSlug.label>ружейная ЭМИ-пуля</Bullet_8GaugeUNSC_ElectroSlug.label>
+  <Bullet_8GaugeUNSC_Flechette.label>стреловидный снаряд</Bullet_8GaugeUNSC_Flechette.label>
+  <Bullet_8GaugeUNSC_PrometheumBuck.label>дробина с прометием</Bullet_8GaugeUNSC_PrometheumBuck.label>
+  <Bullet_8GaugeUNSC_Slug.label>ружейная пуля</Bullet_8GaugeUNSC_Slug.label>
+  <Bullet_95x40mmUNSC_AP.label>Пуля 9,5×40 мм ККОН (бронебойный)</Bullet_95x40mmUNSC_AP.label>
+  <Bullet_95x40mmUNSC_FMJ.label>Пуля 9,5×40 мм ККОН (FMJ)</Bullet_95x40mmUNSC_FMJ.label>
+  <Bullet_95x40mmUNSC_Incendiary.label>Пуля 9,5×40 мм ККОН (бронебойно-зажигательный)</Bullet_95x40mmUNSC_Incendiary.label>
+  <Bullet_95x40mmUNSC_Sabot.label>Пуля 9,5×40 мм ККОН (подкалиберный)</Bullet_95x40mmUNSC_Sabot.label>
+  <Bullet_M41RocketUNSC_HE.label>Ракета M41 ККОН (фугасный)</Bullet_M41RocketUNSC_HE.label>
+  <Bullet_M41RocketUNSC_HEAT.label>Ракета M41 ККОН (кумулятивный)</Bullet_M41RocketUNSC_HEAT.label>
+  <HALO_UNSC_BR55_BR.tools.0.label>приклад</HALO_UNSC_BR55_BR.tools.0.label>
+  <HALO_UNSC_BR55_BR.tools.1.label>ствол</HALO_UNSC_BR55_BR.tools.1.label>
+  <HALO_UNSC_BR55_BR.tools.2.label>дульный срез</HALO_UNSC_BR55_BR.tools.2.label>
+  <HALO_UNSC_LaserBeam_SpartanLaser.label>Луч лазера «Спартанец» ККОН</HALO_UNSC_LaserBeam_SpartanLaser.label>
+  <HALO_UNSC_M319_GL.tools.0.label>ствол</HALO_UNSC_M319_GL.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.0.label>приклад</HALO_UNSC_M392_DMR.tools.0.label>
+  <HALO_UNSC_M392_DMR.tools.1.label>ствол</HALO_UNSC_M392_DMR.tools.1.label>
+  <HALO_UNSC_M392_DMR.tools.2.label>дульный срез</HALO_UNSC_M392_DMR.tools.2.label>
+  <HALO_UNSC_M41_RL.tools.0.label>ствол</HALO_UNSC_M41_RL.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.0.label>рукоять</HALO_UNSC_M6G_Pistol.tools.0.label>
+  <HALO_UNSC_M6G_Pistol.tools.1.label>дульный срез</HALO_UNSC_M6G_Pistol.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.0.label>приклад</HALO_UNSC_M739_LMG.tools.0.label>
+  <HALO_UNSC_M739_LMG.tools.1.label>ствол</HALO_UNSC_M739_LMG.tools.1.label>
+  <HALO_UNSC_M739_LMG.tools.2.label>дульный срез</HALO_UNSC_M739_LMG.tools.2.label>
+  <HALO_UNSC_M7S_SMG.tools.0.label>рукоять</HALO_UNSC_M7S_SMG.tools.0.label>
+  <HALO_UNSC_M7S_SMG.tools.1.label>дульный срез</HALO_UNSC_M7S_SMG.tools.1.label>
+  <HALO_UNSC_M7_SMG.tools.0.label>рукоять</HALO_UNSC_M7_SMG.tools.0.label>
+  <HALO_UNSC_M7_SMG.tools.1.label>дульный срез</HALO_UNSC_M7_SMG.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.0.label>приклад</HALO_UNSC_M90_Shotgun.tools.0.label>
+  <HALO_UNSC_M90_Shotgun.tools.1.label>ствол</HALO_UNSC_M90_Shotgun.tools.1.label>
+  <HALO_UNSC_M90_Shotgun.tools.2.label>дульный срез</HALO_UNSC_M90_Shotgun.tools.2.label>
+  <HALO_UNSC_MA37_AR.tools.0.label>приклад</HALO_UNSC_MA37_AR.tools.0.label>
+  <HALO_UNSC_MA37_AR.tools.1.label>ствол</HALO_UNSC_MA37_AR.tools.1.label>
+  <HALO_UNSC_MA37_AR.tools.2.label>дульный срез</HALO_UNSC_MA37_AR.tools.2.label>
+  <HALO_UNSC_MA5B_AR.tools.0.label>приклад</HALO_UNSC_MA5B_AR.tools.0.label>
+  <HALO_UNSC_MA5B_AR.tools.1.label>ствол</HALO_UNSC_MA5B_AR.tools.1.label>
+  <HALO_UNSC_MA5B_AR.tools.2.label>дульный срез</HALO_UNSC_MA5B_AR.tools.2.label>
+  <HALO_UNSC_MK50_Pistol.tools.0.label>рукоять</HALO_UNSC_MK50_Pistol.tools.0.label>
+  <HALO_UNSC_MK50_Pistol.tools.1.label>дульный срез</HALO_UNSC_MK50_Pistol.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.0.label>приклад</HALO_UNSC_SRS99_AM.tools.0.label>
+  <HALO_UNSC_SRS99_AM.tools.1.label>ствол</HALO_UNSC_SRS99_AM.tools.1.label>
+  <HALO_UNSC_SRS99_AM.tools.2.label>дульный срез</HALO_UNSC_SRS99_AM.tools.2.label>
+  <HALO_UNSC_VK78_DMR.tools.0.label>приклад</HALO_UNSC_VK78_DMR.tools.0.label>
+  <HALO_UNSC_VK78_DMR.tools.1.label>ствол</HALO_UNSC_VK78_DMR.tools.1.label>
+  <HALO_UNSC_VK78_DMR.tools.2.label>дульный срез</HALO_UNSC_VK78_DMR.tools.2.label>
+</LanguageData>

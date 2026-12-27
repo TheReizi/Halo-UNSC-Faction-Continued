@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Insurgent.label>стрелок повстанцев</HALO_UNSC_Insurgent.label>
+  <HALO_UNSC_InsurgentBoss.label>главарь повстанцев</HALO_UNSC_InsurgentBoss.label>
+  <HALO_UNSC_InsurgentBoss.labelPlural>главари</HALO_UNSC_InsurgentBoss.labelPlural>
+  <HALO_UNSC_Insurgent_Elite.label>элитный повстанец</HALO_UNSC_Insurgent_Elite.label>
+  <HALO_UNSC_Insurgent_Grenadier_Destructive.label>гренадер повстанцев</HALO_UNSC_Insurgent_Grenadier_Destructive.label>
+  <HALO_UNSC_Insurgent_Gunner.label>наёмник повстанцев</HALO_UNSC_Insurgent_Gunner.label>
+  <HALO_UNSC_Insurgent_Heavy.label>тяжёлый боец повстанцев</HALO_UNSC_Insurgent_Heavy.label>
+  <HALO_UNSC_Insurgent_Scavenger.label>мародёр повстанцев</HALO_UNSC_Insurgent_Scavenger.label>
+  <HALO_UNSC_Insurgent_Sniper.label>снайпер повстанцев</HALO_UNSC_Insurgent_Sniper.label>
+  <HALO_UNSC_Leader.label>командир ККОН</HALO_UNSC_Leader.label>
+  <HALO_UNSC_Leader.labelPlural>спартанцы</HALO_UNSC_Leader.labelPlural>
+  <HALO_UNSC_MarineElite.label>элитный морпех ККОН</HALO_UNSC_MarineElite.label>
+  <HALO_UNSC_MarineElite.labelPlural>элитные морпехи ККОН</HALO_UNSC_MarineElite.labelPlural>
+  <HALO_UNSC_MarineElite_Acidifier.label>элитный морпех ККОН</HALO_UNSC_MarineElite_Acidifier.label>
+  <HALO_UNSC_MarineElite_Acidifier.labelPlural>элитные морпехи ККОН</HALO_UNSC_MarineElite_Acidifier.labelPlural>
+  <HALO_UNSC_MarineGunner.label>морпех-стрелок ККОН</HALO_UNSC_MarineGunner.label>
+  <HALO_UNSC_MarineGunner.labelPlural>морпехи-стрелки ККОН</HALO_UNSC_MarineGunner.labelPlural>
+  <HALO_UNSC_MarineGunner_Acidifier.label>морпех-стрелок ККОН</HALO_UNSC_MarineGunner_Acidifier.label>
+  <HALO_UNSC_MarineGunner_Acidifier.labelPlural>морпехи-стрелки ККОН</HALO_UNSC_MarineGunner_Acidifier.labelPlural>
+  <HALO_UNSC_MarineHeavy.label>тяжёлый морпех ККОН</HALO_UNSC_MarineHeavy.label>
+  <HALO_UNSC_MarineHeavy.labelPlural>тяжёлые морпехи ККОН</HALO_UNSC_MarineHeavy.labelPlural>
+  <HALO_UNSC_MarineHeavy_Acidifier.label>тяжёлый морпех ККОН</HALO_UNSC_MarineHeavy_Acidifier.label>
+  <HALO_UNSC_MarineHeavy_Acidifier.labelPlural>тяжёлые морпехи ККОН</HALO_UNSC_MarineHeavy_Acidifier.labelPlural>
+  <HALO_UNSC_MjolnirElite.label>спартанец</HALO_UNSC_MjolnirElite.label>
+  <HALO_UNSC_MjolnirElite.labelPlural>спартанцы</HALO_UNSC_MjolnirElite.labelPlural>
+  <HALO_UNSC_MjolnirElite_Acidifier.label>спартанец</HALO_UNSC_MjolnirElite_Acidifier.label>
+  <HALO_UNSC_MjolnirElite_Acidifier.labelPlural>спартанцы</HALO_UNSC_MjolnirElite_Acidifier.labelPlural>
+  <HALO_UNSC_ODSTElite.label>элитный боец УВОД</HALO_UNSC_ODSTElite.label>
+  <HALO_UNSC_ODSTElite.labelPlural>элитные бойцы УВОД</HALO_UNSC_ODSTElite.labelPlural>
+  <HALO_UNSC_ODSTElite_Acidifier.label>элитный боец УВОД</HALO_UNSC_ODSTElite_Acidifier.label>
+  <HALO_UNSC_ODSTElite_Acidifier.labelPlural>элитные бойцы УВОД</HALO_UNSC_ODSTElite_Acidifier.labelPlural>
+  <HALO_UNSC_ODSTGunner.label>стрелок УВОД</HALO_UNSC_ODSTGunner.label>
+  <HALO_UNSC_ODSTGunner_Acidifier.label>стрелок УВОД</HALO_UNSC_ODSTGunner_Acidifier.label>
+  <HALO_UNSC_ODSTHeavy.label>тяжёлый боец УВОД</HALO_UNSC_ODSTHeavy.label>
+  <HALO_UNSC_ODSTHeavy.labelPlural>тяжёлые бойцы УВОД</HALO_UNSC_ODSTHeavy.labelPlural>
+  <HALO_UNSC_ODSTHeavy_Acidifier.label>тяжёлый боец УВОД</HALO_UNSC_ODSTHeavy_Acidifier.label>
+  <HALO_UNSC_ODSTHeavy_Acidifier.labelPlural>тяжёлые бойцы УВОД</HALO_UNSC_ODSTHeavy_Acidifier.labelPlural>
+  <HALO_UNSC_Trader.label>торговец ККОН</HALO_UNSC_Trader.label>
+</LanguageData>

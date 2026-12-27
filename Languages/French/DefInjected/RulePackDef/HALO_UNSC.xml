@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Insurgents_NamerFaction.rulePack.rulesStrings>
+    <li>name-&gt;Front rebelle uni</li>
+    <li>name-&gt;Parti de la liberté et de la libération</li>
+    <li>name-&gt;Union sécessionniste</li>
+    <li>name-&gt;Nouvelle Alliance coloniale</li>
+  </HALO_UNSC_Insurgents_NamerFaction.rulePack.rulesStrings>
+  <HALO_UNSC_Insurgents_NamerFactionBases.rulePack.rulesStrings>
+    <li>name-&gt;Eridanus Secundus</li>
+    <li>name-&gt;Camp du Nouvel Espoir</li>
+    <li>name-&gt;Les Décombres</li>
+    <li>name-&gt;Venezia</li>
+    <li>name-&gt;Cellule insurgée [nameB]</li>
+    <li>nameB-&gt;alfa</li>
+    <li>nameB-&gt;bravo</li>
+    <li>nameB-&gt;charlie</li>
+    <li>nameB-&gt;delta</li>
+    <li>nameB-&gt;echo</li>
+    <li>nameB-&gt;foxtrot</li>
+    <li>nameB-&gt;golf</li>
+    <li>nameB-&gt;hotel</li>
+    <li>nameB-&gt;india</li>
+    <li>nameB-&gt;juliett</li>
+    <li>nameB-&gt;kilo</li>
+    <li>nameB-&gt;lima</li>
+    <li>nameB-&gt;mike</li>
+    <li>nameB-&gt;november</li>
+    <li>nameB-&gt;oscar</li>
+    <li>nameB-&gt;papa</li>
+    <li>nameB-&gt;quebec</li>
+    <li>nameB-&gt;romeo</li>
+    <li>nameB-&gt;sierra</li>
+    <li>nameB-&gt;tango</li>
+    <li>nameB-&gt;uniform</li>
+    <li>nameB-&gt;victor</li>
+    <li>nameB-&gt;whiskey</li>
+    <li>nameB-&gt;xray</li>
+    <li>nameB-&gt;yankee</li>
+    <li>nameB-&gt;zulu</li>
+  </HALO_UNSC_Insurgents_NamerFactionBases.rulePack.rulesStrings>
+  <HALO_UNSC_NamerFaction.rulePack.rulesStrings>
+    <li>name-&gt;1re flotte de l’UNSC</li>
+    <li>name-&gt;2e flotte de l’UNSC</li>
+    <li>name-&gt;3e flotte de l’UNSC</li>
+    <li>name-&gt;4e flotte de l’UNSC</li>
+    <li>name-&gt;5e flotte de l’UNSC</li>
+    <li>name-&gt;6e flotte de l’UNSC</li>
+    <li>name-&gt;7e flotte de l’UNSC</li>
+    <li>name-&gt;8e flotte de l’UNSC</li>
+    <li>name-&gt;9e flotte de l’UNSC</li>
+    <li>name-&gt;10e flotte de l’UNSC</li>
+    <li>name-&gt;11e flotte de l’UNSC</li>
+    <li>name-&gt;12e flotte de l’UNSC</li>
+    <li>name-&gt;13e flotte de l’UNSC</li>
+    <li>name-&gt;14e flotte de l’UNSC</li>
+    <li>name-&gt;15e flotte de l’UNSC</li>
+    <li>name-&gt;16e flotte de l’UNSC</li>
+    <li>name-&gt;17e flotte de l’UNSC</li>
+    <li>name-&gt;18e flotte de l’UNSC</li>
+    <li>name-&gt;19e flotte de l’UNSC</li>
+    <li>name-&gt;20e flotte de l’UNSC</li>
+    <li>name-&gt;21e flotte de l’UNSC</li>
+    <li>name-&gt;22e flotte de l’UNSC</li>
+    <li>name-&gt;23e flotte de l’UNSC</li>
+    <li>name-&gt;24e flotte de l’UNSC</li>
+    <li>name-&gt;25e flotte de l’UNSC</li>
+    <li>name-&gt;26e flotte de l’UNSC</li>
+    <li>name-&gt;27e flotte de l’UNSC</li>
+    <li>name-&gt;28e flotte de l’UNSC</li>
+    <li>name-&gt;29e flotte de l’UNSC</li>
+    <li>name-&gt;30e flotte de l’UNSC</li>
+    <li>name-&gt;31e flotte de l’UNSC</li>
+    <li>name-&gt;32e flotte de l’UNSC</li>
+    <li>name-&gt;33e flotte de l’UNSC</li>
+    <li>name-&gt;34e flotte de l’UNSC</li>
+    <li>name-&gt;35e flotte de l’UNSC</li>
+    <li>name-&gt;36e flotte de l’UNSC</li>
+    <li>name-&gt;37e flotte de l’UNSC</li>
+    <li>name-&gt;38e flotte de l’UNSC</li>
+    <li>name-&gt;39e flotte de l’UNSC</li>
+    <li>name-&gt;40e flotte de l’UNSC</li>
+    <li>name-&gt;41e flotte de l’UNSC</li>
+    <li>name-&gt;42e flotte de l’UNSC</li>
+    <li>name-&gt;43e flotte de l’UNSC</li>
+    <li>name-&gt;44e flotte de l’UNSC</li>
+    <li>name-&gt;45e flotte de l’UNSC</li>
+    <li>name-&gt;46e flotte de l’UNSC</li>
+    <li>name-&gt;47e flotte de l’UNSC</li>
+    <li>name-&gt;48e flotte de l’UNSC</li>
+    <li>name-&gt;49e flotte de l’UNSC</li>
+    <li>name-&gt;50e flotte de l’UNSC</li>
+    <li>name-&gt;51e flotte de l’UNSC</li>
+    <li>name-&gt;52e flotte de l’UNSC</li>
+    <li>name-&gt;53e flotte de l’UNSC</li>
+    <li>name-&gt;54e flotte de l’UNSC</li>
+    <li>name-&gt;55e flotte de l’UNSC</li>
+    <li>name-&gt;56e flotte de l’UNSC</li>
+    <li>name-&gt;1er corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;2e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;3e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;4e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;5e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;6e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;7e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;8e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;9e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;10e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;11e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;12e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;13e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;14e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;15e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;16e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;17e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;18e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;19e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;20e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;21e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;22e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;23e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;24e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;25e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;26e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;27e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;28e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;29e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;30e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;31e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;32e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;33e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;34e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;35e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;36e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;37e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;38e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;39e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;40e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;41e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;42e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;43e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;44e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;45e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;46e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;47e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;48e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;49e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;50e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;51e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;52e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;53e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;54e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;55e corps expéditionnaire des marines de l’UNSC</li>
+    <li>name-&gt;56e corps expéditionnaire des marines de l’UNSC</li>
+  </HALO_UNSC_NamerFaction.rulePack.rulesStrings>
+  <HALO_UNSC_NamerFactionBases.rulePack.rulesStrings>
+    <li>name-&gt;Avant-poste militaire [nameB]</li>
+    <li>nameB-&gt;alfa</li>
+    <li>nameB-&gt;bravo</li>
+    <li>nameB-&gt;charlie</li>
+    <li>nameB-&gt;delta</li>
+    <li>nameB-&gt;echo</li>
+    <li>nameB-&gt;foxtrot</li>
+    <li>nameB-&gt;golf</li>
+    <li>nameB-&gt;hotel</li>
+    <li>nameB-&gt;india</li>
+    <li>nameB-&gt;juliett</li>
+    <li>nameB-&gt;kilo</li>
+    <li>nameB-&gt;lima</li>
+    <li>nameB-&gt;mike</li>
+    <li>nameB-&gt;november</li>
+    <li>nameB-&gt;oscar</li>
+    <li>nameB-&gt;papa</li>
+    <li>nameB-&gt;quebec</li>
+    <li>nameB-&gt;romeo</li>
+    <li>nameB-&gt;sierra</li>
+    <li>nameB-&gt;tango</li>
+    <li>nameB-&gt;uniform</li>
+    <li>nameB-&gt;victor</li>
+    <li>nameB-&gt;whiskey</li>
+    <li>nameB-&gt;xray</li>
+    <li>nameB-&gt;yankee</li>
+    <li>nameB-&gt;zulu</li>
+  </HALO_UNSC_NamerFactionBases.rulePack.rulesStrings>
+</LanguageData>

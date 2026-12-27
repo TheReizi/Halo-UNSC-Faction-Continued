@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HALO_UNSC_MjolnirShield>묠니르 보호막 완전 충전 시간 (재시작 필요)</HALO_UNSC_MjolnirShield>
+  <HALO_UNSC_MjolnirShield_Tip>공격받는 동안에도 충전됩니다. 보호막이 파괴되면 설정과 관계없이 약 53초 동안 작동하지 않습니다.</HALO_UNSC_MjolnirShield_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge2s>2초 (원본)</HALO_UNSC_MjolnirShield_Recharge2s>
+  <HALO_UNSC_MjolnirShield_Recharge2s_Tip>매초 보호막이 50% 회복됩니다.</HALO_UNSC_MjolnirShield_Recharge2s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge10s>10초</HALO_UNSC_MjolnirShield_Recharge10s>
+  <HALO_UNSC_MjolnirShield_Recharge10s_Tip>매초 보호막이 10% 회복됩니다.</HALO_UNSC_MjolnirShield_Recharge10s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge20s>20초 (기본값)</HALO_UNSC_MjolnirShield_Recharge20s>
+  <HALO_UNSC_MjolnirShield_Recharge20s_Tip>매초 보호막이 5% 회복됩니다.</HALO_UNSC_MjolnirShield_Recharge20s_Tip>
+  <HALO_UNSC_MjolnirShield_Recharge40s>40초</HALO_UNSC_MjolnirShield_Recharge40s>
+  <HALO_UNSC_MjolnirShield_Recharge40s_Tip>매초 보호막이 2.5% 회복됩니다.</HALO_UNSC_MjolnirShield_Recharge40s_Tip>
+</LanguageData>

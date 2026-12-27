@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Assembler.description>UNSCの機械や武器、弾薬などの装備・部品を組み立てる作業台。</HALO_UNSC_Assembler.description>
+  <HALO_UNSC_Assembler.label>UNSC組立作業台</HALO_UNSC_Assembler.label>
+  <HALO_UNSC_BR55_BR.description>ミスリア兵器廠製のバトルライフルです。2倍スコープと36発弾倉を備え、9.5×40mm弾を3点バーストで発射します。小型ながら遠距離でも威力が高く、開戦直後から多くの部隊でマークスマンライフルに代わりました。</HALO_UNSC_BR55_BR.description>
+  <HALO_UNSC_BR55_BR.label>BR55バトルライフル</HALO_UNSC_BR55_BR.label>
+  <HALO_UNSC_BiofoamCanister.description>UNSC兵が携行する応急処置用の発泡剤です。傷口に注入すると膨らんで固まり、出血をほぼ止めます。痛みを和らげ、組織の再生も促します。\n\n約2時間で分解するため、重傷には医師の治療が必要です。</HALO_UNSC_BiofoamCanister.description>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>{0}を注入する</HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>
+  <HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>{0}を注入中。</HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>
+  <HALO_UNSC_BiofoamCanister.label>バイオフォーム容器</HALO_UNSC_BiofoamCanister.label>
+  <HALO_UNSC_Bullet_AIE486H.label>AIE-486Hの弾丸</HALO_UNSC_Bullet_AIE486H.label>
+  <HALO_UNSC_Bullet_BR55_BR.label>BR55の弾丸</HALO_UNSC_Bullet_BR55_BR.label>
+  <HALO_UNSC_Bullet_M319_GL.label>M319の爆発</HALO_UNSC_Bullet_M319_GL.label>
+  <HALO_UNSC_Bullet_M392_DMR.label>M392の弾丸</HALO_UNSC_Bullet_M392_DMR.label>
+  <HALO_UNSC_Bullet_M41_RL.label>M41 SPNKRの爆発</HALO_UNSC_Bullet_M41_RL.label>
+  <HALO_UNSC_Bullet_M46Vulcan.label>M46 Vulcanの弾丸</HALO_UNSC_Bullet_M46Vulcan.label>
+  <HALO_UNSC_Bullet_M6G_Pistol.label>M6Gの弾丸</HALO_UNSC_Bullet_M6G_Pistol.label>
+  <HALO_UNSC_Bullet_M739_LMG.label>M739 SAWの弾丸</HALO_UNSC_Bullet_M739_LMG.label>
+  <HALO_UNSC_Bullet_M7_SMG.label>M7の弾丸</HALO_UNSC_Bullet_M7_SMG.label>
+  <HALO_UNSC_Bullet_M90_Shotgun.label>M90 CAWSの爆発</HALO_UNSC_Bullet_M90_Shotgun.label>
+  <HALO_UNSC_Bullet_MA37_AR.label>MA37の弾丸</HALO_UNSC_Bullet_MA37_AR.label>
+  <HALO_UNSC_Bullet_MA5B_AR.label>MA5Bの弾丸</HALO_UNSC_Bullet_MA5B_AR.label>
+  <HALO_UNSC_Bullet_MK50_Pistol.label>MK50 Sidekickの弾丸</HALO_UNSC_Bullet_MK50_Pistol.label>
+  <HALO_UNSC_Bullet_SRS99_AM.label>SRS99の弾丸</HALO_UNSC_Bullet_SRS99_AM.label>
+  <HALO_UNSC_Bullet_VK78_DMR.label>VK78 Commandoの弾丸</HALO_UNSC_Bullet_VK78_DMR.label>
+  <HALO_UNSC_M319_GL.description>陸軍歩兵に長年愛用されてきたミスリア兵器廠製の中折れ式単発40mmグレネードランチャーです。制式40mm弾すべてに対応します。コヴナント戦争では榴弾と、車両やシールドを無力化するEMP弾が多用されました。</HALO_UNSC_M319_GL.description>
+  <HALO_UNSC_M319_GL.label>M319グレネードランチャー</HALO_UNSC_M319_GL.label>
+  <HALO_UNSC_M392_DMR.description>UNSC陸軍で50年以上使われたミスリア兵器廠製の半自動ブルパップ式マークスマンライフルです。3倍スマートリンク照準器と7.62×51mm徹甲弾用の15発弾倉を備えます。他軍種がBR55に移行する中、陸軍では反乱期から終戦までほぼそのまま使われました。</HALO_UNSC_M392_DMR.description>
+  <HALO_UNSC_M392_DMR.label>M392マークスマンライフル</HALO_UNSC_M392_DMR.label>
+  <HALO_UNSC_M41_RL.description>UNSCで最も普及したミスリア兵器廠製の肩撃ち式二連装ロケットランチャー、SPNKrです。再装填までに102mmロケットを2発発射し、装甲車両を破壊したり歩兵を散らしたりできます。</HALO_UNSC_M41_RL.description>
+  <HALO_UNSC_M41_RL.label>M41 SPNKRロケットランチャー</HALO_UNSC_M41_RL.label>
+  <HALO_UNSC_M6G_Pistol.description>ミスリア兵器廠製M6シリーズの半自動マグナムで、UNSCの制式拳銃です。12.7×40mm弾を8発装填し、2倍スマートリンク照準器を備えます。コヴナント戦争では陸軍がM6G、海兵隊がほぼ同型のM6G2を使いました。</HALO_UNSC_M6G_Pistol.description>
+  <HALO_UNSC_M6G_Pistol.label>M6Gピストル</HALO_UNSC_M6G_Pistol.label>
+  <HALO_UNSC_M739_LMG.description>ミスリア兵器廠製のUNSC分隊支援用軽機関銃です。72発ドラム弾倉にはアサルトライフルと同じ7.62×51mm弾を使用し、持続射撃で敵を釘付けにします。</HALO_UNSC_M739_LMG.description>
+  <HALO_UNSC_M739_LMG.label>M739 SAW軽機関銃</HALO_UNSC_M739_LMG.label>
+  <HALO_UNSC_M7S_SMG.description>消音器と銃身下のライト、レーザーを備えた特殊作戦用M7です。スマートリンク照準器がヘルメットに照準点を映します。5×23mmケースレス弾を60発装填できます。</HALO_UNSC_M7S_SMG.description>
+  <HALO_UNSC_M7S_SMG.label>M7Sサブマシンガン</HALO_UNSC_M7S_SMG.label>
+  <HALO_UNSC_M7_SMG.description>ミスリア兵器廠製の小型全自動短機関銃です。5×23mmケースレス弾を60発装填できます。元は車両乗員の非常用でしたが、反乱期の艦内戦や市街戦で双方に好まれました。コヴナント戦争後はM20に交代しました。</HALO_UNSC_M7_SMG.description>
+  <HALO_UNSC_M7_SMG.label>M7サブマシンガン</HALO_UNSC_M7_SMG.label>
+  <HALO_UNSC_M90_Shotgun.description>ウェポン・システム・テクノロジー製のポンプ式散弾銃です。8番マグナム弾を12発装填でき、一般的なUNSC散弾銃の倍の装弾数を誇ります。海兵隊の艦内戦で何十年も愛用されてきました。</HALO_UNSC_M90_Shotgun.description>
+  <HALO_UNSC_M90_Shotgun.label>M90 CAWSショットガン</HALO_UNSC_M90_Shotgun.label>
+  <HALO_UNSC_M9Frag.description>UNSCの全軍種が使うM9高性能破片手榴弾です。爆発すると金属の外殻が飛び散り、大半の歩兵用防具を貫きます。</HALO_UNSC_M9Frag.description>
+  <HALO_UNSC_M9Frag.label>M9破片手榴弾</HALO_UNSC_M9Frag.label>
+  <HALO_UNSC_MA37_AR.description>ミスリア兵器廠製のUNSC陸軍制式アサルトライフルです。7.62×51mm徹甲弾を32発装填し、全自動で発射します。海兵隊がMA5に移行した後も陸軍はMA37を使い続け、リーチ防衛戦の主力となりました。</HALO_UNSC_MA37_AR.description>
+  <HALO_UNSC_MA37_AR.label>MA37アサルトライフル</HALO_UNSC_MA37_AR.label>
+  <HALO_UNSC_MA5B_AR.description>ミスリア兵器廠製MA5の小型初期型です。7.62×51mm徹甲弾を60発装填し、全自動で発射します。後期型より精度は劣りますが、小ささと装弾数を生かし、反乱期やコヴナント戦争で艦の防衛や移乗攻撃を支えました。</HALO_UNSC_MA5B_AR.description>
+  <HALO_UNSC_MA5B_AR.label>MA5Bアサルトライフル</HALO_UNSC_MA5B_AR.label>
+  <HALO_UNSC_MK50_Pistol.description>エマーソン・タクティカル・システムズ製の小型半自動拳銃です。10mm弾を12発装填できます。M6マグナムより低威力ですが、近距離で素早く正確に撃てるため、戦後はスパルタンや特殊部隊に普及しました。</HALO_UNSC_MK50_Pistol.description>
+  <HALO_UNSC_MK50_Pistol.label>MK50 Sidekickピストル</HALO_UNSC_MK50_Pistol.label>
+  <HALO_UNSC_MarineArmor.description>胴、肩、すねを防弾板で守るUNSC海兵隊の戦闘服です。通常の銃弾には強いものの、プラズマにはすぐ焼き抜かれます。</HALO_UNSC_MarineArmor.description>
+  <HALO_UNSC_MarineArmor.label>海兵隊アーマー</HALO_UNSC_MarineArmor.label>
+  <HALO_UNSC_MarineHelmet_Advanced.description>海兵隊の戦闘服には装甲と同じ色の制式CH252ヘルメットが付属する。戦術ホログラム接眼鏡、記録装置、ブームマイク、偏光ゴーグル、ライト、暗視装置を取り付けられる。寒冷地でも温帯でも目出し帽を使うことがあり、危険な環境ではS90などのガスマスクを装着する。</HALO_UNSC_MarineHelmet_Advanced.description>
+  <HALO_UNSC_MarineHelmet_Advanced.label>UNSC海兵隊改良型ヘルメット</HALO_UNSC_MarineHelmet_Advanced.label>
+  <HALO_UNSC_MarineHelmet_Marksman.description>海兵隊の戦闘服には装甲と同じ色の制式CH252ヘルメットが付属する。戦術ホログラム接眼鏡、記録装置、ブームマイク、偏光ゴーグル、ライト、暗視装置を取り付けられる。寒冷地でも温帯でも目出し帽を使うことがあり、危険な環境ではS90などのガスマスクを装着する。</HALO_UNSC_MarineHelmet_Marksman.description>
+  <HALO_UNSC_MarineHelmet_Marksman.label>UNSC海兵隊マークスマンヘルメット</HALO_UNSC_MarineHelmet_Marksman.label>
+  <HALO_UNSC_MarineHelmet_Regular.description>防具と同じ塗装を施したUNSC海兵隊の制式ヘルメットです。戦術用単眼鏡、カメラ、無線マイク、ライト、暗視装置を取り付けられます。</HALO_UNSC_MarineHelmet_Regular.description>
+  <HALO_UNSC_MarineHelmet_Regular.label>UNSC海兵隊ヘルメット</HALO_UNSC_MarineHelmet_Regular.label>
+  <HALO_UNSC_MarineHelmet_Reinforced.description>海兵隊の戦闘服には装甲と同じ色の制式CH252ヘルメットが付属する。戦術ホログラム接眼鏡、記録装置、ブームマイク、偏光ゴーグル、ライト、暗視装置を取り付けられる。寒冷地でも温帯でも目出し帽を使うことがあり、危険な環境ではS90などのガスマスクを装着する。</HALO_UNSC_MarineHelmet_Reinforced.description>
+  <HALO_UNSC_MarineHelmet_Reinforced.label>UNSC海兵隊強化ヘルメット</HALO_UNSC_MarineHelmet_Reinforced.label>
+  <HALO_UNSC_MjolnirArmor.description>海軍情報局の素材部門がスパルタンII計画と並行して開発した強化装甲です。小型核融合炉で重さ半トンの複合装甲を駆動します。安全に着用できるのは強化を受けたスパルタンだけです。密閉構造が真空、毒物、放射線を防ぎ、動力付きインナースーツは2トンの物を持ち上げる力と常人を超える反応速度を与えます。後期型には鹵獲したコヴナントの技術を利用したエネルギーシールドが加わりました。</HALO_UNSC_MjolnirArmor.description>
+  <HALO_UNSC_MjolnirArmor.label>ミョルニル・アーマー</HALO_UNSC_MjolnirArmor.label>
+  <HALO_UNSC_MjolnirHelmet.description>ミョルニル・アーマーの密閉式ヘルメットです。真空、毒ガス、放射線から着用者を守り、装甲のコンピューターとUNSCの戦闘ネットワークに接続します。</HALO_UNSC_MjolnirHelmet.description>
+  <HALO_UNSC_MjolnirHelmet.label>ミョルニル・ヘルメット</HALO_UNSC_MjolnirHelmet.label>
+  <HALO_UNSC_ODSTArmor.description>軌道降下に耐えるよう設計されたODSTアーマーです。短時間の真空に耐え、体温を保ち、銃弾や大気圏突入時の熱、コヴナントのエネルギー兵器から着用者を守ります。</HALO_UNSC_ODSTArmor.description>
+  <HALO_UNSC_ODSTArmor.label>ODSTアーマー</HALO_UNSC_ODSTArmor.label>
+  <HALO_UNSC_ODSTHelmet.description>ODSTの密閉式ヘルメットです。チタン製の外殻に放熱処理を施し、内側に緩衝材を備えます。15分間の空気を蓄え、偏光バイザーで顔を隠せます。</HALO_UNSC_ODSTHelmet.description>
+  <HALO_UNSC_ODSTHelmet.label>ODSTヘルメット</HALO_UNSC_ODSTHelmet.label>
+  <HALO_UNSC_Proj_M9Frag.label>M9破片手榴弾</HALO_UNSC_Proj_M9Frag.label>
+  <HALO_UNSC_ResearchTerminal.description>近くの研究台に接続することで研究速度が向上し、高度な研究やUNSCの技術を利用できるようになる。</HALO_UNSC_ResearchTerminal.description>
+  <HALO_UNSC_ResearchTerminal.label>UNSC研究端末</HALO_UNSC_ResearchTerminal.label>
+  <HALO_UNSC_SRS99_AM.description>2521年からUNSCの制式狙撃銃として使われているミスリア兵器廠製の半自動対物ライフルです。14.5×114mm徹甲弾を4発装填し、最大10倍のオラクルスコープを備えます。一撃でシールドと重装甲を貫き、遠距離から車両を無力化します。</HALO_UNSC_SRS99_AM.description>
+  <HALO_UNSC_SRS99_AM.label>SRS99スナイパーライフル</HALO_UNSC_SRS99_AM.label>
+  <HALO_UNSC_TurretGun_AIE486H.description>三脚に据え付けた轟音を放つ三銃身の重機関銃です。7.62×51mm弾を弾帯から給弾します。海兵隊員はその殺傷力だけでなく、敵を恐れさせる音も気に入っています。</HALO_UNSC_TurretGun_AIE486H.description>
+  <HALO_UNSC_TurretGun_AIE486H.label>AIE-486H機関銃</HALO_UNSC_TurretGun_AIE486H.label>
+  <HALO_UNSC_TurretGun_M46Vulcan.description>バルカンは12.7×99mm弾をベルト給弾する電動多銃身の軽対空砲です。元は辺境の前哨基地を守るために開発され、ワートホグの搭載砲として有名になりました。M46はUNSCで最も普及した型です。</HALO_UNSC_TurretGun_M46Vulcan.description>
+  <HALO_UNSC_TurretGun_M46Vulcan.label>M46 Vulcan機関銃</HALO_UNSC_TurretGun_M46Vulcan.label>
+  <HALO_UNSC_Turret_AIE486H.description>三脚に据え付けた轟音を放つ三銃身の重機関銃です。7.62×51mm弾を弾帯から給弾します。海兵隊員はその殺傷力だけでなく、敵を恐れさせる音も気に入っています。</HALO_UNSC_Turret_AIE486H.description>
+  <HALO_UNSC_Turret_AIE486H.label>AIE486H</HALO_UNSC_Turret_AIE486H.label>
+  <HALO_UNSC_Turret_M46Vulcan.description>バルカンは12.7×99mm弾をベルト給弾する電動多銃身の軽対空砲です。元は辺境の前哨基地を守るために開発され、ワートホグの搭載砲として有名になりました。M46はUNSCで最も普及した型です。</HALO_UNSC_Turret_M46Vulcan.description>
+  <HALO_UNSC_Turret_M46Vulcan.label>M46 Vulcan</HALO_UNSC_Turret_M46Vulcan.label>
+  <HALO_UNSC_VK78_DMR.description>辺境の植民地軍を長く支えたヴァカラ社製自動小銃です。6.5×48mm弾を20発装填し、2倍スコープを備えます。海兵隊の新型は照準時に単射に切り替わります。UNSCでは珍しくブルパップ式ではありません。</HALO_UNSC_VK78_DMR.description>
+  <HALO_UNSC_VK78_DMR.label>VK78 Commandoライフル</HALO_UNSC_VK78_DMR.label>
+</LanguageData>

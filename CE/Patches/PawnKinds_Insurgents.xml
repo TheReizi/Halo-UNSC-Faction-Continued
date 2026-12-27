@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Without a backpack or tactical vest these insurgents have no room for spare magazines.
+       CE gives StrangerInBlack a required backpack the same way. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnKindDef[defName="HALO_UNSC_Insurgent_Gunner" or defName="HALO_UNSC_Insurgent_Sniper" or defName="HALO_UNSC_Insurgent_Heavy" or defName="HALO_UNSC_Insurgent_Elite"]</xpath>
+    <value>
+      <apparelRequired>
+        <li>CE_Apparel_Backpack</li>
+      </apparelRequired>
+    </value>
+  </Operation>
+
+</Patch>

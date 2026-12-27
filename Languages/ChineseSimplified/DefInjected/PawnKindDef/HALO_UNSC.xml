@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HALO_UNSC_Insurgent.label>叛军射手</HALO_UNSC_Insurgent.label>
+  <HALO_UNSC_InsurgentBoss.label>叛军头目</HALO_UNSC_InsurgentBoss.label>
+  <HALO_UNSC_InsurgentBoss.labelPlural>头目</HALO_UNSC_InsurgentBoss.labelPlural>
+  <HALO_UNSC_Insurgent_Elite.label>叛军精英</HALO_UNSC_Insurgent_Elite.label>
+  <HALO_UNSC_Insurgent_Grenadier_Destructive.label>叛军掷弹兵</HALO_UNSC_Insurgent_Grenadier_Destructive.label>
+  <HALO_UNSC_Insurgent_Gunner.label>叛军雇佣兵</HALO_UNSC_Insurgent_Gunner.label>
+  <HALO_UNSC_Insurgent_Heavy.label>叛军重装兵</HALO_UNSC_Insurgent_Heavy.label>
+  <HALO_UNSC_Insurgent_Scavenger.label>叛军拾荒者</HALO_UNSC_Insurgent_Scavenger.label>
+  <HALO_UNSC_Insurgent_Sniper.label>叛军狙击手</HALO_UNSC_Insurgent_Sniper.label>
+  <HALO_UNSC_Leader.label>UNSC指挥官</HALO_UNSC_Leader.label>
+  <HALO_UNSC_Leader.labelPlural>斯巴达战士</HALO_UNSC_Leader.labelPlural>
+  <HALO_UNSC_MarineElite.label>UNSC陆战队精英</HALO_UNSC_MarineElite.label>
+  <HALO_UNSC_MarineElite.labelPlural>UNSC陆战队精英</HALO_UNSC_MarineElite.labelPlural>
+  <HALO_UNSC_MarineElite_Acidifier.label>UNSC陆战队精英</HALO_UNSC_MarineElite_Acidifier.label>
+  <HALO_UNSC_MarineElite_Acidifier.labelPlural>UNSC陆战队精英</HALO_UNSC_MarineElite_Acidifier.labelPlural>
+  <HALO_UNSC_MarineGunner.label>UNSC陆战队射手</HALO_UNSC_MarineGunner.label>
+  <HALO_UNSC_MarineGunner.labelPlural>UNSC陆战队射手</HALO_UNSC_MarineGunner.labelPlural>
+  <HALO_UNSC_MarineGunner_Acidifier.label>UNSC陆战队射手</HALO_UNSC_MarineGunner_Acidifier.label>
+  <HALO_UNSC_MarineGunner_Acidifier.labelPlural>UNSC陆战队射手</HALO_UNSC_MarineGunner_Acidifier.labelPlural>
+  <HALO_UNSC_MarineHeavy.label>UNSC陆战队重装兵</HALO_UNSC_MarineHeavy.label>
+  <HALO_UNSC_MarineHeavy.labelPlural>UNSC陆战队重装兵</HALO_UNSC_MarineHeavy.labelPlural>
+  <HALO_UNSC_MarineHeavy_Acidifier.label>UNSC陆战队重装兵</HALO_UNSC_MarineHeavy_Acidifier.label>
+  <HALO_UNSC_MarineHeavy_Acidifier.labelPlural>UNSC陆战队重装兵</HALO_UNSC_MarineHeavy_Acidifier.labelPlural>
+  <HALO_UNSC_MjolnirElite.label>斯巴达战士</HALO_UNSC_MjolnirElite.label>
+  <HALO_UNSC_MjolnirElite.labelPlural>斯巴达战士</HALO_UNSC_MjolnirElite.labelPlural>
+  <HALO_UNSC_MjolnirElite_Acidifier.label>斯巴达战士</HALO_UNSC_MjolnirElite_Acidifier.label>
+  <HALO_UNSC_MjolnirElite_Acidifier.labelPlural>斯巴达战士</HALO_UNSC_MjolnirElite_Acidifier.labelPlural>
+  <HALO_UNSC_ODSTElite.label>地狱伞兵精英</HALO_UNSC_ODSTElite.label>
+  <HALO_UNSC_ODSTElite.labelPlural>地狱伞兵精英</HALO_UNSC_ODSTElite.labelPlural>
+  <HALO_UNSC_ODSTElite_Acidifier.label>地狱伞兵精英</HALO_UNSC_ODSTElite_Acidifier.label>
+  <HALO_UNSC_ODSTElite_Acidifier.labelPlural>地狱伞兵精英</HALO_UNSC_ODSTElite_Acidifier.labelPlural>
+  <HALO_UNSC_ODSTGunner.label>地狱伞兵射手</HALO_UNSC_ODSTGunner.label>
+  <HALO_UNSC_ODSTGunner_Acidifier.label>地狱伞兵射手</HALO_UNSC_ODSTGunner_Acidifier.label>
+  <HALO_UNSC_ODSTHeavy.label>地狱伞兵重装兵</HALO_UNSC_ODSTHeavy.label>
+  <HALO_UNSC_ODSTHeavy.labelPlural>地狱伞兵重装兵</HALO_UNSC_ODSTHeavy.labelPlural>
+  <HALO_UNSC_ODSTHeavy_Acidifier.label>地狱伞兵重装兵</HALO_UNSC_ODSTHeavy_Acidifier.label>
+  <HALO_UNSC_ODSTHeavy_Acidifier.labelPlural>地狱伞兵重装兵</HALO_UNSC_ODSTHeavy_Acidifier.labelPlural>
+  <HALO_UNSC_Trader.label>UNSC商人</HALO_UNSC_Trader.label>
+</LanguageData>
