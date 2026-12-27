@@ -40,6 +40,11 @@
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
+					<thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+					<count>5</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
 					<thingDef>ComponentIndustrial</thingDef>
 					<count>30</count>
 				</li>

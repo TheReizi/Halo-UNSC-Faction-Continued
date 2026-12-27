@@ -44,13 +44,18 @@
     <combatEnhancingDrugsChance>0.05</combatEnhancingDrugsChance>
     <combatEnhancingDrugsCount>0~2</combatEnhancingDrugsCount>
     <inventoryOptions>
-      <skipChance>0.9</skipChance>
-      <subOptionsChooseOne>
+      <subOptionsTakeAll>
         <li>
           <thingDef>MedicineIndustrial</thingDef>
           <countRange>1</countRange>
+          <skipChance>0.9</skipChance>
         </li>
-      </subOptionsChooseOne>
+        <li>
+          <thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
+      </subOptionsTakeAll>
     </inventoryOptions>
     <skills>
       <li>
@@ -67,6 +72,50 @@
 
   <PawnKindDef ParentName="HALO_UNSC_MarineGunnerBase">
     <defName>HALO_UNSC_MarineGunner_Acidifier</defName>
+    <techHediffsRequired>
+      <li>DeathAcidifier</li>
+    </techHediffsRequired>
+    <initialResistanceRange>10~16</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineGunnerBase" Name="HALO_UNSC_MarineMedicBase" Abstract="True">
+    <label>UNSC marine medic</label>
+    <labelPlural>UNSC marine medics</labelPlural>
+    <weaponTags Inherit="False">
+      <li>HALO_UNSC_SMG</li>
+      <li>HALO_UNSC_Pistol</li>
+    </weaponTags>
+    <!-- Added to Violent from the base, so no backstory or trait can stop a medic from doctoring. -->
+    <requiredWorkTags>
+      <li>Caring</li>
+    </requiredWorkTags>
+    <inventoryOptions Inherit="False">
+      <subOptionsTakeAll>
+        <li>
+          <thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+          <countRange>2~3</countRange>
+        </li>
+        <li>
+          <thingDef>MedicineIndustrial</thingDef>
+          <countRange>2~3</countRange>
+        </li>
+      </subOptionsTakeAll>
+    </inventoryOptions>
+    <skills>
+      <li>
+        <skill>Medicine</skill>
+        <range>8~16</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineMedicBase">
+    <defName>HALO_UNSC_MarineMedic</defName>
+    <initialResistanceRange>6~10</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineMedicBase">
+    <defName>HALO_UNSC_MarineMedic_Acidifier</defName>
     <techHediffsRequired>
       <li>DeathAcidifier</li>
     </techHediffsRequired>
@@ -91,6 +140,15 @@
       <li>HALO_UNSC_LMG</li>
       <li>HALO_UNSC_GL</li>
     </weaponTags>
+    <inventoryOptions>
+      <subOptionsTakeAll>
+        <li>
+          <thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
+      </subOptionsTakeAll>
+    </inventoryOptions>
     <initialResistanceRange>14~23</initialResistanceRange>
   </PawnKindDef>
 
@@ -147,13 +205,18 @@
     <labelPlural>elite UNSC marines</labelPlural>
     <itemQuality>Good</itemQuality>
     <inventoryOptions>
-      <skipChance>0.9</skipChance>
-      <subOptionsChooseOne>
+      <subOptionsTakeAll>
         <li>
           <thingDef>MedicineIndustrial</thingDef>
           <countRange>1</countRange>
+          <skipChance>0.9</skipChance>
         </li>
-      </subOptionsChooseOne>
+        <li>
+          <thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
+      </subOptionsTakeAll>
     </inventoryOptions>
   </PawnKindDef>
 
