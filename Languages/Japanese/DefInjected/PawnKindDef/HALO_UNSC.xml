@@ -19,6 +19,14 @@
   <HALO_UNSC_MarineGunner.labelPlural>UNSC海兵隊射手</HALO_UNSC_MarineGunner.labelPlural>
   <HALO_UNSC_MarineGunner_Acidifier.label>UNSC海兵隊射手</HALO_UNSC_MarineGunner_Acidifier.label>
   <HALO_UNSC_MarineGunner_Acidifier.labelPlural>UNSC海兵隊射手</HALO_UNSC_MarineGunner_Acidifier.labelPlural>
+  <HALO_UNSC_MarineSniper.label>UNSC海兵隊狙撃手</HALO_UNSC_MarineSniper.label>
+  <HALO_UNSC_MarineSniper.labelPlural>UNSC海兵隊狙撃手</HALO_UNSC_MarineSniper.labelPlural>
+  <HALO_UNSC_MarineSniper_Acidifier.label>UNSC海兵隊狙撃手</HALO_UNSC_MarineSniper_Acidifier.label>
+  <HALO_UNSC_MarineSniper_Acidifier.labelPlural>UNSC海兵隊狙撃手</HALO_UNSC_MarineSniper_Acidifier.labelPlural>
+  <HALO_UNSC_MarineSpotter.label>UNSC海兵隊観測手</HALO_UNSC_MarineSpotter.label>
+  <HALO_UNSC_MarineSpotter.labelPlural>UNSC海兵隊観測手</HALO_UNSC_MarineSpotter.labelPlural>
+  <HALO_UNSC_MarineSpotter_Acidifier.label>UNSC海兵隊観測手</HALO_UNSC_MarineSpotter_Acidifier.label>
+  <HALO_UNSC_MarineSpotter_Acidifier.labelPlural>UNSC海兵隊観測手</HALO_UNSC_MarineSpotter_Acidifier.labelPlural>
   <HALO_UNSC_MarineHeavy.label>UNSC海兵隊重火器兵</HALO_UNSC_MarineHeavy.label>
   <HALO_UNSC_MarineHeavy.labelPlural>UNSC海兵隊重火器兵</HALO_UNSC_MarineHeavy.labelPlural>
   <HALO_UNSC_MarineHeavy_Acidifier.label>UNSC海兵隊重火器兵</HALO_UNSC_MarineHeavy_Acidifier.label>

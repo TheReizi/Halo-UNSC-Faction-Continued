@@ -19,6 +19,14 @@
   <HALO_UNSC_MarineGunner.labelPlural>UNSC 해병 사수</HALO_UNSC_MarineGunner.labelPlural>
   <HALO_UNSC_MarineGunner_Acidifier.label>UNSC 해병 사수</HALO_UNSC_MarineGunner_Acidifier.label>
   <HALO_UNSC_MarineGunner_Acidifier.labelPlural>UNSC 해병 사수</HALO_UNSC_MarineGunner_Acidifier.labelPlural>
+  <HALO_UNSC_MarineSniper.label>UNSC 해병 저격수</HALO_UNSC_MarineSniper.label>
+  <HALO_UNSC_MarineSniper.labelPlural>UNSC 해병 저격수</HALO_UNSC_MarineSniper.labelPlural>
+  <HALO_UNSC_MarineSniper_Acidifier.label>UNSC 해병 저격수</HALO_UNSC_MarineSniper_Acidifier.label>
+  <HALO_UNSC_MarineSniper_Acidifier.labelPlural>UNSC 해병 저격수</HALO_UNSC_MarineSniper_Acidifier.labelPlural>
+  <HALO_UNSC_MarineSpotter.label>UNSC 해병 관측수</HALO_UNSC_MarineSpotter.label>
+  <HALO_UNSC_MarineSpotter.labelPlural>UNSC 해병 관측수</HALO_UNSC_MarineSpotter.labelPlural>
+  <HALO_UNSC_MarineSpotter_Acidifier.label>UNSC 해병 관측수</HALO_UNSC_MarineSpotter_Acidifier.label>
+  <HALO_UNSC_MarineSpotter_Acidifier.labelPlural>UNSC 해병 관측수</HALO_UNSC_MarineSpotter_Acidifier.labelPlural>
   <HALO_UNSC_MarineHeavy.label>UNSC 해병 중화기사수</HALO_UNSC_MarineHeavy.label>
   <HALO_UNSC_MarineHeavy.labelPlural>UNSC 해병 중화기사수</HALO_UNSC_MarineHeavy.labelPlural>
   <HALO_UNSC_MarineHeavy_Acidifier.label>UNSC 해병 중화기사수</HALO_UNSC_MarineHeavy_Acidifier.label>
