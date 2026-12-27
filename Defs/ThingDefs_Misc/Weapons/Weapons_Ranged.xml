@@ -460,10 +460,10 @@
     <statBases>
       <WorkToMake>43000</WorkToMake>
       <Mass>4.1</Mass>
-      <AccuracyTouch>0.63</AccuracyTouch>
+      <AccuracyTouch>0.75</AccuracyTouch>
       <AccuracyShort>0.73</AccuracyShort>
-      <AccuracyMedium>0.68</AccuracyMedium>
-      <AccuracyLong>0.58</AccuracyLong>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
       <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
     </statBases>
     <verbs>
@@ -472,7 +472,7 @@
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>HALO_UNSC_Bullet_MA5B_AR</defaultProjectile>
         <warmupTime>1.0</warmupTime>
-        <range>31</range>
+        <range>27</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
         <soundCast>HALO_UNSC_Shot_MA5B_AR</soundCast>
@@ -546,10 +546,10 @@
     <statBases>
       <WorkToMake>45000</WorkToMake>
       <Mass>4.0</Mass>
-      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyTouch>0.63</AccuracyTouch>
       <AccuracyShort>0.64</AccuracyShort>
-      <AccuracyMedium>0.45</AccuracyMedium>
-      <AccuracyLong>0.35</AccuracyLong>
+      <AccuracyMedium>0.68</AccuracyMedium>
+      <AccuracyLong>0.58</AccuracyLong>
       <RangedWeapon_Cooldown>2.30</RangedWeapon_Cooldown>
     </statBases>
     <verbs>
@@ -558,7 +558,7 @@
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>HALO_UNSC_Bullet_MA37_AR</defaultProjectile>
         <warmupTime>1.0</warmupTime>
-        <range>27</range>
+        <range>31</range>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
         <burstShotCount>5</burstShotCount>
         <soundCast>HALO_UNSC_Shot_MA37_AR</soundCast>

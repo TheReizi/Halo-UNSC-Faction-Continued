@@ -273,8 +273,8 @@
                 <defName>HALO_UNSC_MA5B_AR</defName>
                 <statBases>
                     <WorkToMake>31000</WorkToMake>
-                    <SightsEfficiency>1.1</SightsEfficiency>
-                    <ShotSpread>0.08</ShotSpread>
+                    <SightsEfficiency>1</SightsEfficiency>
+                    <ShotSpread>0.10</ShotSpread>
                     <SwayFactor>1.32</SwayFactor>
                     <Bulk>8</Bulk>
                     <Mass>3.8</Mass>
@@ -285,7 +285,7 @@
                     <hasStandardCommand>True</hasStandardCommand>
                     <defaultProjectile>Bullet_762x51mmUNSC_FMJ</defaultProjectile>
                     <warmupTime>1</warmupTime>
-                    <range>55</range>
+                    <range>48</range>
                     <burstShotCount>6</burstShotCount>
                     <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
                     <soundCast>HALO_UNSC_Shot_MA5B_AR</soundCast>
@@ -311,8 +311,8 @@
                 <defName>HALO_UNSC_MA37_AR</defName>
                 <statBases>
                     <WorkToMake>48000</WorkToMake>
-                    <SightsEfficiency>1</SightsEfficiency>
-                    <ShotSpread>0.10</ShotSpread>
+                    <SightsEfficiency>1.1</SightsEfficiency>
+                    <ShotSpread>0.08</ShotSpread>
                     <SwayFactor>1.30</SwayFactor>
                     <Bulk>7</Bulk>
                     <Mass>4.32</Mass>
@@ -326,7 +326,7 @@
                     <burstShotCount>6</burstShotCount>
                     <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
                     <warmupTime>1.0</warmupTime>
-                    <range>48</range>
+                    <range>55</range>
                     <soundCast>HALO_UNSC_Shot_MA37_AR</soundCast>
                     <soundCastTail>GunTail_Medium</soundCastTail>
                     <muzzleFlashScale>9</muzzleFlashScale>
