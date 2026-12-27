@@ -1,0 +1,30 @@
+name: Queue RimWorld tests
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  queue:
+    name: Submit commit to the private test runner
+    if: github.repository == 'TheReizi/Halo-UNSC-Faction-Continued' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    environment: rimworld-ci
+    steps:
+      - name: Request 1.4–1.7 with and without Combat Extended
+        shell: bash
+        env:
+          ENDPOINT: ${{ secrets.HALO_CI_ENDPOINT }}
+          TRIGGER: ${{ secrets.HALO_CI_TRIGGER }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]]
+          # Only queue the exact push. No checkout, repository credentials or test logs here.
+          curl --silent --show-error --fail --proto '=https' --max-time 60 \
+            --form-string "token=$TRIGGER" --form-string 'ref=main' \
+            --form-string "inputs[github_sha]=$GITHUB_SHA" \
+            --output /dev/null "$ENDPOINT"
+          echo "Submitted $GITHUB_SHA for eight checks. The results are recorded in GitLab CI." >> "$GITHUB_STEP_SUMMARY"
