@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Spartan Laser shot -->
+<HALO_UNSC_Bullet_SpartanLaser.label>tir laser Spartan</HALO_UNSC_Bullet_SpartanLaser.label>
+<!-- EN: Spartan Laser shot -->
+<HALO_UNSC_Bullet_SpartanLaser.description>Un tir laser Spartan.</HALO_UNSC_Bullet_SpartanLaser.description>
+
+<!-- EN: M6 Spartan Laser -->
+<HALO_UNSC_SpartanLaser.label>M6 laser Spartan</HALO_UNSC_SpartanLaser.label>
+<!-- EN: The M6 Grindell/Galilean nonlinear rifle, nicknamed the Spartan Laser after the soldiers who made it famous. This shoulder-fired, solid-state laser fires a pulse lasting a millionth of a second that burns through vehicle armor and hardened steel, and its 3x optics keep it accurate at very long range. -->
+<HALO_UNSC_SpartanLaser.description>Le fusil non linéaire M6 Grindell/Galilean, surnommé laser Spartan en référence aux soldats qui l'ont rendu célèbre. Ce laser à état solide, tiré depuis l'épaule, émet une impulsion d'une durée d'un millionième de seconde capable de transpercer le blindage des véhicules et l'acier trempé, tandis que son optique 3x lui assure une grande précision à très longue portée.</HALO_UNSC_SpartanLaser.description>
+<!-- EN: barrel -->
+<HALO_UNSC_SpartanLaser.tools.barrel.label>canon</HALO_UNSC_SpartanLaser.tools.barrel.label>
+<!-- EN: grip -->
+<HALO_UNSC_SpartanLaser.tools.grip.label>poignée</HALO_UNSC_SpartanLaser.tools.grip.label>
+<!-- EN: ZZZZZ -->
+<HALO_UNSC_SpartanLaser.verbs.Verb_ShootOneUse.label>M6 laser Spartan</HALO_UNSC_SpartanLaser.verbs.Verb_ShootOneUse.label>
+
+
+</LanguageData>

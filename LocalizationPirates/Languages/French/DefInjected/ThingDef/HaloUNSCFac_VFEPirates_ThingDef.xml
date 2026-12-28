@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: M247H Warcasket Machine Gun -->
+<HALO_UNSC_M247H_Warcasket.label>warcasket M247H mitrailleuse</HALO_UNSC_M247H_Warcasket.label>
+<!-- EN: A heavy machine gun firing 12.7x99mm high-velocity explosive rounds from a belt. It was once the core of colonial heavy weapons teams and is now used widely by the UNSC Army, often mounted on vehicles. This version is built for a warcasket. -->
+<HALO_UNSC_M247H_Warcasket.description>Une mitrailleuse lourde tirant des balles explosives à grande vitesse de calibre 12,7×99 mm à partir d'une bande. Elle constituait autrefois le cœur des équipes d'armes lourdes coloniales et est aujourd'hui largement utilisée par l'armée de l'UNSC, souvent montée sur des véhicules. Cette version est conçue pour un warcasket.</HALO_UNSC_M247H_Warcasket.description>
+<!-- EN: stock -->
+<HALO_UNSC_M247H_Warcasket.tools.stock.label>crosse</HALO_UNSC_M247H_Warcasket.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_M247H_Warcasket.tools.barrel.label>canon</HALO_UNSC_M247H_Warcasket.tools.barrel.label>
+<!-- EN: M247H Warcasket Machine Gun -->
+<HALO_UNSC_M247H_Warcasket.verbs.Verb_Shoot.label>warcasket M247H mitrailleuse</HALO_UNSC_M247H_Warcasket.verbs.Verb_Shoot.label>
+
+<!-- EN: warcasket M247H bullet -->
+<HALO_UNSC_Bullet_M247H_Warcasket.label>balle de warcasket M247H mitrailleuse</HALO_UNSC_Bullet_M247H_Warcasket.label>
+
+<!-- EN: M247H Warcasket Machine Gun -->
+<HALO_UNSC_M247H_Warcasket_OnFloor.label>warcasket M247H mitrailleuse</HALO_UNSC_M247H_Warcasket_OnFloor.label>
+<!-- EN: A heavy machine gun firing 12.7x99mm high-velocity explosive rounds from a belt. It was once the core of colonial heavy weapons teams and is now used widely by the UNSC Army, often mounted on vehicles. This version is built for a warcasket. -->
+<HALO_UNSC_M247H_Warcasket_OnFloor.description>Une mitrailleuse lourde tirant des balles explosives à grande vitesse de calibre 12,7×99 mm à partir d'une bande. Elle constituait autrefois le cœur des équipes d'armes lourdes coloniales et est aujourd'hui largement utilisée par l'armée de l'UNSC, souvent montée sur des véhicules. Cette version est conçue pour un warcasket.</HALO_UNSC_M247H_Warcasket_OnFloor.description>
+
+
+</LanguageData>

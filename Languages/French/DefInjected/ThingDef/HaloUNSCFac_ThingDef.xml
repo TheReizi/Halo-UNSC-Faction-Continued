@@ -1,0 +1,321 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: biofoam canister -->
+<HALO_UNSC_BiofoamCanister.label>cartouche de biomousse</HALO_UNSC_BiofoamCanister.label>
+<!-- EN: A canister of self-sealing medical foam, carried by UNSC troops as first aid. Injected into a wound, the foam expands to fill it and hardens, nearly stopping the bleeding. It also numbs pain and helps damaged tissue regrow.\n\nThe foam breaks down after about two hours, so serious injuries still need a doctor. -->
+<HALO_UNSC_BiofoamCanister.description>Une cartouche de mousse médicale auto-scellante, utilisée par les troupes de l'UNSC pour les premiers secours. Injectée dans une plaie, la mousse se dilate pour la combler, puis se solidifie, ce qui permet de stopper presque entièrement le saignement. Elle soulage également la douleur et favorise la régénération des tissus endommagés.\n\nLa mousse se décompose au bout d'environ deux heures, les blessures graves nécessitant donc toujours l'intervention d'un médecin.</HALO_UNSC_BiofoamCanister.description>
+<!-- EN: Inject {0} -->
+<HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>S'injecter une {0}</HALO_UNSC_BiofoamCanister.ingestible.ingestCommandString>
+<!-- EN: Injecting {0}. -->
+<HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>S'injecte la {0}.</HALO_UNSC_BiofoamCanister.ingestible.ingestReportString>
+
+
+<!-- EN: AIE-486H bullet -->
+<HALO_UNSC_Bullet_AIE486H.label>balle de AIE-486H</HALO_UNSC_Bullet_AIE486H.label>
+
+<!-- EN: M46 Vulcan bullet -->
+<HALO_UNSC_Bullet_M46Vulcan.label>balle de M46 Vulcan</HALO_UNSC_Bullet_M46Vulcan.label>
+
+<!-- EN: AIE486H -->
+<HALO_UNSC_Turret_AIE486H.label>AIE-486H</HALO_UNSC_Turret_AIE486H.label>
+<!-- EN: A loud, three-barrelled heavy machine gun on a tripod, firing 7.62x51mm rounds from a belt. Marines favour it as much for scaring the enemy as for killing them. -->
+<HALO_UNSC_Turret_AIE486H.description>Une mitrailleuse lourde à trois canons, très bruyante, montée sur un trépied, tirant des cartouches de 7,62×51 mm à partir d'une bande. Les marines l'apprécient autant pour effrayer l'ennemi que pour le tuer.</HALO_UNSC_Turret_AIE486H.description>
+<!-- EN: Barrel durability -->
+<HALO_UNSC_Turret_AIE486H.comps.CompRefuelable.fuelGizmoLabel>Durabilité des canons</HALO_UNSC_Turret_AIE486H.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<HALO_UNSC_Turret_AIE486H.comps.CompRefuelable.fuelLabel>nombre de tirs avant le changement des canons</HALO_UNSC_Turret_AIE486H.comps.CompRefuelable.fuelLabel>
+<!-- EN: Cannot shoot: Needs new barrels -->
+<HALO_UNSC_Turret_AIE486H.comps.CompRefuelable.outOfFuelMessage>Nécessite des nouveaux canons</HALO_UNSC_Turret_AIE486H.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: M46 Vulcan -->
+<HALO_UNSC_Turret_M46Vulcan.label>M46 Vulcan</HALO_UNSC_Turret_M46Vulcan.label>
+<!-- EN: The Vulcan: an electrically driven, multi-barrelled light anti-aircraft gun firing 12.7x99mm rounds from a belt. Best known mounted on Warthogs, it began as a defence gun for frontier outposts, and the M46 is the most common model in UNSC service. -->
+<HALO_UNSC_Turret_M46Vulcan.description>La mitrailleuse Vulcan : une mitrailleuse antiaérienne légère à plusieurs canons, à entraînement électrique, tirant des cartouches de 12,7×99 mm à partir d'une bande. Surtout connue pour être montée sur les Warthogs, elle a d'abord été conçue comme arme de défense pour les avant-postes frontaliers, le modèle M46 est le plus répandu au sein de l'UNSC.</HALO_UNSC_Turret_M46Vulcan.description>
+<!-- EN: Barrel durability -->
+<HALO_UNSC_Turret_M46Vulcan.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</HALO_UNSC_Turret_M46Vulcan.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<HALO_UNSC_Turret_M46Vulcan.comps.CompRefuelable.fuelLabel>nombre de tirs avant le changement du canon</HALO_UNSC_Turret_M46Vulcan.comps.CompRefuelable.fuelLabel>
+<!-- EN: Cannot shoot: Needs new barrel -->
+<HALO_UNSC_Turret_M46Vulcan.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</HALO_UNSC_Turret_M46Vulcan.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: AIE-486H Gun -->
+<HALO_UNSC_TurretGun_AIE486H.label>canon AIE-486H</HALO_UNSC_TurretGun_AIE486H.label>
+<!-- EN: A loud, three-barrelled heavy machine gun on a tripod, firing 7.62x51mm rounds from a belt. Marines favour it as much for scaring the enemy as for killing them. -->
+<HALO_UNSC_TurretGun_AIE486H.description>Une mitrailleuse lourde à trois canons, très bruyante, montée sur un trépied, tirant des cartouches de 7,62×51 mm à partir d'une bande. Les marines l'apprécient autant pour effrayer l'ennemi que pour le tuer.</HALO_UNSC_TurretGun_AIE486H.description>
+<!-- EN: AIE-486H Gun -->
+<HALO_UNSC_TurretGun_AIE486H.verbs.Verb_Shoot.label>canon AIE-486H</HALO_UNSC_TurretGun_AIE486H.verbs.Verb_Shoot.label>
+
+<!-- EN: M46 Vulcan Gun -->
+<HALO_UNSC_TurretGun_M46Vulcan.label>canon M46 Vulcan</HALO_UNSC_TurretGun_M46Vulcan.label>
+<!-- EN: The Vulcan: an electrically driven, multi-barrelled light anti-aircraft gun firing 12.7x99mm rounds from a belt. Best known mounted on Warthogs, it began as a defence gun for frontier outposts, and the M46 is the most common model in UNSC service. -->
+<HALO_UNSC_TurretGun_M46Vulcan.description>La mitrailleuse Vulcan : une mitrailleuse antiaérienne légère à plusieurs canons, à entraînement électrique, tirant des cartouches de 12,7×99 mm à partir d'une bande. Surtout connue pour être montée sur les Warthogs, elle a d'abord été conçue comme arme de défense pour les avant-postes frontaliers, le modèle M46 est le plus répandu au sein de l'UNSC.</HALO_UNSC_TurretGun_M46Vulcan.description>
+<!-- EN: M46 Vulcan Gun -->
+<HALO_UNSC_TurretGun_M46Vulcan.verbs.Verb_Shoot.label>canon M46 Vulcan</HALO_UNSC_TurretGun_M46Vulcan.verbs.Verb_Shoot.label>
+
+
+<!-- EN: UNSC assembler -->
+<HALO_UNSC_Assembler.label>assembleur UNSC</HALO_UNSC_Assembler.label>
+<!-- EN: A work station for assembling UNSC machinery, items or components like guns and ammunition. -->
+<HALO_UNSC_Assembler.description>Un poste de travail pour l'assemblage de machines, d'articles ou de composants de l'UNSC, comme les armes et les munitions.</HALO_UNSC_Assembler.description>
+
+<!-- EN: UNSC research terminal -->
+<HALO_UNSC_ResearchTerminal.label>terminal de recherche UNSC</HALO_UNSC_ResearchTerminal.label>
+<!-- EN: A structure which enables nearby research benches to investigate advanced projects, it increases research speed and allows for researching of UNSC technologies. -->
+<HALO_UNSC_ResearchTerminal.description>Une structure qui permet aux postes de recherche voisins d'étudier des projets avancés, elle augmente la vitesse de la recherche et permet d'étudier les technologies de l'UNSC.</HALO_UNSC_ResearchTerminal.description>
+
+
+<!-- EN: Marine Armor -->
+<HALO_UNSC_MarineArmor.label>armure de marine</HALO_UNSC_MarineArmor.label>
+<!-- EN: The battle dress of UNSC Marines, with ballistic plates over the torso, shoulders and shins. It stops ordinary bullets well, but plasma weapons burn through it quickly. -->
+<HALO_UNSC_MarineArmor.description>La tenue de combat des marines de l'UNSC, dotée de plaques balistiques au niveau du torse, des épaules et des tibias. Elle offre une bonne protection contre les balles ordinaires, mais les armes à plasma la transpercent rapidement.</HALO_UNSC_MarineArmor.description>
+
+<!-- EN: UNSC advanced marine helmet -->
+<HALO_UNSC_MarineHelmet_Advanced.label>casque de marine avancé UNSC</HALO_UNSC_MarineHelmet_Advanced.label>
+<!-- EN: The standard combat helmet of UNSC Marines, painted to match their body armor. It can be fitted with a tactical eyepiece, a camera, a radio microphone, a flashlight or night-vision gear. -->
+<HALO_UNSC_MarineHelmet_Advanced.description>Le casque de combat standard des marines de l'UNSC, peint dans la même teinte que leur gilet pare-balles. Il peut être équipé d'un viseur tactique, d'une caméra, d'un micro-radio, d'une lampe torche ou d'un dispositif de vision nocturne.</HALO_UNSC_MarineHelmet_Advanced.description>
+
+<!-- EN: UNSC marksman marine helmet -->
+<HALO_UNSC_MarineHelmet_Marksman.label>casque de marine de tireur d'élite UNSC</HALO_UNSC_MarineHelmet_Marksman.label>
+<!-- EN: The standard combat helmet of UNSC Marines, painted to match their body armor. It can be fitted with a tactical eyepiece, a camera, a radio microphone, a flashlight or night-vision gear. -->
+<HALO_UNSC_MarineHelmet_Marksman.description>Le casque de combat standard des marines de l'UNSC, peint dans la même teinte que leur gilet pare-balles. Il peut être équipé d'un viseur tactique, d'une caméra, d'un micro-radio, d'une lampe torche ou d'un dispositif de vision nocturne.</HALO_UNSC_MarineHelmet_Marksman.description>
+
+<!-- EN: UNSC marine helmet -->
+<HALO_UNSC_MarineHelmet_Regular.label>casque de marine UNSC</HALO_UNSC_MarineHelmet_Regular.label>
+<!-- EN: The standard combat helmet of UNSC Marines, painted to match their body armor. It can be fitted with a tactical eyepiece, a camera, a radio microphone, a flashlight or night-vision gear. -->
+<HALO_UNSC_MarineHelmet_Regular.description>Le casque de combat standard des marines de l'UNSC, peint dans la même teinte que leur gilet pare-balles. Il peut être équipé d'un viseur tactique, d'une caméra, d'un micro-radio, d'une lampe torche ou d'un dispositif de vision nocturne.</HALO_UNSC_MarineHelmet_Regular.description>
+
+<!-- EN: UNSC reinforced marine helmet -->
+<HALO_UNSC_MarineHelmet_Reinforced.label>casque de marine renforcé UNSC</HALO_UNSC_MarineHelmet_Reinforced.label>
+<!-- EN: The standard combat helmet of UNSC Marines, painted to match their body armor. It can be fitted with a tactical eyepiece, a camera, a radio microphone, a flashlight or night-vision gear. -->
+<HALO_UNSC_MarineHelmet_Reinforced.description>Le casque de combat standard des marines de l'UNSC, peint dans la même teinte que leur gilet pare-balles. Il peut être équipé d'un viseur tactique, d'une caméra, d'un micro-radio, d'une lampe torche ou d'un dispositif de vision nocturne.</HALO_UNSC_MarineHelmet_Reinforced.description>
+
+
+<!-- EN: Mjolnir Armor -->
+<HALO_UNSC_MjolnirArmor.label>armure Mjolnir</HALO_UNSC_MjolnirArmor.label>
+<!-- EN: Mjolnir powered assault armor, designed alongside the SPARTAN-II program and built by the Office of Naval Intelligence's Materials Group. Half a ton of dense composite plating runs on a compact fusion reactor, and only augmented Spartans can wear it safely. The sealed suit protects against vacuum, poison and radiation, and its powered undersuit lets a Spartan lift two tons and react far faster than any normal soldier. Later versions added an energy shield based on captured Covenant technology. -->
+<HALO_UNSC_MjolnirArmor.description>Armure d'assaut motorisée Mjolnir, conçue parallèlement au programme SPARTAN-II et fabriquée par le Groupe de Matériaux du Service des Renseignements de la Navy. Composée d'une demi-tonne de blindage composite dense alimenté par un réacteur à fusion compact, elle ne peut être portée en toute sécurité que par des Spartans améliorés. Cette armure hermétique protège contre le vide, les substances toxiques et les radiations, tandis que sa combinaison motorisée permet à un Spartan de soulever deux tonnes et de réagir bien plus rapidement que n'importe quel soldat ordinaire. Les versions ultérieures ont intégré un bouclier énergétique basé sur une technologie Covenant capturée.</HALO_UNSC_MjolnirArmor.description>
+
+<!-- EN: Mjolnir helmet -->
+<HALO_UNSC_MjolnirHelmet.label>casque Mjolnir</HALO_UNSC_MjolnirHelmet.label>
+<!-- EN: The helmet of Mjolnir powered assault armor, sealed against vacuum, poison gas and radiation. It links the wearer to the suit's computer and to the UNSC battle network. -->
+<HALO_UNSC_MjolnirHelmet.description>Le casque de l'armure d'assaut motorisée Mjolnir, étanche au vide, aux gaz toxiques et aux radiations. Il relie son porteur à l'ordinateur de l'armure et au réseau de combat de l'UNSC.</HALO_UNSC_MjolnirHelmet.description>
+
+
+<!-- EN: ODST Armor -->
+<HALO_UNSC_ODSTArmor.label>armure ODST</HALO_UNSC_ODSTArmor.label>
+<!-- EN: The body armor of the Orbital Drop Shock Troopers, built to survive a drop from orbit. It is sealed for short spells in vacuum, keeps the wearer at a safe temperature, and protects against bullets, the heat of atmospheric entry and Covenant energy weapons. -->
+<HALO_UNSC_ODSTArmor.description>L'armure des astrocommandos (ODST), conçue pour résister à une chute depuis l'orbite. Elle est étanche au vide pendant de courtes périodes, maintient son porteur à une température sûre et le protège contre les balles, la chaleur générée par la rentrée atmosphérique et les armes à énergie Covenant.</HALO_UNSC_ODSTArmor.description>
+
+<!-- EN: ODST Helmet -->
+<HALO_UNSC_ODSTHelmet.label>casque ODST</HALO_UNSC_ODSTHelmet.label>
+<!-- EN: The enclosed helmet of the Orbital Drop Shock Troopers: a padded titanium shell with a heat-dispersing coating. It holds fifteen minutes of air, and its visor can be polarized to hide the wearer's face. -->
+<HALO_UNSC_ODSTHelmet.description>Le casque fermé des astrocommandos (ODST) : une coque en titane rembourrée dotée d'un revêtement dissipant la chaleur. Il contient une réserve d'air suffisante pour quinze minutes, et sa visière peut être polarisée afin de dissimuler le visage de celui qui le porte.</HALO_UNSC_ODSTHelmet.description>
+
+
+<!-- EN: M9 frag grenade -->
+<HALO_UNSC_M9Frag.label>M9 grenade à fragmentation</HALO_UNSC_M9Frag.label>
+<!-- EN: The M9 high-explosive grenade, used by every branch of the UNSC. When it goes off, its metal casing bursts into shrapnel that tears through most infantry armor. -->
+<HALO_UNSC_M9Frag.description>La grenade à fragmentation et surnommée grenade frag, est un modèle de grenade antipersonnel utilisé par l'UNSC.\n\nLa grenade M9 est l'explosif à fragmentation standard adopté par l'ensemble des branches de l'UNSC en 2310. Employée pendant des siècles, elle ne connut que peu de changements, son déclencheur numérique et sa transportabilité par fixation magnétique ayant contribué à généralisation sur le terrain. Lors de l'explosion, la coque en acier se disloque selon un schéma prédéfini, projetant des morceaux de métal coupant d'environ 5 mm de large pour 1 mm d'épaisseur (schrapnels) susceptibles de blesser, même si la cible ne se trouve pas à l'épicentre de l'explosion.</HALO_UNSC_M9Frag.description>
+<!-- EN: throw M9 frag grenade -->
+<HALO_UNSC_M9Frag.verbs.throw_M9_frag_grenade.label>Lancer une grenade à fragmentation M9</HALO_UNSC_M9Frag.verbs.throw_M9_frag_grenade.label>
+
+<!-- EN: M9 frag grenade -->
+<HALO_UNSC_Proj_M9Frag.label>M9 grenade à fragmentation</HALO_UNSC_Proj_M9Frag.label>
+
+
+<!-- EN: BR55 Battle Rifle -->
+<HALO_UNSC_BR55_BR.label>BR55 fusil de combat</HALO_UNSC_BR55_BR.label>
+<!-- EN: A Misriah Armory battle rifle firing 9.5x40mm rounds in three-round bursts from a 36-round magazine, with a 2x scope. Compact and hard-hitting at long range, it entered service at the start of the Covenant War and soon replaced the marksman rifle in most UNSC branches. -->
+<HALO_UNSC_BR55_BR.description>Un fusil de combat Misriah Armory tirant des cartouches de 9,5×40 mm par rafales de trois coups à partir d'un chargeur de 36 cartouches, équipé d'une lunette de visée 2x. Compact et d'une grande puissance à longue portée, il est entré en service au début de la guerre contre les Covenants et a rapidement remplacé le fusil de précision dans la plupart des branches de l'UNSC.</HALO_UNSC_BR55_BR.description>
+<!-- EN: stock -->
+<HALO_UNSC_BR55_BR.tools.stock.label>crosse</HALO_UNSC_BR55_BR.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_BR55_BR.tools.barrel.label>canon</HALO_UNSC_BR55_BR.tools.barrel.label>
+<!-- EN: grip -->
+<HALO_UNSC_BR55_BR.tools.grip.label>poignée</HALO_UNSC_BR55_BR.tools.grip.label>
+<!-- EN: BR55 Battle Rifle -->
+<HALO_UNSC_BR55_BR.verbs.Verb_Shoot.label>BR55 fusil de combat</HALO_UNSC_BR55_BR.verbs.Verb_Shoot.label>
+
+<!-- EN: BR55 bullet -->
+<HALO_UNSC_Bullet_BR55_BR.label>balle de BR55 fusil de combat</HALO_UNSC_Bullet_BR55_BR.label>
+
+<!-- EN: M319 grenade blast -->
+<HALO_UNSC_Bullet_M319_GL.label>grenade M319</HALO_UNSC_Bullet_M319_GL.label>
+
+<!-- EN: M392 bullet -->
+<HALO_UNSC_Bullet_M392_DMR.label>balle de M392 DMR</HALO_UNSC_Bullet_M392_DMR.label>
+
+<!-- EN: M41 SPNKR rocket blast -->
+<HALO_UNSC_Bullet_M41_RL.label>roquette M41 SPNKr</HALO_UNSC_Bullet_M41_RL.label>
+
+<!-- EN: M6G bullet -->
+<HALO_UNSC_Bullet_M6G_Pistol.label>balle de M6G pistolet</HALO_UNSC_Bullet_M6G_Pistol.label>
+
+<!-- EN: M7 bullet -->
+<HALO_UNSC_Bullet_M7_SMG.label>balle de M7 mitraillette</HALO_UNSC_Bullet_M7_SMG.label>
+
+<!-- EN: M739 SAW bullet -->
+<HALO_UNSC_Bullet_M739_LMG.label>balle de M739 SAW</HALO_UNSC_Bullet_M739_LMG.label>
+
+<!-- EN: M90 CAWS blast -->
+<HALO_UNSC_Bullet_M90_Shotgun.label>chevrotine de M90 CAWS fusil à pompe</HALO_UNSC_Bullet_M90_Shotgun.label>
+
+<!-- EN: MA37 bullet -->
+<HALO_UNSC_Bullet_MA37_AR.label>balle de MA37 fusil d'assaut</HALO_UNSC_Bullet_MA37_AR.label>
+
+<!-- EN: MA5B bullet -->
+<HALO_UNSC_Bullet_MA5B_AR.label>balle de MA5B fusil d'assaut</HALO_UNSC_Bullet_MA5B_AR.label>
+
+<!-- EN: MK50 Sidekick bullet -->
+<HALO_UNSC_Bullet_MK50_Pistol.label>balle de Mk50 pistolet</HALO_UNSC_Bullet_MK50_Pistol.label>
+
+<!-- EN: SRS99 bullet -->
+<HALO_UNSC_Bullet_SRS99_AM.label>balle de SRS99 fusil de précision</HALO_UNSC_Bullet_SRS99_AM.label>
+
+<!-- EN: VK78 Commando bullet -->
+<HALO_UNSC_Bullet_VK78_DMR.label>balle de VK78 fusil tactique</HALO_UNSC_Bullet_VK78_DMR.label>
+
+<!-- EN: M319 Grenade Launcher -->
+<HALO_UNSC_M319_GL.label>M319 lance-grenades</HALO_UNSC_M319_GL.label>
+<!-- EN: A single-shot, break-action 40mm grenade launcher from Misriah Armory, a staple of Army infantry for decades. It fires all standard 40mm grenades; in the Covenant War its explosive and EMP rounds saw the most use, the EMP rounds disabling vehicles and stripping energy shields. -->
+<HALO_UNSC_M319_GL.description>Un lance-grenades de 40 mm à un coup et à canon basculant, fabriqué par Misriah Armory, qui fait partie de l'équipement standard de l'infanterie de l'Armée depuis des décennies. Il tire toutes les grenades standard de 40 mm ; pendant la Guerre Covenant, ce sont ses projectiles explosifs et ses projectiles IEM qui ont été les plus utilisés, ces derniers étant capables de mettre hors d'état de fonctionner les véhicules et de neutraliser les boucliers énergétiques.</HALO_UNSC_M319_GL.description>
+<!-- EN: stock -->
+<HALO_UNSC_M319_GL.tools.stock.label>crosse</HALO_UNSC_M319_GL.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_M319_GL.tools.barrel.label>canon</HALO_UNSC_M319_GL.tools.barrel.label>
+<!-- EN: M319 Grenade Launcher -->
+<HALO_UNSC_M319_GL.verbs.Verb_Shoot.label>M319 lance-grenades</HALO_UNSC_M319_GL.verbs.Verb_Shoot.label>
+
+<!-- EN: M392 DMR -->
+<HALO_UNSC_M392_DMR.label>M392 DMR</HALO_UNSC_M392_DMR.label>
+<!-- EN: The UNSC Army's standard marksman rifle for over fifty years: a semi-automatic bullpup from Misriah Armory firing 7.62x51mm armor-piercing rounds from a 15-round magazine, with a 3x smart-linked sight. Other branches mostly replaced it with the BR55, but it served almost unchanged through the Insurrection and the Covenant War. -->
+<HALO_UNSC_M392_DMR.description>Le fusil de précision standard de l'armée de l'UNSC depuis plus de cinquante ans : un fusil semi-automatique de type "bullpup" fabriqué par Misriah Armory, tirant des balles perforantes de 7,62×51 mm à partir d'un chargeur de 15 cartouches, et équipé d'un viseur intelligent 3x. Les autres branches de l'armée l'ont pour la plupart remplacé par le BR55, mais il est resté en service, pratiquement inchangé, tout au long de l'Insurrection et de la Guerre Covenant.</HALO_UNSC_M392_DMR.description>
+<!-- EN: stock -->
+<HALO_UNSC_M392_DMR.tools.stock.label>crosse</HALO_UNSC_M392_DMR.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_M392_DMR.tools.barrel.label>canon</HALO_UNSC_M392_DMR.tools.barrel.label>
+<!-- EN: M392 DMR -->
+<HALO_UNSC_M392_DMR.verbs.Verb_Shoot.label>M392 DMR</HALO_UNSC_M392_DMR.verbs.Verb_Shoot.label>
+
+<!-- EN: M41 SPNKR Rocket Launcher -->
+<HALO_UNSC_M41_RL.label>M41 SPNKr lance-roquettes</HALO_UNSC_M41_RL.label>
+<!-- EN: The SPNKr: a twin-tube, shoulder-fired rocket launcher from Misriah Armory and the most widespread rocket launcher in the UNSC. It fires two 102mm rockets before reloading, enough to wreck armored vehicles or scatter a group of infantry. -->
+<HALO_UNSC_M41_RL.description>Le SPNKr : un lance-roquettes à double tube, tiré depuis l'épaule, fabriqué par Misriah Armory et le lance-roquettes le plus répandu au sein de l'UNSC. Il tire deux roquettes de 102 mm avant d'être rechargé, ce qui suffit à détruire des véhicules blindés ou à disperser un groupe d'infanterie.</HALO_UNSC_M41_RL.description>
+<!-- EN: barrel -->
+<HALO_UNSC_M41_RL.tools.barrel.label>canon</HALO_UNSC_M41_RL.tools.barrel.label>
+<!-- EN: M41 SPNKR Rocket Launcher -->
+<HALO_UNSC_M41_RL.verbs.Verb_Shoot.label>M41 SPNKr lance-roquettes</HALO_UNSC_M41_RL.verbs.Verb_Shoot.label>
+
+<!-- EN: M6G Pistol -->
+<HALO_UNSC_M6G_Pistol.label>M6G pistolet</HALO_UNSC_M6G_Pistol.label>
+<!-- EN: A semi-automatic magnum from Misriah Armory's M6 series, the standard sidearm of the UNSC. It fires 12.7x40mm rounds from an 8-round magazine and carries a 2x smart-linked sight. During the Covenant War the Army used the M6G and the Marine Corps the near-identical M6G2. -->
+<HALO_UNSC_M6G_Pistol.description>Un magnum semi-automatique de la série M6 de Misriah Armory, l'arme de poing standard de l'UNSC. Il tire des munitions de 12,7×40 mm à partir d'un chargeur de 8 cartouches et est équipé d'un viseur intelligent 2x. Pendant la Guerre Covenant, l'Armée a utilisé le M6G et le Corps des Marines le M6G2, pratiquement identique.</HALO_UNSC_M6G_Pistol.description>
+<!-- EN: grip -->
+<HALO_UNSC_M6G_Pistol.tools.grip.label>poignée</HALO_UNSC_M6G_Pistol.tools.grip.label>
+<!-- EN: barrel -->
+<HALO_UNSC_M6G_Pistol.tools.barrel.label>canon</HALO_UNSC_M6G_Pistol.tools.barrel.label>
+<!-- EN: M6G Pistol -->
+<HALO_UNSC_M6G_Pistol.verbs.Verb_Shoot.label>M6G pistolet</HALO_UNSC_M6G_Pistol.verbs.Verb_Shoot.label>
+
+<!-- EN: M7 SMG -->
+<HALO_UNSC_M7_SMG.label>M7 mitraillette</HALO_UNSC_M7_SMG.label>
+<!-- EN: A compact submachine gun from Misriah Armory, firing 5x23mm caseless rounds on full automatic from a 60-round magazine. First issued to vehicle crews as an emergency weapon, it became a favourite for boarding actions and street fighting during the Insurrection, with UNSC special forces and rebels alike. It was the UNSC's main SMG through the Covenant War and was replaced by the M20 afterwards. -->
+<HALO_UNSC_M7_SMG.description>Une mitraillette compacte fabriquée par Misriah Armory, tirant des munitions sans douille de 5×23 mm en mode entièrement automatique à partir d'un chargeur de 60 cartouches. D'abord distribuée aux équipages de véhicules comme arme de secours, elle est devenue un choix privilégié pour les opérations d'abordage et les combats de rue pendant l'Insurrection, tant chez les forces spéciales de l'UNSC que chez les rebelles. Elle a été la principale mitraillette de l'UNSC tout au long de la Guerre Covenant, avant d'être remplacée par la M20 par la suite.</HALO_UNSC_M7_SMG.description>
+<!-- EN: stock -->
+<HALO_UNSC_M7_SMG.tools.stock.label>crosse</HALO_UNSC_M7_SMG.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_M7_SMG.tools.barrel.label>canon</HALO_UNSC_M7_SMG.tools.barrel.label>
+<!-- EN: M7 SMG -->
+<HALO_UNSC_M7_SMG.verbs.Verb_Shoot.label>M7 mitraillette</HALO_UNSC_M7_SMG.verbs.Verb_Shoot.label>
+
+<!-- EN: M739 SAW -->
+<HALO_UNSC_M739_LMG.label>M739 SAW</HALO_UNSC_M739_LMG.label>
+<!-- EN: The squad automatic weapon of the UNSC: a light machine gun from Misriah Armory that fires the same 7.62x51mm rounds as the assault rifles, from a 72-round drum. It is used where a squad needs steady fire to pin the enemy down. -->
+<HALO_UNSC_M739_LMG.description>Le fusil automatique d'escouade (SAW) de l'UNSC : un fusil-mitrailleur léger fabriqué par Misriah Armory qui tire les mêmes cartouches de 7,62×51 mm que les fusils d'assaut, à partir d'un chargeur-tambour de 72 cartouches. Il est utilisé lorsque l'escouade a besoin d'un tir soutenu pour immobiliser l'ennemi.</HALO_UNSC_M739_LMG.description>
+<!-- EN: stock -->
+<HALO_UNSC_M739_LMG.tools.stock.label>crosse</HALO_UNSC_M739_LMG.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_M739_LMG.tools.barrel.label>canon</HALO_UNSC_M739_LMG.tools.barrel.label>
+<!-- EN: M739 SAW -->
+<HALO_UNSC_M739_LMG.verbs.Verb_Shoot.label>M739 SAW</HALO_UNSC_M739_LMG.verbs.Verb_Shoot.label>
+
+<!-- EN: M7S SMG -->
+<HALO_UNSC_M7S_SMG.label>M7S mitraillette</HALO_UNSC_M7S_SMG.label>
+<!-- EN: A special-operations version of the M7 with a sound suppressor, an underslung flashlight and laser, and a smart-linked sight that shows the aim point on the user's helmet display. It fires the same 5x23mm caseless rounds from a 60-round magazine. -->
+<HALO_UNSC_M7S_SMG.description>Une version, opérations spéciales, du M7 équipée d'un silencieux, d'une lampe torche et d'un laser montés sous le canon, ainsi que d'un viseur connecté qui affiche le point de visée sur l'écran du casque de l'utilisateur. Elle tire les mêmes munitions sans douille de 5×23 mm à partir d'un chargeur de 60 cartouches.</HALO_UNSC_M7S_SMG.description>
+<!-- EN: stock -->
+<HALO_UNSC_M7S_SMG.tools.stock.label>crosse</HALO_UNSC_M7S_SMG.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_M7S_SMG.tools.barrel.label>canon</HALO_UNSC_M7S_SMG.tools.barrel.label>
+<!-- EN: M7S SMG -->
+<HALO_UNSC_M7S_SMG.verbs.Verb_Shoot.label>M7S mitraillette</HALO_UNSC_M7S_SMG.verbs.Verb_Shoot.label>
+
+<!-- EN: M90 CAWS Shotgun -->
+<HALO_UNSC_M90_Shotgun.label>M90 CAWS fusil à pompe</HALO_UNSC_M90_Shotgun.label>
+<!-- EN: A pump-action shotgun firing 8-gauge magnum shells, made by Weapon System Technology. Its 12-shell magazine, twice that of most UNSC shotguns, has made it a Marine Corps favourite for boarding actions for decades. -->
+<HALO_UNSC_M90_Shotgun.description>Un fusil à pompe tirant des cartouches magnum de calibre 8, fabriqué par Weapon System Technology. Son chargeur de 12 cartouches, soit le double de celui de la plupart des fusils à pompe de l'UNSC, en fait depuis des décennies l'arme de prédilection du Corps des Marines pour les opérations d'abordage.</HALO_UNSC_M90_Shotgun.description>
+<!-- EN: stock -->
+<HALO_UNSC_M90_Shotgun.tools.stock.label>crosse</HALO_UNSC_M90_Shotgun.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_M90_Shotgun.tools.barrel.label>canon</HALO_UNSC_M90_Shotgun.tools.barrel.label>
+<!-- EN: M90 CAWS Shotgun -->
+<HALO_UNSC_M90_Shotgun.verbs.Verb_Shoot.label>M90 CAWS fusil à pompe</HALO_UNSC_M90_Shotgun.verbs.Verb_Shoot.label>
+
+<!-- EN: MA37 Assault Rifle -->
+<HALO_UNSC_MA37_AR.label>MA37 fusil d'assaut</HALO_UNSC_MA37_AR.label>
+<!-- EN: The UNSC Army's standard assault rifle, built by Misriah Armory. It fires 7.62x51mm armor-piercing rounds on full automatic from a 32-round magazine. The Marine Corps moved to the MA5 during the Covenant War, but the Army kept the MA37, and it was the main rifle of the defence of Reach. -->
+<HALO_UNSC_MA37_AR.description>Un fusil d'assaut standard de l'Armée de l'UNSC, fabriqué par Misriah Armory. Il tire des balles perforantes de 7,62×51 mm en mode entièrement automatique à partir d'un chargeur de 32 cartouches. Le Corps des Marines est passé au MA5 pendant la Guerre Covenant, mais l'armée a conservé le MA37, qui a été le fusil principal utilisé lors de la défense de Reach.</HALO_UNSC_MA37_AR.description>
+<!-- EN: stock -->
+<HALO_UNSC_MA37_AR.tools.stock.label>crosse</HALO_UNSC_MA37_AR.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_MA37_AR.tools.barrel.label>canon</HALO_UNSC_MA37_AR.tools.barrel.label>
+<!-- EN: MA37 Assault Rifle -->
+<HALO_UNSC_MA37_AR.verbs.Verb_Shoot.label>MA37 fusil d'assaut</HALO_UNSC_MA37_AR.verbs.Verb_Shoot.label>
+
+<!-- EN: MA5B Assault Rifle -->
+<HALO_UNSC_MA5B_AR.label>MA5B fusil d'assaut</HALO_UNSC_MA5B_AR.label>
+<!-- EN: An older, compact model of Misriah Armory's MA5 assault rifle, firing 7.62x51mm armor-piercing rounds on full automatic from a 60-round magazine. It is less accurate than later MA5 models, but its size and large magazine made it a mainstay of ship defence and boarding actions in the Insurrection and the Covenant War. -->
+<HALO_UNSC_MA5B_AR.description>Un ancien modèle compact du fusil d'assaut MA5 de Misriah Armory, tirant des balles perforantes de 7,62×51 mm en mode entièrement automatique à partir d'un chargeur de 60 cartouches. Il est moins précis que les modèles MA5 plus récents, mais sa taille et son grand chargeur en ont fait un pilier de la défense des vaisseaux et des opérations d'abordage pendant l'Insurrection et la Guerre Covenant.</HALO_UNSC_MA5B_AR.description>
+<!-- EN: stock -->
+<HALO_UNSC_MA5B_AR.tools.stock.label>crosse</HALO_UNSC_MA5B_AR.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_MA5B_AR.tools.barrel.label>canon</HALO_UNSC_MA5B_AR.tools.barrel.label>
+<!-- EN: MA5B Assault Rifle -->
+<HALO_UNSC_MA5B_AR.verbs.Verb_Shoot.label>MA5B fusil d'assaut</HALO_UNSC_MA5B_AR.verbs.Verb_Shoot.label>
+
+<!-- EN: MK50 Sidekick Pistol -->
+<HALO_UNSC_MK50_Pistol.label>Mk50 pistolet</HALO_UNSC_MK50_Pistol.label>
+<!-- EN: A compact semi-automatic pistol made by Emerson Tactical Systems rather than Misriah Armory. It fires 10mm rounds from a 12-round magazine. It hits less hard than the M6 magnum but is quick and accurate at short range, and became a common sidearm of Spartans and special forces after the Covenant War. -->
+<HALO_UNSC_MK50_Pistol.description>Un pistolet semi-automatique compact, également surnommé Sidekick, fabriqué par Emerson Tactical Systems et non par Misriah Armory. Il tire des cartouches de 10 mm à partir d'un chargeur de 12 cartouches. Sa puissance de feu est inférieure à celle du M6 magnum, mais il est rapide et précis à courte portée, il est devenu l'arme de poing couramment utilisée par les Spartans et les forces spéciales après la Guerre Covenant.</HALO_UNSC_MK50_Pistol.description>
+<!-- EN: grip -->
+<HALO_UNSC_MK50_Pistol.tools.grip.label>poignée</HALO_UNSC_MK50_Pistol.tools.grip.label>
+<!-- EN: barrel -->
+<HALO_UNSC_MK50_Pistol.tools.barrel.label>canon</HALO_UNSC_MK50_Pistol.tools.barrel.label>
+<!-- EN: MK50 Sidekick Pistol -->
+<HALO_UNSC_MK50_Pistol.verbs.Verb_Shoot.label>Mk50 pistolet</HALO_UNSC_MK50_Pistol.verbs.Verb_Shoot.label>
+
+<!-- EN: SRS99 Sniper Rifle -->
+<HALO_UNSC_SRS99_AM.label>SRS99 fusil de précision</HALO_UNSC_SRS99_AM.label>
+<!-- EN: Misriah Armory's semi-automatic anti-materiel rifle, the standard UNSC sniper rifle since 2521. It fires 14.5x114mm armor-piercing rounds from a 4-round magazine through an Oracle scope with up to 10x zoom. One hit can punch through both an energy shield and heavy armor, and it can disable vehicles from very long range. -->
+<HALO_UNSC_SRS99_AM.description>Le fusil anti-matériel semi-automatique de Misriah Armory, qui est le fusil de précision standard de l'UNSC depuis 2521. Il tire des balles perforantes de 14,5×114 mm à partir d'un chargeur de 4 cartouches, à travers une lunette Oracle offrant un grossissement pouvant atteindre 10x. Un seul tir suffit à transpercer à la fois un bouclier énergétique et une armure lourde, et il est capable de mettre hors d'état de fonctionner des véhicules à très longue portée.</HALO_UNSC_SRS99_AM.description>
+<!-- EN: stock -->
+<HALO_UNSC_SRS99_AM.tools.stock.label>crosse</HALO_UNSC_SRS99_AM.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_SRS99_AM.tools.barrel.label>canon</HALO_UNSC_SRS99_AM.tools.barrel.label>
+<!-- EN: SRS99 Sniper Rifle -->
+<HALO_UNSC_SRS99_AM.verbs.Verb_Shoot.label>SRS99 fusil de précision</HALO_UNSC_SRS99_AM.verbs.Verb_Shoot.label>
+
+<!-- EN: VK78 Commando Rifle -->
+<HALO_UNSC_VK78_DMR.label>VK78 fusil tactique</HALO_UNSC_VK78_DMR.label>
+<!-- EN: An automatic rifle from Vakara GmbH, long the main weapon of colonial forces on the frontier. It fires 6.5x48mm rounds from a 20-round magazine through a 2x sight, and newer Marine Corps versions switch to single shots when aiming through it. Unlike most UNSC rifles, it is not a bullpup. -->
+<HALO_UNSC_VK78_DMR.description>Un fusil-mitrailleur, également surnommé Commando, fabriqué par Vakara GesmbH, qui a longtemps été l'arme principale des forces coloniales à la frontière. Il tire des cartouches de 6,5×48 mm à partir d'un chargeur de 20 cartouches, à l'aide d'un viseur 2x, les versions plus récentes utilisées par le Corps des Marines passent en mode coup par coup lorsque l'on vise à l'aide de ce viseur. Contrairement à la plupart des fusils de l'UNSC, il ne s'agit pas d'un modèle bullpup.</HALO_UNSC_VK78_DMR.description>
+<!-- EN: stock -->
+<HALO_UNSC_VK78_DMR.tools.stock.label>crosse</HALO_UNSC_VK78_DMR.tools.stock.label>
+<!-- EN: barrel -->
+<HALO_UNSC_VK78_DMR.tools.barrel.label>canon</HALO_UNSC_VK78_DMR.tools.barrel.label>
+<!-- EN: VK78 Commando Rifle -->
+<HALO_UNSC_VK78_DMR.verbs.Verb_Shoot.label>VK78 fusil tactique</HALO_UNSC_VK78_DMR.verbs.Verb_Shoot.label>
+
+
+</LanguageData>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: ODST fireteam -->
+<HALO_UNSC_Scenario.label>astrocommandos</HALO_UNSC_Scenario.label>
+<!-- EN: During a battle, an ODST fireteam dropped from orbit, but a few of its troopers were thrown off course and landed far from the rest. Cut off from the UNSC, they must survive on their own. -->
+<HALO_UNSC_Scenario.description>Au cours d'une bataille, un groupe d'astrocommandos a été largué mais quelque chose s'est produit et plusieurs astrocommandos ont été séparés du groupe et ont atterri ailleurs.</HALO_UNSC_Scenario.description>
+<!-- EN: During a battle, an ODST fireteam dropped from orbit, but a few of its troopers were thrown off course and landed far from the rest. Cut off from the UNSC, they must survive on their own. -->
+<HALO_UNSC_Scenario.scenario.description>Au cours d'une bataille, un groupe d'astrocommandos a été largué mais quelque chose s'est produit et plusieurs astrocommandos ont été séparés du groupe et ont atterri ailleurs.</HALO_UNSC_Scenario.scenario.description>
+<!-- EN: ODST fireteam -->
+<HALO_UNSC_Scenario.scenario.name>astrocommandos</HALO_UNSC_Scenario.scenario.name>
+<!-- EN: An UNSC ODST fireteam - the classic Halo 3 ODST experience. -->
+<HALO_UNSC_Scenario.scenario.summary>Une équipe d'astrocommandos de l'UNSC - l'expérience ODST classique de Halo 3.</HALO_UNSC_Scenario.scenario.summary>
+
+
+</LanguageData>
