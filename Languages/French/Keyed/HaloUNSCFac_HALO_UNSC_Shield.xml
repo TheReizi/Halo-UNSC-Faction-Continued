@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Mjolnir shield: time to recharge from empty to full (restart required) -->
+<HALO_UNSC_MjolnirShield>Bouclier Mjolnir : temps nécessaire pour le recharger complètement (redémarrage requis)</HALO_UNSC_MjolnirShield>
+<!-- EN: The shield recharges even under fire. A broken shield stays down for about 53 seconds regardless of this setting. -->
+<HALO_UNSC_MjolnirShield_Tip>Le bouclier se recharge même sous le feu ennemi. Un bouclier brisé reste inactif pendant environ 53 secondes, quel que soit ce paramètre.</HALO_UNSC_MjolnirShield_Tip>
+<!-- EN: 2 seconds (original) -->
+<HALO_UNSC_MjolnirShield_Recharge2s>2 secondes (original)</HALO_UNSC_MjolnirShield_Recharge2s>
+<!-- EN: Restores 50% of the shield per second. -->
+<HALO_UNSC_MjolnirShield_Recharge2s_Tip>Restaure 50% du bouclier par seconde.</HALO_UNSC_MjolnirShield_Recharge2s_Tip>
+<!-- EN: 10 seconds -->
+<HALO_UNSC_MjolnirShield_Recharge10s>10 secondes</HALO_UNSC_MjolnirShield_Recharge10s>
+<!-- EN: Restores 10% of the shield per second. -->
+<HALO_UNSC_MjolnirShield_Recharge10s_Tip>Restaure 10% du bouclier par seconde.</HALO_UNSC_MjolnirShield_Recharge10s_Tip>
+<!-- EN: 20 seconds (default) -->
+<HALO_UNSC_MjolnirShield_Recharge20s>20 secondes (par défaut)</HALO_UNSC_MjolnirShield_Recharge20s>
+<!-- EN: Restores 5% of the shield per second. -->
+<HALO_UNSC_MjolnirShield_Recharge20s_Tip>Restaure 5% du bouclier par seconde.</HALO_UNSC_MjolnirShield_Recharge20s_Tip>
+<!-- EN: 40 seconds -->
+<HALO_UNSC_MjolnirShield_Recharge40s>40 secondes</HALO_UNSC_MjolnirShield_Recharge40s>
+<!-- EN: Restores 2.5% of the shield per second. -->
+<HALO_UNSC_MjolnirShield_Recharge40s_Tip>Restaure 2.5% du bouclier par seconde.</HALO_UNSC_MjolnirShield_Recharge40s_Tip>
+
+
+</LanguageData>

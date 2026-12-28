@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Insurrectionists -->
+<HALO_UNSC_Insurgents_Faction.label>Insurrectionnistes</HALO_UNSC_Insurgents_Faction.label>
+<!-- EN: Rebels fighting to free their colonies from the Unified Earth Government and its military, the UNSC. Their war began long before the Covenant arrived, and they fight with whatever weapons they can buy, steal or build. -->
+<HALO_UNSC_Insurgents_Faction.description>Des rebelles qui se battent pour libérer leurs colonies du Gouvernement Unifié de la Terre (UEG) et de son armée, Commandement Spatial des Nations Unies (UNSC). Leur guerre a commencé bien avant l'arrivée des Covenants, et ils se battent avec toutes les armes qu'ils peuvent acheter, voler ou fabriquer.</HALO_UNSC_Insurgents_Faction.description>
+<!-- EN: Insurgent leader -->
+<HALO_UNSC_Insurgents_Faction.leaderTitle>chef des insurgés</HALO_UNSC_Insurgents_Faction.leaderTitle>
+<!-- EN: {0} from {1} are attacking your {2}. -->
+<HALO_UNSC_Insurgents_Faction.messageDefendersAttacking>Les {0} de {1} attaquent vos {2}.</HALO_UNSC_Insurgents_Faction.messageDefendersAttacking>
+<!-- EN: rebel -->
+<HALO_UNSC_Insurgents_Faction.pawnSingular>rebelle</HALO_UNSC_Insurgents_Faction.pawnSingular>
+<!-- EN: rebels -->
+<HALO_UNSC_Insurgents_Faction.pawnsPlural>rebelles</HALO_UNSC_Insurgents_Faction.pawnsPlural>
+
+
+<!-- EN: United Nations Space Command -->
+<HALO_UNSC_Faction.label>Commandement Spatial des Nations Unies</HALO_UNSC_Faction.label>
+<!-- EN: The United Nations Space Command: the military, exploration and science arm of the Unified Earth Government, which led humanity through the war against the Covenant. -->
+<HALO_UNSC_Faction.description>Le Commandement Spatial des Nations Unies (UNSC) : la branche militaire, d'exploration et scientifique du Gouvernement Unifié de la Terre (UEG), qui a mené l'humanité à la victoire dans la guerre contre les Covenants.</HALO_UNSC_Faction.description>
+<HALO_UNSC_Faction.fixedName>UNSC</HALO_UNSC_Faction.fixedName>
+<!-- EN: Chairman Chief -->
+<HALO_UNSC_Faction.leaderTitle>Président en chef</HALO_UNSC_Faction.leaderTitle>
+<!-- EN: {0} from {1} are attacking your {2}. -->
+<HALO_UNSC_Faction.messageDefendersAttacking>Les {0} de {1} attaquent vos {2}.</HALO_UNSC_Faction.messageDefendersAttacking>
+<!-- EN: marine -->
+<HALO_UNSC_Faction.pawnSingular>marine</HALO_UNSC_Faction.pawnSingular>
+<!-- EN: marines -->
+<HALO_UNSC_Faction.pawnsPlural>marines</HALO_UNSC_Faction.pawnsPlural>
+
+
+<!-- EN: ODST fireteam -->
+<HALO_UNSC_PlayerColony.label>astrocommandos</HALO_UNSC_PlayerColony.label>
+<!-- EN: A handful of UNSC Orbital Drop Shock Troopers, stranded after their drop and left to fend for themselves. -->
+<HALO_UNSC_PlayerColony.description>Une poignée de soldats astrocommandos (ODST) du Commandement Spatial des Nations Unies (UNSC), bloqués après leur largage et livrés à eux-mêmes.</HALO_UNSC_PlayerColony.description>
+<HALO_UNSC_PlayerColony.fixedName>ODST</HALO_UNSC_PlayerColony.fixedName>
+<!-- EN: leader -->
+<HALO_UNSC_PlayerColony.leaderTitle>chef</HALO_UNSC_PlayerColony.leaderTitle>
+<!-- EN: {0} from {1} are attacking your {2}. -->
+<HALO_UNSC_PlayerColony.messageDefendersAttacking>Les {0} de {1} attaquent vos {2}.</HALO_UNSC_PlayerColony.messageDefendersAttacking>
+<!-- EN: colonist -->
+<HALO_UNSC_PlayerColony.pawnSingular>colon</HALO_UNSC_PlayerColony.pawnSingular>
+<!-- EN: colonists -->
+<HALO_UNSC_PlayerColony.pawnsPlural>colons</HALO_UNSC_PlayerColony.pawnsPlural>
+
+
+</LanguageData>

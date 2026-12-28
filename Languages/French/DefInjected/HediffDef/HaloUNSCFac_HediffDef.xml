@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: biofoam effect -->
+<HALO_UNSC_Hediff_Biofoam.label>effet biomousse</HALO_UNSC_Hediff_Biofoam.label>
+<!-- EN: Hardened biofoam is sealing this person's wounds. It nearly stops bleeding, numbs pain and speeds up healing until it breaks down. -->
+<HALO_UNSC_Hediff_Biofoam.description>Une mousse biologique durcie recouvre les blessures de cette personne. Elle stoppe presque entièrement le saignement, atténue la douleur et accélère la cicatrisation jusqu'à ce qu'elle se décompose.</HALO_UNSC_Hediff_Biofoam.description>
+
+
+</LanguageData>

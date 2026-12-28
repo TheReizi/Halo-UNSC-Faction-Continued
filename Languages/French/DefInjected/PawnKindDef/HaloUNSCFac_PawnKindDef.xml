@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: insurgent gunner -->
+<HALO_UNSC_Insurgent.label>tireur insurgé</HALO_UNSC_Insurgent.label>
+<HALO_UNSC_Insurgent.labelPlural>tireurs insurgés</HALO_UNSC_Insurgent.labelPlural>
+
+<!-- EN: insurgent elite -->
+<HALO_UNSC_Insurgent_Elite.label>insurgé d'élite</HALO_UNSC_Insurgent_Elite.label>
+<!-- EN: elite mercenaries -->
+<HALO_UNSC_Insurgent_Elite.labelPlural>mercenaires d'élite</HALO_UNSC_Insurgent_Elite.labelPlural>
+
+<!-- EN: insurgent grenadier -->
+<HALO_UNSC_Insurgent_Grenadier_Destructive.label>grenadier insurgé</HALO_UNSC_Insurgent_Grenadier_Destructive.label>
+<HALO_UNSC_Insurgent_Grenadier_Destructive.labelPlural>grenadiers insurgés</HALO_UNSC_Insurgent_Grenadier_Destructive.labelPlural>
+
+<!-- EN: insurgent mercenary -->
+<HALO_UNSC_Insurgent_Gunner.label>mercenaire insurgé</HALO_UNSC_Insurgent_Gunner.label>
+<HALO_UNSC_Insurgent_Gunner.labelPlural>mercenaires insurgés</HALO_UNSC_Insurgent_Gunner.labelPlural>
+
+<!-- EN: insurgent heavy -->
+<HALO_UNSC_Insurgent_Heavy.label>insurgé lourd</HALO_UNSC_Insurgent_Heavy.label>
+<HALO_UNSC_Insurgent_Heavy.labelPlural>insurgés lourds</HALO_UNSC_Insurgent_Heavy.labelPlural>
+
+<!-- EN: insurgent scavenger -->
+<HALO_UNSC_Insurgent_Scavenger.label>charognard insurgé</HALO_UNSC_Insurgent_Scavenger.label>
+<HALO_UNSC_Insurgent_Scavenger.labelPlural>charognards insurgés</HALO_UNSC_Insurgent_Scavenger.labelPlural>
+
+<!-- EN: insurgent sniper -->
+<HALO_UNSC_Insurgent_Sniper.label>tireur d'élite insurgé</HALO_UNSC_Insurgent_Sniper.label>
+<HALO_UNSC_Insurgent_Sniper.labelPlural>tireurs d'élite insurgés</HALO_UNSC_Insurgent_Sniper.labelPlural>
+
+<!-- EN: insurgent boss -->
+<HALO_UNSC_InsurgentBoss.label>chef des insurgés</HALO_UNSC_InsurgentBoss.label>
+<!-- EN: bosses -->
+<HALO_UNSC_InsurgentBoss.labelPlural>chefs des insurgés</HALO_UNSC_InsurgentBoss.labelPlural>
+
+
+<!-- EN: elite UNSC marine -->
+<HALO_UNSC_MarineElite.label>marine d'élite de l'UNSC</HALO_UNSC_MarineElite.label>
+<!-- EN: elite UNSC marines -->
+<HALO_UNSC_MarineElite.labelPlural>marines d'élite de l'UNSC</HALO_UNSC_MarineElite.labelPlural>
+
+<!-- EN: elite UNSC marine -->
+<HALO_UNSC_MarineElite_Acidifier.label>marine d'élite de l'UNSC</HALO_UNSC_MarineElite_Acidifier.label>
+<!-- EN: elite UNSC marines -->
+<HALO_UNSC_MarineElite_Acidifier.labelPlural>marines d'élite de l'UNSC</HALO_UNSC_MarineElite_Acidifier.labelPlural>
+
+<!-- EN: UNSC marine gunner -->
+<HALO_UNSC_MarineGunner.label>marine mitrailleur de l'UNSC</HALO_UNSC_MarineGunner.label>
+<!-- EN: UNSC marine gunners -->
+<HALO_UNSC_MarineGunner.labelPlural>marines mitrailleurs de l'UNSC</HALO_UNSC_MarineGunner.labelPlural>
+
+<!-- EN: UNSC marine gunner -->
+<HALO_UNSC_MarineGunner_Acidifier.label>marine mitrailleur de l'UNSC</HALO_UNSC_MarineGunner_Acidifier.label>
+<!-- EN: UNSC marine gunners -->
+<HALO_UNSC_MarineGunner_Acidifier.labelPlural>marines mitrailleurs de l'UNSC</HALO_UNSC_MarineGunner_Acidifier.labelPlural>
+
+<!-- EN: UNSC marine heavy -->
+<HALO_UNSC_MarineHeavy.label>marine lourd de l'UNSC</HALO_UNSC_MarineHeavy.label>
+<!-- EN: UNSC marine heavies -->
+<HALO_UNSC_MarineHeavy.labelPlural>marines lourds de l'UNSC</HALO_UNSC_MarineHeavy.labelPlural>
+
+<!-- EN: UNSC marine heavy -->
+<HALO_UNSC_MarineHeavy_Acidifier.label>marine lourd de l'UNSC</HALO_UNSC_MarineHeavy_Acidifier.label>
+<!-- EN: UNSC marine heavies -->
+<HALO_UNSC_MarineHeavy_Acidifier.labelPlural>marines lourds de l'UNSC</HALO_UNSC_MarineHeavy_Acidifier.labelPlural>
+
+
+<!-- EN: SPARTAN -->
+<HALO_UNSC_MjolnirElite.label>SPARTAN</HALO_UNSC_MjolnirElite.label>
+<!-- EN: SPARTANs -->
+<HALO_UNSC_MjolnirElite.labelPlural>SPARTANs</HALO_UNSC_MjolnirElite.labelPlural>
+
+<!-- EN: SPARTAN -->
+<HALO_UNSC_MjolnirElite_Acidifier.label>SPARTAN</HALO_UNSC_MjolnirElite_Acidifier.label>
+<!-- EN: SPARTANs -->
+<HALO_UNSC_MjolnirElite_Acidifier.labelPlural>SPARTANs</HALO_UNSC_MjolnirElite_Acidifier.labelPlural>
+
+
+<!-- EN: elite ODST -->
+<HALO_UNSC_ODSTElite.label>ODST d'élite</HALO_UNSC_ODSTElite.label>
+<!-- EN: elite ODST -->
+<HALO_UNSC_ODSTElite.labelPlural>ODST d'élite</HALO_UNSC_ODSTElite.labelPlural>
+
+<!-- EN: elite ODST -->
+<HALO_UNSC_ODSTElite_Acidifier.label>ODST d'élite</HALO_UNSC_ODSTElite_Acidifier.label>
+<!-- EN: elite ODST -->
+<HALO_UNSC_ODSTElite_Acidifier.labelPlural>ODST d'élite</HALO_UNSC_ODSTElite_Acidifier.labelPlural>
+
+<!-- EN: ODST gunner -->
+<HALO_UNSC_ODSTGunner.label>ODST mitrailleur</HALO_UNSC_ODSTGunner.label>
+<HALO_UNSC_ODSTGunner.labelPlural>ODST mitrailleurs</HALO_UNSC_ODSTGunner.labelPlural>
+
+<!-- EN: ODST gunner -->
+<HALO_UNSC_ODSTGunner_Acidifier.label>ODST mitrailleur</HALO_UNSC_ODSTGunner_Acidifier.label>
+<HALO_UNSC_ODSTGunner_Acidifier.labelPlural>ODST mitrailleurs</HALO_UNSC_ODSTGunner_Acidifier.labelPlural>
+
+<!-- EN: ODST heavy -->
+<HALO_UNSC_ODSTHeavy.label>ODST lourd</HALO_UNSC_ODSTHeavy.label>
+<!-- EN: heavy ODSTs -->
+<HALO_UNSC_ODSTHeavy.labelPlural>ODST lourds</HALO_UNSC_ODSTHeavy.labelPlural>
+
+<!-- EN: ODST heavy -->
+<HALO_UNSC_ODSTHeavy_Acidifier.label>ODST lourd</HALO_UNSC_ODSTHeavy_Acidifier.label>
+<!-- EN: heavy ODSTs -->
+<HALO_UNSC_ODSTHeavy_Acidifier.labelPlural>ODST lourds</HALO_UNSC_ODSTHeavy_Acidifier.labelPlural>
+
+
+<!-- EN: UNSC Leader -->
+<HALO_UNSC_Leader.label>chef de l'UNSC</HALO_UNSC_Leader.label>
+<!-- EN: SPARTANs -->
+<HALO_UNSC_Leader.labelPlural>SPARTANs</HALO_UNSC_Leader.labelPlural>
+
+<!-- EN: UNSC Trader -->
+<HALO_UNSC_Trader.label>commerçant de l'UNSC</HALO_UNSC_Trader.label>
+<HALO_UNSC_Trader.labelPlural>commerçants de l'UNSC</HALO_UNSC_Trader.labelPlural>
+
+
+</LanguageData>

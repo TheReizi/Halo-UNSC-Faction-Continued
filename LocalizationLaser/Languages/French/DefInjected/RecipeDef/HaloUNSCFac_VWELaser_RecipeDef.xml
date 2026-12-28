@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: make M6 Spartan Laser ×2 -->
+<HALO_UNSC_RecipeDef_SpartanLaser.label>fabriquer des M6 lasers Spartan x2</HALO_UNSC_RecipeDef_SpartanLaser.label>
+<!-- EN: Craft 2 M6 Spartan Lasers. -->
+<HALO_UNSC_RecipeDef_SpartanLaser.description>Fabriquer 2 M6 lasers Spartan.</HALO_UNSC_RecipeDef_SpartanLaser.description>
+<!-- EN: Making M6 Spartan Lasers. -->
+<HALO_UNSC_RecipeDef_SpartanLaser.jobString>Fabrique les M6 lasers Spartan.</HALO_UNSC_RecipeDef_SpartanLaser.jobString>
+
+
+</LanguageData>
