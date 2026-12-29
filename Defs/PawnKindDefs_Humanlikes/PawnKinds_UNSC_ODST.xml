@@ -43,13 +43,18 @@
     <combatEnhancingDrugsChance>0.05</combatEnhancingDrugsChance>
     <combatEnhancingDrugsCount>0~2</combatEnhancingDrugsCount>
     <inventoryOptions>
-      <skipChance>0.9</skipChance>
-      <subOptionsChooseOne>
+      <subOptionsTakeAll>
         <li>
           <thingDef>MedicineIndustrial</thingDef>
           <countRange>1</countRange>
+          <skipChance>0.9</skipChance>
         </li>
-      </subOptionsChooseOne>
+        <li>
+          <thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
+      </subOptionsTakeAll>
     </inventoryOptions>
     <skills>
       <li>
@@ -90,6 +95,15 @@
       <li>HALO_UNSC_LMG</li>
       <li>HALO_UNSC_GL</li>
     </weaponTags>
+    <inventoryOptions>
+      <subOptionsTakeAll>
+        <li>
+          <thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
+      </subOptionsTakeAll>
+    </inventoryOptions>
     <initialResistanceRange>14~23</initialResistanceRange>
   </PawnKindDef>
 
@@ -146,13 +160,18 @@
     <label>elite ODST</label>
     <labelPlural>elite ODST</labelPlural>
     <inventoryOptions>
-      <skipChance>0.9</skipChance>
-      <subOptionsChooseOne>
+      <subOptionsTakeAll>
         <li>
           <thingDef>MedicineIndustrial</thingDef>
           <countRange>1</countRange>
+          <skipChance>0.9</skipChance>
         </li>
-      </subOptionsChooseOne>
+        <li>
+          <thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
+      </subOptionsTakeAll>
     </inventoryOptions>
   </PawnKindDef>
 
