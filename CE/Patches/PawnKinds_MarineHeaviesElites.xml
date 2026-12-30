@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Launchers and machine guns are so bulky that some heavies and elites had no room left for spare ammo. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineHeavyBase"]</xpath>
+    <value>
+      <apparelRequired>
+        <li>CE_Apparel_Backpack</li>
+      </apparelRequired>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_EliteMarineBase"]/apparelRequired</xpath>
+    <value>
+      <li>CE_Apparel_Backpack</li>
+    </value>
+  </Operation>
+
+</Patch>
