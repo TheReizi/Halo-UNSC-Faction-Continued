@@ -31,6 +31,7 @@
         <li IfModActive="CETeam.CombatExtended">CE</li>
         <li IfModActive="CETeam.CombatExtended_copy">CE</li>
         <li IfModNotActive="CETeam.CombatExtended,CETeam.CombatExtended_copy">LocalizationVanilla</li>
+        <li>FireteamLeader</li>
         <li IfModActive="VanillaExpanded.VWEL,CETeam.CombatExtended,CETeam.CombatExtended_copy">LocalizationLaserShared</li>
         <li IfModActive="VanillaExpanded.VWEL">LocalizationLaser</li>
         <li IfModActive="VanillaExpanded.VWEL" IfModNotActive="CETeam.CombatExtended,CETeam.CombatExtended_copy">LocalizationLaserVanilla</li>
@@ -43,6 +44,7 @@
         <li IfModActive="CETeam.CombatExtended">CE</li>
         <li IfModActive="CETeam.CombatExtended_copy">CE</li>
         <li IfModNotActive="CETeam.CombatExtended,CETeam.CombatExtended_copy">LocalizationVanilla</li>
+        <li>FireteamLeader</li>
         <li IfModActive="VanillaExpanded.VWEL,CETeam.CombatExtended,CETeam.CombatExtended_copy">LocalizationLaserShared</li>
         <li IfModActive="VanillaExpanded.VWEL">LocalizationLaser</li>
         <li IfModActive="VanillaExpanded.VWEL" IfModNotActive="CETeam.CombatExtended,CETeam.CombatExtended_copy">LocalizationLaserVanilla</li>
