@@ -193,8 +193,8 @@
                         <li>Steel</li>
                     </thingDefs>
                 </fuelFilter>
-                <fuelCapacity>90</fuelCapacity>
-                <fuelMultiplier>0.5</fuelMultiplier>
+                <fuelCapacity>180</fuelCapacity>
+                <fuelMultiplier>1</fuelMultiplier>
                 <initialFuelPercent>1</initialFuelPercent>
                 <autoRefuelPercent>0.5</autoRefuelPercent>
                 <showFuelGizmo>true</showFuelGizmo>
@@ -227,7 +227,7 @@
         </placeWorkers>
         <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
         <researchPrerequisites>
-            <li>HALO_Research_UNSC_Emplacements</li>
+            <li>HALO_Research_UNSC_HeavyEmplacements</li>
         </researchPrerequisites>
     </ThingDef>
 
@@ -255,10 +255,10 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <statBases>
-            <AccuracyTouch>0.38</AccuracyTouch>
-            <AccuracyShort>0.82</AccuracyShort>
-            <AccuracyMedium>0.76</AccuracyMedium>
-            <AccuracyLong>0.6</AccuracyLong>
+            <AccuracyTouch>0.28</AccuracyTouch>
+            <AccuracyShort>0.38</AccuracyShort>
+            <AccuracyMedium>0.36</AccuracyMedium>
+            <AccuracyLong>0.26</AccuracyLong>
             <RangedWeapon_Cooldown>3.0</RangedWeapon_Cooldown>
             <DeteriorationRate>0</DeteriorationRate>
             <Mass>40</Mass>
@@ -271,8 +271,8 @@
                 <defaultProjectile>HALO_UNSC_Bullet_M46Vulcan</defaultProjectile>
                 <warmupTime>1</warmupTime>
                 <range>34</range>
-                <ticksBetweenBurstShots>17</ticksBetweenBurstShots>
-                <burstShotCount>3</burstShotCount>
+                <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+                <burstShotCount>12</burstShotCount>
                 <soundCast>HALO_UNSC_Shot_M46Vulcan</soundCast>
                 <soundCastTail>GunTail_Medium</soundCastTail>
                 <muzzleFlashScale>12</muzzleFlashScale>

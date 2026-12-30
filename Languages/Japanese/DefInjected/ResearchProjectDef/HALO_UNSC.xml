@@ -6,6 +6,8 @@
   <HALO_Research_UNSC_BasicFirearms.label>UNSCの基本火器</HALO_Research_UNSC_BasicFirearms.label>
   <HALO_Research_UNSC_Emplacements.description>UNSCの基本的な有人固定火器を建設できるようになる。</HALO_Research_UNSC_Emplacements.description>
   <HALO_Research_UNSC_Emplacements.label>UNSCの固定火器</HALO_Research_UNSC_Emplacements.label>
+  <HALO_Research_UNSC_HeavyEmplacements.description>M46 VulcanなどのUNSCの重有人固定火器を建設できるようになる。</HALO_Research_UNSC_HeavyEmplacements.description>
+  <HALO_Research_UNSC_HeavyEmplacements.label>UNSCの重固定火器</HALO_Research_UNSC_HeavyEmplacements.label>
   <HALO_Research_UNSC_HeavyFirearms.description>UNSCの大口径火器、重火器、爆発兵器を製造できるようになる。</HALO_Research_UNSC_HeavyFirearms.description>
   <HALO_Research_UNSC_HeavyFirearms.label>UNSCの重火器</HALO_Research_UNSC_HeavyFirearms.label>
   <HALO_Research_UNSC_MarineArmor.description>UNSCの基本装備である海兵隊アーマーの製造方法を学びます。</HALO_Research_UNSC_MarineArmor.description>
