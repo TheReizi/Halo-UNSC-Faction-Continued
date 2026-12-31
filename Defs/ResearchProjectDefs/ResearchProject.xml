@@ -206,4 +206,24 @@
         <tab>HALO_ResearchTab_HALO</tab>
     </ResearchProjectDef>
 
+    <!--M46 Vulcan-->
+    <ResearchProjectDef>
+        <defName>HALO_Research_UNSC_HeavyEmplacements</defName>
+        <label>UNSC Heavy Emplacements</label>
+        <description>Learn to build heavy manned emplacements used by the UNSC armed forces, such as the M46 Vulcan.</description>
+        <baseCost>1500</baseCost>
+        <prerequisites>
+            <li>HALO_Research_UNSC_Emplacements</li>
+        </prerequisites>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+            <li>HALO_UNSC_ResearchTerminal</li>
+        </requiredResearchFacilities>
+        <techLevel>Industrial</techLevel>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <researchViewX>4.00</researchViewX>
+        <researchViewY>2.15</researchViewY>
+        <tab>HALO_ResearchTab_HALO</tab>
+    </ResearchProjectDef>
+
 </Defs>

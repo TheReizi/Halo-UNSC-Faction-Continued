@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- Bullets and muzzle flash start at the end of the barrel instead of the middle of the turret.
+         The bullet draws the flash, so the verb's own flash is turned off. Combat Extended replaces the verbs and
+         bullets, so its guns keep their own flash. -->
+
+    <!--AIE486H-->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HALO_UNSC_Bullet_AIE486H"]</xpath>
+        <value>
+            <thingClass>HaloUNSC.Emplacements.MuzzleBullet</thingClass>
+            <modExtensions>
+                <li Class="HaloUNSC.Emplacements.Muzzle">
+                    <distance>1</distance>
+                    <flashScale>9</flashScale>
+                </li>
+            </modExtensions>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HALO_UNSC_TurretGun_AIE486H"]/verbs/li[defaultProjectile="HALO_UNSC_Bullet_AIE486H"]/muzzleFlashScale</xpath>
+        <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="HALO_UNSC_TurretGun_AIE486H"]/verbs/li[defaultProjectile="HALO_UNSC_Bullet_AIE486H"]/muzzleFlashScale</xpath>
+            <value>
+                <muzzleFlashScale>0</muzzleFlashScale>
+            </value>
+        </match>
+    </Operation>
+
+    <!--M46Vulcan-->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HALO_UNSC_Bullet_M46Vulcan"]</xpath>
+        <value>
+            <thingClass>HaloUNSC.Emplacements.MuzzleBullet</thingClass>
+            <modExtensions>
+                <li Class="HaloUNSC.Emplacements.Muzzle">
+                    <distance>1</distance>
+                    <flashScale>12</flashScale>
+                </li>
+            </modExtensions>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HALO_UNSC_TurretGun_M46Vulcan"]/verbs/li[defaultProjectile="HALO_UNSC_Bullet_M46Vulcan"]/muzzleFlashScale</xpath>
+        <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="HALO_UNSC_TurretGun_M46Vulcan"]/verbs/li[defaultProjectile="HALO_UNSC_Bullet_M46Vulcan"]/muzzleFlashScale</xpath>
+            <value>
+                <muzzleFlashScale>0</muzzleFlashScale>
+            </value>
+        </match>
+    </Operation>
+
+</Patch>

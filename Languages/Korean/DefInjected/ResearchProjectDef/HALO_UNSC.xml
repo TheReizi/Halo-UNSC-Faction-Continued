@@ -6,6 +6,8 @@
   <HALO_Research_UNSC_BasicFirearms.label>UNSC 기본 화기</HALO_Research_UNSC_BasicFirearms.label>
   <HALO_Research_UNSC_Emplacements.description>UNSC의 기본 유인 고정 화기를 건설할 수 있게 됩니다.</HALO_Research_UNSC_Emplacements.description>
   <HALO_Research_UNSC_Emplacements.label>UNSC 고정 화기</HALO_Research_UNSC_Emplacements.label>
+  <HALO_Research_UNSC_HeavyEmplacements.description>M46 Vulcan 등 UNSC의 유인 중고정 화기를 건설할 수 있게 됩니다.</HALO_Research_UNSC_HeavyEmplacements.description>
+  <HALO_Research_UNSC_HeavyEmplacements.label>UNSC 중고정 화기</HALO_Research_UNSC_HeavyEmplacements.label>
   <HALO_Research_UNSC_HeavyFirearms.description>UNSC의 대구경 화기, 중화기, 폭발성 무기를 제작할 수 있게 됩니다.</HALO_Research_UNSC_HeavyFirearms.description>
   <HALO_Research_UNSC_HeavyFirearms.label>UNSC 중화기</HALO_Research_UNSC_HeavyFirearms.label>
   <HALO_Research_UNSC_MarineArmor.description>UNSC의 기본 방어구인 해병대 방어구의 제작법을 익힙니다.</HALO_Research_UNSC_MarineArmor.description>
