@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- ========== M5 combat knife ========== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="HALO_UNSC_M5_Knife"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>blade</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>14</power>
+          <cooldownTime>1.15</cooldownTime>
+          <armorPenetrationBlunt>0.5</armorPenetrationBlunt>
+          <armorPenetrationSharp>0.6</armorPenetrationSharp>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>point</label>
+          <capacities>
+            <li>Stab</li>
+          </capacities>
+          <power>15</power>
+          <cooldownTime>1.2</cooldownTime>
+          <armorPenetrationBlunt>0.4</armorPenetrationBlunt>
+          <armorPenetrationSharp>0.8</armorPenetrationSharp>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="HALO_UNSC_M5_Knife"]/statBases</xpath>
+    <value>
+      <Bulk>1.2</Bulk>
+      <MeleeCounterParryBonus>0.18</MeleeCounterParryBonus>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="HALO_UNSC_M5_Knife"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <MeleeCritChance>0.5</MeleeCritChance>
+        <MeleeParryChance>0.18</MeleeParryChance>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="HALO_UNSC_M5_Knife"]/weaponTags</xpath>
+    <value>
+      <li>CE_OneHandedWeapon</li>
+    </value>
+  </Operation>
+
+  <!-- Marines get the M5 as their Combat Extended sidearm instead of a random blade or club.
+       The sidearm replaces the knife they may carry as loot without Combat Extended. -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/PawnKindDef/inventoryOptions/subOptionsTakeAll/li[thingDef="HALO_UNSC_M5_Knife"]</xpath>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineBase" or @Name="HALO_UNSC_EliteMarineBase"]</xpath>
+    <value>
+      <modExtensions Inherit="False">
+        <li Class="CombatExtended.LoadoutPropertiesExtension">
+          <primaryMagazineCount>
+            <min>4</min>
+            <max>6</max>
+          </primaryMagazineCount>
+          <sidearms>
+            <li>
+              <generateChance>0.5</generateChance>
+              <sidearmMoney>
+                <min>300</min>
+                <max>500</max>
+              </sidearmMoney>
+              <weaponTags>
+                <li>HALO_UNSC_Knife</li>
+              </weaponTags>
+            </li>
+          </sidearms>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+
+</Patch>

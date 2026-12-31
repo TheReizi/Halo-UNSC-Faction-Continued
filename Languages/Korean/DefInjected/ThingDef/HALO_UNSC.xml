@@ -29,6 +29,8 @@
   <HALO_UNSC_M392_DMR.label>M392 지정사수소총</HALO_UNSC_M392_DMR.label>
   <HALO_UNSC_M41_RL.description>UNSC에서 가장 널리 쓰이는 미스리아 조병창의 2연장 견착식 로켓 발사기 SPNKr입니다. 재장전 전까지 102mm 로켓 두 발을 발사해 장갑차를 파괴하거나 보병을 흩어 놓습니다.</HALO_UNSC_M41_RL.description>
   <HALO_UNSC_M41_RL.label>M41 SPNKR 로켓 발사기</HALO_UNSC_M41_RL.label>
+  <HALO_UNSC_M5_Knife.description>UNSC 해병이 휴대하는 튼튼한 고정날 전투 나이프입니다. 소총을 쓰기에는 너무 가까운 거리에서 강철 날로 베고 찌르기 좋으며, 평소에는 유용한 도구로도 쓰입니다.</HALO_UNSC_M5_Knife.description>
+  <HALO_UNSC_M5_Knife.label>M5 전투 나이프</HALO_UNSC_M5_Knife.label>
   <HALO_UNSC_M6G_Pistol.description>미스리아 조병창의 M6 계열 반자동 매그넘으로 UNSC의 제식 권총입니다. 12.7×40mm 8발 탄창과 2배율 스마트 링크 조준경을 갖췄습니다. 코버넌트 전쟁 당시 육군은 M6G를, 해병대는 거의 동일한 M6G2를 사용했습니다.</HALO_UNSC_M6G_Pistol.description>
   <HALO_UNSC_M6G_Pistol.label>M6G 권총</HALO_UNSC_M6G_Pistol.label>
   <HALO_UNSC_M739_LMG.description>미스리아 조병창의 UNSC 분대지원용 경기관총입니다. 72발 드럼 탄창에 돌격소총과 같은 7.62×51mm 탄약을 장전하며 지속 사격으로 적을 제압합니다.</HALO_UNSC_M739_LMG.description>
