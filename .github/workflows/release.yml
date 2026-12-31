@@ -1,0 +1,103 @@
+name: Publish GitHub release
+run-name: GitHub release ${{ inputs.tag || github.ref_name }}
+
+on:
+  push:
+    tags: ['[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing version tag to retry
+        required: true
+        type: string
+
+permissions: {}
+concurrency:
+  group: release-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.repository == 'TheReizi/Halo-UNSC-Faction-Continued' &&
+      github.actor_id == github.repository_owner_id &&
+      ((github.event_name == 'push' && github.event.created && !github.event.deleted) ||
+       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Publish once for an existing tag on main
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          import json
+          import os
+          import re
+          import subprocess
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          tag = os.environ["TAG"]
+          # Match the Steam publisher. Never create or move a tag from this job.
+          version = re.compile(r"(?:0|[1-9][0-9]{0,5})(?:\.(?:0|[1-9][0-9]{0,5})){2}")
+          if not version.fullmatch(tag):
+              raise SystemExit("Expected an X.Y.Z release tag")
+
+          def api(path, *args):
+              return json.loads(subprocess.check_output(
+                  ["gh", "api", f"repos/{repo}/{path}", *args], text=True))
+
+          ref = api(f"git/ref/tags/{tag}")["object"]
+          target = ref
+          notes = ""
+          if ref["type"] == "tag":
+              annotation = api("git/tags/" + ref["sha"])
+              target = annotation["object"]
+              notes = re.split(r"(?m)^-----BEGIN (?:PGP SIGNATURE|SSH SIGNATURE|SIGNED MESSAGE)-----",
+                               annotation["message"] or "")[0].strip()
+          sha = target["sha"]
+          if target["type"] != "commit":
+              raise SystemExit("Tag must point to a commit")
+          if os.environ["GITHUB_EVENT_NAME"] == "push" and os.environ["GITHUB_SHA"] not in (sha, ref["sha"]):
+              raise SystemExit("Tag changed after the push")
+          if api(f"compare/{sha}...main?per_page=1")["merge_base_commit"]["sha"] != sha:
+              raise SystemExit("Tagged commit is outside main")
+
+          published = {}
+          for page in api("releases?per_page=100", "--paginate", "--slurp"):
+              for release in page:
+                  name = release["tag_name"]
+                  if name == tag:
+                      print(f"Release {tag} already exists. Left unchanged.")
+                      raise SystemExit(0)
+                  if version.fullmatch(name) and not release["draft"] and not release["prerelease"]:
+                      published[tuple(map(int, name.split(".")))] = name
+
+          number = tuple(map(int, tag.split(".")))
+          previous = max((v for v in published if v < number), default=None)
+          # An annotated tag can carry hand-written English notes for players.
+          if notes in ("", tag, f"Release {tag}"):
+              args = ["-f", f"tag_name={tag}"]
+              if previous:
+                  args.extend(["-f", "previous_tag_name=" + published[previous]])
+              notes = api("releases/generate-notes", *args)["body"].strip()
+              # With direct pushes GitHub can return only the comparison link.
+              if previous and (not notes or notes.startswith("**Full Changelog**")):
+                  diff = api(f"compare/{published[previous]}...{sha}")
+                  changes = []
+                  for commit in diff["commits"]:
+                      if len(commit["parents"]) <= 1:
+                          title = commit["commit"]["message"].partition("\n")[0].strip()
+                          if title:
+                              changes.append(f"- {title} ({commit['sha'][:7]})")
+                  if changes:
+                      notes = "## What's Changed\n" + "\n".join(changes) + "\n\n" + notes
+
+          command = ["gh", "release", "create", tag, "--repo", repo, "--verify-tag",
+                     "--title", f"HALO - UNSC Faction [Continued] {tag}", "--notes-file", "-"]
+          if any(v > number for v in published):
+              command.append("--latest=false")
+          subprocess.run(command, input=notes, text=True, check=True)

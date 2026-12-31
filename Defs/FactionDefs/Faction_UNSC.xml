@@ -84,6 +84,8 @@
                 <options>
                     <HALO_UNSC_MarineGunner>20</HALO_UNSC_MarineGunner>
                     <HALO_UNSC_MarineGunner_Acidifier>20</HALO_UNSC_MarineGunner_Acidifier>
+                    <HALO_UNSC_MarineMedic>5</HALO_UNSC_MarineMedic>
+                    <HALO_UNSC_MarineMedic_Acidifier>5</HALO_UNSC_MarineMedic_Acidifier>
                     <HALO_UNSC_MarineHeavy>10</HALO_UNSC_MarineHeavy>
                     <HALO_UNSC_MarineHeavy_Acidifier>10</HALO_UNSC_MarineHeavy_Acidifier>
                     <HALO_UNSC_MarineElite>10</HALO_UNSC_MarineElite>
@@ -108,6 +110,8 @@
                 <options>
                     <HALO_UNSC_MarineGunner>20</HALO_UNSC_MarineGunner>
                     <HALO_UNSC_MarineGunner_Acidifier>20</HALO_UNSC_MarineGunner_Acidifier>
+                    <HALO_UNSC_MarineMedic>5</HALO_UNSC_MarineMedic>
+                    <HALO_UNSC_MarineMedic_Acidifier>5</HALO_UNSC_MarineMedic_Acidifier>
                     <HALO_UNSC_MarineHeavy>10</HALO_UNSC_MarineHeavy>
                     <HALO_UNSC_MarineHeavy_Acidifier>10</HALO_UNSC_MarineHeavy_Acidifier>
                     <HALO_UNSC_MarineElite>10</HALO_UNSC_MarineElite>
@@ -140,6 +144,8 @@
                 <guards>
                     <HALO_UNSC_MarineGunner>20</HALO_UNSC_MarineGunner>
                     <HALO_UNSC_MarineGunner_Acidifier>20</HALO_UNSC_MarineGunner_Acidifier>
+                    <HALO_UNSC_MarineMedic>5</HALO_UNSC_MarineMedic>
+                    <HALO_UNSC_MarineMedic_Acidifier>5</HALO_UNSC_MarineMedic_Acidifier>
                     <HALO_UNSC_MarineHeavy>10</HALO_UNSC_MarineHeavy>
                     <HALO_UNSC_MarineHeavy_Acidifier>10</HALO_UNSC_MarineHeavy_Acidifier>
                     <HALO_UNSC_MarineElite>10</HALO_UNSC_MarineElite>
