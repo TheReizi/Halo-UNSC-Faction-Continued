@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineSniperBase"]</xpath>
+    <value>
+      <li Class="HaloUNSC.SniperTeam.TeamRole">
+        <role>Sniper</role>
+        <bond>HALO_UNSC_SniperTeam_Sniper</bond>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineSpotterBase"]</xpath>
+    <value>
+      <li Class="HaloUNSC.SniperTeam.TeamRole">
+        <role>Spotter</role>
+        <bond>HALO_UNSC_SniperTeam_Spotter</bond>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- Binoculars for spotting. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineSpotterBase"]</xpath>
+    <value>
+      <apparelRequired>
+        <li>HALO_UNSC_Binoculars</li>
+      </apparelRequired>
+    </value>
+  </Operation>
+
+  <!-- A sniper or spotter picked without a partner gets one in place of an ordinary gunner. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/PawnKindDef[defName="HALO_UNSC_MarineGunner" or defName="HALO_UNSC_MarineGunner_Acidifier"]</xpath>
+    <value>
+      <li Class="HaloUNSC.SniperTeam.TeamRole">
+        <role>Replaceable</role>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>
