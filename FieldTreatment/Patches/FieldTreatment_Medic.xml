@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineMedicBase"]</xpath>
+        <value>
+            <li Class="HaloUNSC.FieldTreatment.FieldMedic" />
+        </value>
+    </Operation>
+
+</Patch>

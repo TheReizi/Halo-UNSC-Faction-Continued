@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+    <JobDef>
+        <defName>HALO_UNSC_Job_ApplyBiofoam</defName>
+        <driverClass>HaloUNSC.FieldTreatment.JobDriver_ApplyBiofoam</driverClass>
+        <reportString>applying biofoam to TargetA.</reportString>
+        <casualInterruptible>false</casualInterruptible>
+        <suspendable>false</suspendable>
+    </JobDef>
+
+    <ReservationLayerDef>
+        <defName>HALO_UNSC_Biofoam</defName>
+    </ReservationLayerDef>
+
+    <!-- Runs before a raider's or guard's orders. Times are in ticks until death from blood loss (2,500 = 1 hour). -->
+    <ThinkTreeDef>
+        <defName>HALO_UNSC_FieldTreatment</defName>
+        <insertTag>Humanlike_PostMentalState</insertTag>
+        <insertPriority>50</insertPriority>
+        <thinkRoot Class="ThinkNode_Priority">
+            <subNodes>
+                <li Class="HaloUNSC.FieldTreatment.JobGiver_BiofoamSelf">
+                    <ticksToDeath>30000</ticksToDeath>
+                </li>
+                <li Class="HaloUNSC.FieldTreatment.JobGiver_BiofoamMedic">
+                    <searchRadius>30</searchRadius>
+                    <enemyRadius>6</enemyRadius>
+                    <ticksToDeath>30000</ticksToDeath>
+                    <ticksToDeathDowned>45000</ticksToDeathDowned>
+                </li>
+            </subNodes>
+        </thinkRoot>
+    </ThinkTreeDef>
+
+    <!-- The player's doctors. Before tending and rescuing, because it takes seconds. -->
+    <WorkGiverDef>
+        <defName>HALO_UNSC_DoctorApplyBiofoam</defName>
+        <label>apply biofoam to people bleeding out</label>
+        <giverClass>HaloUNSC.FieldTreatment.WorkGiver_ApplyBiofoam</giverClass>
+        <workType>Doctor</workType>
+        <emergency>true</emergency>
+        <verb>apply biofoam to</verb>
+        <gerund>applying biofoam to</gerund>
+        <priorityInType>120</priorityInType>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+    </WorkGiverDef>
+
+    <!-- Severity is Medical skill / 20. Unlike a medic's biofoam, this only slows bleeding. -->
+    <HediffDef>
+        <defName>HALO_UNSC_Hediff_BiofoamSelfApplied</defName>
+        <hediffClass>HediffWithComps</hediffClass>
+        <label>self-applied biofoam</label>
+        <description>Biofoam this person injected in a hurry. It slows bleeding until it breaks down. The more medical skill they have, the better it works, but it can't match a medic's work.</description>
+        <maxSeverity>1.01</maxSeverity>
+        <isBad>false</isBad>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>5500</disappearsAfterTicks>
+            </li>
+        </comps>
+        <stages>
+            <li>
+                <totalBleedFactor>0.6</totalBleedFactor>
+            </li>
+            <li>
+                <minSeverity>0.2</minSeverity>
+                <totalBleedFactor>0.5</totalBleedFactor>
+            </li>
+            <li>
+                <minSeverity>0.4</minSeverity>
+                <totalBleedFactor>0.4</totalBleedFactor>
+            </li>
+            <li>
+                <minSeverity>0.6</minSeverity>
+                <totalBleedFactor>0.3</totalBleedFactor>
+            </li>
+            <li>
+                <minSeverity>0.8</minSeverity>
+                <totalBleedFactor>0.25</totalBleedFactor>
+            </li>
+        </stages>
+    </HediffDef>
+
+</Defs>

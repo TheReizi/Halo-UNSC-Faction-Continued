@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+    <!-- Last, so fleeing, fighting back and caravan orders come first. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThinkTreeDef[defName="HumanlikeConstant"]/thinkRoot/subNodes</xpath>
+        <value>
+            <li Class="HaloUNSC.FieldTreatment.JobGiver_BiofoamColonist">
+                <ticksToDeath>30000</ticksToDeath>
+            </li>
+        </value>
+    </Operation>
+
+</Patch>
