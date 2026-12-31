@@ -95,6 +95,9 @@
       <li>HALO_UNSC_LMG</li>
       <li>HALO_UNSC_GL</li>
     </weaponTags>
+    <disallowedTraits>
+      <li>Brawler</li>
+    </disallowedTraits>
     <inventoryOptions>
       <subOptionsTakeAll>
         <li>

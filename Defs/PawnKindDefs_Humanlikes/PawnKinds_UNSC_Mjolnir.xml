@@ -3,7 +3,13 @@
 <Defs>
 
   <PawnKindDef Abstract="True" Name="HALO_UNSC_EliteMjolnirBase" ParentName="HALO_UNSC_PawnBase">
-    <combatPower>130</combatPower>
+    <combatPower>300</combatPower>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>12~20</range>
+      </li>
+    </skills>
     <maxGenerationAge>45</maxGenerationAge>
     <backstoryCryptosleepCommonality>0.25</backstoryCryptosleepCommonality>
     <gearHealthRange>1~1</gearHealthRange>
