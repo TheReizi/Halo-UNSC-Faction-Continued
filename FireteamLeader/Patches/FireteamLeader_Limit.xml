@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+    <!-- Every marine type based on these two counts toward the number of fireteam leaders. -->
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineBase" or @Name="HALO_UNSC_EliteMarineBase"]</xpath>
+        <value>
+            <li Class="HaloUNSC.FireteamLeader.Marine" />
+        </value>
+    </Operation>
+
+    <!-- One leader in any group, and one per four other marines in larger ones. -->
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineFireteamLeaderBase"]</xpath>
+        <value>
+            <li Class="HaloUNSC.FireteamLeader.Leader">
+                <marinesPerLeader>4</marinesPerLeader>
+            </li>
+        </value>
+    </Operation>
+
+</Patch>
