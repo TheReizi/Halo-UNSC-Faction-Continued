@@ -28,6 +28,7 @@
     <v1.6>
         <li>/</li>
         <li>ScenarioWorldLayers</li>
+        <li>SniperTeam</li>
         <li IfModActive="CETeam.CombatExtended">CE</li>
         <li IfModActive="CETeam.CombatExtended_copy">CE</li>
         <li IfModNotActive="CETeam.CombatExtended,CETeam.CombatExtended_copy">LocalizationVanilla</li>
@@ -40,6 +41,7 @@
     <v1.7>
         <li>/</li>
         <li>ScenarioWorldLayers</li>
+        <li>SniperTeam</li>
         <li IfModActive="CETeam.CombatExtended">CE</li>
         <li IfModActive="CETeam.CombatExtended_copy">CE</li>
         <li IfModNotActive="CETeam.CombatExtended,CETeam.CombatExtended_copy">LocalizationVanilla</li>

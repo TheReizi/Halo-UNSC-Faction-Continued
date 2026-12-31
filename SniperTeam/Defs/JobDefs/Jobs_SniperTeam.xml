@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <JobDef>
+    <defName>HALO_UNSC_Spot</defName>
+    <driverClass>HaloUNSC.SniperTeam.JobDriver_Spot</driverClass>
+    <reportString>spotting for TargetB.</reportString>
+    <neverShowWeapon>true</neverShowWeapon>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+    <neverFleeFromEnemies>true</neverFleeFromEnemies>
+    <casualInterruptible>false</casualInterruptible>
+    <alwaysShowReport>true</alwaysShowReport>
+  </JobDef>
+
+</Defs>

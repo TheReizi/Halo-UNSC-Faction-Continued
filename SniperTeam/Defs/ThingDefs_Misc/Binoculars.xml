@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>HALO_UNSC_Binoculars</defName>
+    <label>UNSC binoculars</label>
+    <description>Military binoculars with a rangefinder. In a fight, the wearer watches the target of a nearby shooter and calls out corrections, which makes that shooter more likely to hit distant targets, and even more so right after a miss. The wearer can't shoot while spotting, so they only do it when no enemy is within range of their own weapon.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Apparel/Binoculars/UNSC_Binoculars</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <statBases>
+      <WorkToMake>3600</WorkToMake>
+      <Mass>1</Mass>
+      <Flammability>0.4</Flammability>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_MarineArmor</researchPrerequisite>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <thingCategories>
+      <li>ApparelUtility</li>
+    </thingCategories>
+    <tradeTags>
+      <li>Clothing</li>
+    </tradeTags>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+      <bodyPartGroups>
+        <li>Waist</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Belt</li>
+      </layers>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>UNSC binoculars</debugLabel>
+          <workerClass>HaloUNSC.SniperTeam.RenderNodeWorker_Binoculars</workerClass>
+          <texPath>Things/Apparel/Binoculars/UNSC_Binoculars_Raised</texPath>
+          <parentTagDef>Head</parentTagDef>
+          <overrideMeshSize>(1.5, 1.5)</overrideMeshSize>
+          <baseLayer>85</baseLayer>
+          <drawData>
+            <dataNorth>
+              <layer>-5</layer>
+            </dataNorth>
+          </drawData>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <comps>
+      <li Class="HaloUNSC.SniperTeam.CompProperties_Spotting">
+        <job>HALO_UNSC_Spot</job>
+        <correction>0.10</correction>
+        <steps>
+          <li>
+            <distance>15</distance>
+            <bonus>0.05</bonus>
+          </li>
+          <li>
+            <distance>25</distance>
+            <bonus>0.10</bonus>
+          </li>
+          <li>
+            <distance>35</distance>
+            <bonus>0.15</bonus>
+          </li>
+        </steps>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

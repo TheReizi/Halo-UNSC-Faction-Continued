@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <HediffDef Name="HALO_UNSC_SniperTeamBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <removeOnRedressIfNotOfKind>
+      <li>HALO_UNSC_MarineSniper</li>
+      <li>HALO_UNSC_MarineSniper_Acidifier</li>
+      <li>HALO_UNSC_MarineSpotter</li>
+      <li>HALO_UNSC_MarineSpotter_Acidifier</li>
+    </removeOnRedressIfNotOfKind>
+    <comps>
+      <li Class="HaloUNSC.SniperTeam.HediffCompProperties_TeamBond">
+        <lostPartner>HALO_UNSC_LostPartner</lostPartner>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="HALO_UNSC_SniperTeamBase">
+    <defName>HALO_UNSC_SniperTeam_Sniper</defName>
+    <label>sniper team</label>
+    <description>This sniper works with a spotter. When the spotter watches a distant target through binoculars, the sniper is more likely to hit it.</description>
+  </HediffDef>
+
+  <HediffDef ParentName="HALO_UNSC_SniperTeamBase">
+    <defName>HALO_UNSC_SniperTeam_Spotter</defName>
+    <label>sniper team</label>
+    <description>This spotter works with a sniper, and helps them first when spotting with binoculars.</description>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>HALO_UNSC_LostPartner</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>lost partner</label>
+    <description>This person just saw the other half of their sniper team die. The shock slows their aim and makes them less accurate until it passes.</description>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>60000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <!-- A factor, not an offset: Combat Extended's accuracy scale is much smaller than the game's. -->
+        <statFactors>
+          <ShootingAccuracyPawn>0.8</ShootingAccuracyPawn>
+          <AimingDelayFactor>1.25</AimingDelayFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>
