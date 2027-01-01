@@ -29,6 +29,8 @@
   <HALO_UNSC_M392_DMR.label>M392マークスマンライフル</HALO_UNSC_M392_DMR.label>
   <HALO_UNSC_M41_RL.description>UNSCで最も普及したミスリア兵器廠製の肩撃ち式二連装ロケットランチャー、SPNKrです。再装填までに102mmロケットを2発発射し、装甲車両を破壊したり歩兵を散らしたりできます。</HALO_UNSC_M41_RL.description>
   <HALO_UNSC_M41_RL.label>M41 SPNKRロケットランチャー</HALO_UNSC_M41_RL.label>
+  <HALO_UNSC_M5_Knife.description>UNSC海兵隊員が携行する頑丈な固定刃の戦闘用ナイフです。鋼の刃は、ライフルでは近すぎる間合いで斬撃にも刺突にも優れ、普段は便利な道具としても使えます。</HALO_UNSC_M5_Knife.description>
+  <HALO_UNSC_M5_Knife.label>M5コンバットナイフ</HALO_UNSC_M5_Knife.label>
   <HALO_UNSC_M6G_Pistol.description>ミスリア兵器廠製M6シリーズの半自動マグナムで、UNSCの制式拳銃です。12.7×40mm弾を8発装填し、2倍スマートリンク照準器を備えます。コヴナント戦争では陸軍がM6G、海兵隊がほぼ同型のM6G2を使いました。</HALO_UNSC_M6G_Pistol.description>
   <HALO_UNSC_M6G_Pistol.label>M6Gピストル</HALO_UNSC_M6G_Pistol.label>
   <HALO_UNSC_M739_LMG.description>ミスリア兵器廠製のUNSC分隊支援用軽機関銃です。72発ドラム弾倉にはアサルトライフルと同じ7.62×51mm弾を使用し、持続射撃で敵を釘付けにします。</HALO_UNSC_M739_LMG.description>

@@ -55,6 +55,11 @@
           <countRange>1</countRange>
           <skipChance>0.75</skipChance>
         </li>
+        <li>
+          <thingDef>HALO_UNSC_M5_Knife</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
       </subOptionsTakeAll>
     </inventoryOptions>
     <skills>
@@ -147,6 +152,11 @@
           <countRange>1</countRange>
           <skipChance>0.75</skipChance>
         </li>
+        <li>
+          <thingDef>HALO_UNSC_M5_Knife</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
       </subOptionsTakeAll>
     </inventoryOptions>
     <initialResistanceRange>14~23</initialResistanceRange>
@@ -213,6 +223,11 @@
         </li>
         <li>
           <thingDef>HALO_UNSC_BiofoamCanister</thingDef>
+          <countRange>1</countRange>
+          <skipChance>0.75</skipChance>
+        </li>
+        <li>
+          <thingDef>HALO_UNSC_M5_Knife</thingDef>
           <countRange>1</countRange>
           <skipChance>0.75</skipChance>
         </li>

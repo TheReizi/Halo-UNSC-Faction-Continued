@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+  <!-- ====== M5_Knife ====== -->
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>HALO_UNSC_M5_Knife</defName>
+    <label>M5 combat knife</label>
+    <description>A sturdy fixed-blade combat knife carried by UNSC marines. The steel blade cuts and stabs well when the fighting gets too close for a rifle, and it is a handy tool the rest of the time.</description>
+    <graphicData>
+      <texPath>Things/Weapons/HALO_UNSC_M5_Knife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.73</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <techLevel>Industrial</techLevel>
+    <burnableByRecipe>false</burnableByRecipe>
+    <statBases>
+      <WorkToMake>2500</WorkToMake>
+      <Mass>0.6</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>HALO_Research_UNSC_UNSCContact</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>HALO_UNSC_Assembler</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>blade</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>13</power>
+        <armorPenetration>0.28</armorPenetration>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>14</power>
+        <armorPenetration>0.3</armorPenetration>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>HALO_UNSC_Knife</li>
+    </weaponTags>
+    <tradeTags Inherit="False">
+      <li>HALO_UNSC_Weapon</li>
+    </tradeTags>
+  </ThingDef>
+
+</Defs>
