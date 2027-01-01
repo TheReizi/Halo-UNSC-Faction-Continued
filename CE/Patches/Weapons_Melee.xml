@@ -61,30 +61,35 @@
     <xpath>Defs/PawnKindDef/inventoryOptions/subOptionsTakeAll/li[thingDef="HALO_UNSC_M5_Knife"]</xpath>
   </Operation>
 
-  <Operation Class="PatchOperationAdd">
+  <Operation Class="PatchOperationAddModExtension">
     <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineBase" or @Name="HALO_UNSC_EliteMarineBase"]</xpath>
     <value>
-      <modExtensions Inherit="False">
-        <li Class="CombatExtended.LoadoutPropertiesExtension">
-          <primaryMagazineCount>
-            <min>4</min>
-            <max>6</max>
-          </primaryMagazineCount>
-          <sidearms>
-            <li>
-              <generateChance>0.5</generateChance>
-              <sidearmMoney>
-                <min>300</min>
-                <max>500</max>
-              </sidearmMoney>
-              <weaponTags>
-                <li>HALO_UNSC_Knife</li>
-              </weaponTags>
-            </li>
-          </sidearms>
-        </li>
-      </modExtensions>
+      <li Class="CombatExtended.LoadoutPropertiesExtension">
+        <primaryMagazineCount>
+          <min>4</min>
+          <max>6</max>
+        </primaryMagazineCount>
+        <sidearms>
+          <li>
+            <generateChance>0.5</generateChance>
+            <sidearmMoney>
+              <min>300</min>
+              <max>500</max>
+            </sidearmMoney>
+            <weaponTags>
+              <li>HALO_UNSC_Knife</li>
+            </weaponTags>
+          </li>
+        </sidearms>
+      </li>
     </value>
+  </Operation>
+
+  <!-- Don't also take the random sidearms from HALO_UNSC_PawnBase. -->
+  <Operation Class="PatchOperationAttributeSet">
+    <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineBase" or @Name="HALO_UNSC_EliteMarineBase"]/modExtensions</xpath>
+    <attribute>Inherit</attribute>
+    <value>False</value>
   </Operation>
 
 </Patch>
