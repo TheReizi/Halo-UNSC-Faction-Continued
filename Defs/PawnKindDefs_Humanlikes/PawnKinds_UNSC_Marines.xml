@@ -248,4 +248,65 @@
     <initialResistanceRange>12~20</initialResistanceRange>
   </PawnKindDef>
 
+  <PawnKindDef ParentName="HALO_UNSC_MarineGunnerBase" Name="HALO_UNSC_MarineSniperBase" Abstract="True">
+    <label>UNSC marine sniper</label>
+    <labelPlural>UNSC marine snipers</labelPlural>
+    <combatPower>110</combatPower>
+    <!-- The SRS99 costs more than a gunner's weapon budget. -->
+    <weaponMoney>1800~2200</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>HALO_UNSC_Sniper</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>HALO_UNSC_MarineHelmet_Marksman</li>
+    </apparelRequired>
+    <skills Inherit="False">
+      <li>
+        <skill>Shooting</skill>
+        <range>12~20</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineSniperBase">
+    <defName>HALO_UNSC_MarineSniper</defName>
+    <initialResistanceRange>10~16</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineSniperBase">
+    <defName>HALO_UNSC_MarineSniper_Acidifier</defName>
+    <techHediffsRequired>
+      <li>DeathAcidifier</li>
+    </techHediffsRequired>
+    <initialResistanceRange>10~16</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineGunnerBase" Name="HALO_UNSC_MarineSpotterBase" Abstract="True">
+    <label>UNSC marine spotter</label>
+    <labelPlural>UNSC marine spotters</labelPlural>
+    <combatPower>95</combatPower>
+    <weaponTags Inherit="False">
+      <li>HALO_UNSC_AR</li>
+    </weaponTags>
+    <skills Inherit="False">
+      <li>
+        <skill>Shooting</skill>
+        <range>8~16</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineSpotterBase">
+    <defName>HALO_UNSC_MarineSpotter</defName>
+    <initialResistanceRange>6~10</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="HALO_UNSC_MarineSpotterBase">
+    <defName>HALO_UNSC_MarineSpotter_Acidifier</defName>
+    <techHediffsRequired>
+      <li>DeathAcidifier</li>
+    </techHediffsRequired>
+    <initialResistanceRange>10~16</initialResistanceRange>
+  </PawnKindDef>
+
 </Defs>

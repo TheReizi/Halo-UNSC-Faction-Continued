@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The SRS99 is so bulky that some snipers had no room left for spare magazines. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnKindDef[@Name="HALO_UNSC_MarineSniperBase"]/apparelRequired</xpath>
+    <value>
+      <li>CE_Apparel_Backpack</li>
+    </value>
+  </Operation>
+
+</Patch>

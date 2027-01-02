@@ -96,6 +96,10 @@
                     <HALO_UNSC_ODSTHeavy_Acidifier>5</HALO_UNSC_ODSTHeavy_Acidifier>
                     <HALO_UNSC_ODSTElite>5</HALO_UNSC_ODSTElite>
                     <HALO_UNSC_ODSTElite_Acidifier>5</HALO_UNSC_ODSTElite_Acidifier>
+                    <HALO_UNSC_MarineSniper>3</HALO_UNSC_MarineSniper>
+                    <HALO_UNSC_MarineSniper_Acidifier>3</HALO_UNSC_MarineSniper_Acidifier>
+                    <HALO_UNSC_MarineSpotter>3</HALO_UNSC_MarineSpotter>
+                    <HALO_UNSC_MarineSpotter_Acidifier>3</HALO_UNSC_MarineSpotter_Acidifier>
                     <HALO_UNSC_MjolnirElite>0.5</HALO_UNSC_MjolnirElite>
                     <HALO_UNSC_MjolnirElite_Acidifier>0.5</HALO_UNSC_MjolnirElite_Acidifier>
                 </options>
@@ -118,6 +122,10 @@
                     <HALO_UNSC_ODSTHeavy_Acidifier>5</HALO_UNSC_ODSTHeavy_Acidifier>
                     <HALO_UNSC_ODSTElite>5</HALO_UNSC_ODSTElite>
                     <HALO_UNSC_ODSTElite_Acidifier>5</HALO_UNSC_ODSTElite_Acidifier>
+                    <HALO_UNSC_MarineSniper>3</HALO_UNSC_MarineSniper>
+                    <HALO_UNSC_MarineSniper_Acidifier>3</HALO_UNSC_MarineSniper_Acidifier>
+                    <HALO_UNSC_MarineSpotter>3</HALO_UNSC_MarineSpotter>
+                    <HALO_UNSC_MarineSpotter_Acidifier>3</HALO_UNSC_MarineSpotter_Acidifier>
                     <HALO_UNSC_MjolnirElite>0.5</HALO_UNSC_MjolnirElite>
                     <HALO_UNSC_MjolnirElite_Acidifier>0.5</HALO_UNSC_MjolnirElite_Acidifier>
                 </options>
